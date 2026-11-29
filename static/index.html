@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Journal Compass</title>
+<meta name="description" content="Find SCIE and Scopus Q1/Q2 journals you can publish in without APC, check predatory journals, and ask an AI publication advisor.">
+<meta name="author" content="Dr. Agughasi Victor Ikechukwu, Dayananda Sagar University">
+<meta name="theme-color" content="#0f4c5c">
+<script>
+  // Apply the saved theme before first paint (no flash). "system" = follow the device setting.
+  (function () { try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {} })();
+</script>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/static/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
+<link rel="stylesheet" href="/static/styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js" defer></script>
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="/static/icon.svg" alt="" width="30" height="30">
+    <div><strong>Journal Compass</strong><span>SCIE · Scopus Q1/Q2 · No-APC routes</span></div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="explore" class="active"><svg viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 5.96 12.06l4.24 4.24-1.4 1.4-4.24-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg><span>Explore</span></button>
+    <button role="tab" data-tab="match"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6V2Zm8 1.5V8h4.5L14 3.5ZM8 12h8v2H8v-2Zm0 4h8v2H8v-2Z"/></svg><span>Match paper</span></button>
+    <button role="tab" data-tab="check"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1 14-4-4 1.4-1.4 2.6 2.6 5.6-5.6L18 9l-7 7Z"/></svg><span>Predatory check</span></button>
+    <button role="tab" data-tab="advisor"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H7l-3 3V4Zm4 5v2h2V9H8Zm4 0v2h2V9h-2Zm4 0v2h2V9h-2Z"/></svg><span>AI Advisor</span></button>
+    <button role="tab" data-tab="about"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm-1 8v7h2v-7h-2Zm0-4v2h2V6h-2Z"/></svg><span>About</span></button>
+  </nav>
+  <button id="themeBtn" class="themebtn" type="button" aria-label="Theme: follow system">
+    <svg class="i-system" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm0 2v16a8 8 0 0 0 0-16Z"/></svg>
+    <svg class="i-light" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm-1-6h2v3h-2V1Zm0 19h2v3h-2v-3ZM1 11h3v2H1v-2Zm19 0h3v2h-3v-2ZM4.2 2.8l2.1 2.1-1.4 1.4-2.1-2.1 1.4-1.4Zm13.5 13.5 2.1 2.1-1.4 1.4-2.1-2.1 1.4-1.4ZM19.8 4.2l-2.1 2.1-1.4-1.4 2.1-2.1 1.4 1.4ZM6.3 17.7l-2.1 2.1-1.4-1.4 2.1-2.1 1.4 1.4Z"/></svg>
+    <svg class="i-dark" viewBox="0 0 24 24"><path d="M21 14.5A9 9 0 0 1 9.5 3a9 9 0 1 0 11.5 11.5Z"/></svg>
+    <span class="tlabel">System</span>
+  </button>
+</header>
+
+<main>
+  <!-- EXPLORE -->
+  <section id="tab-explore" class="panel active">
+    <div class="hero">
+      <h1>Publish in top indexed journals <em>without paying an APC</em></h1>
+      <p>Diamond open access, Subscribe-to-Open, SCOAP3 and hybrid journals whose subscription route is free, ranked by field.</p>
+      <div id="stats" class="stats"></div>
+    </div>
+
+    <div class="searchrow">
+      <input id="q" type="search" placeholder="Search title, publisher, ISSN or topic (e.g. medical imaging)" autocomplete="off">
+      <select id="sort" aria-label="Sort">
+        <option value="score">Rank: Publish Score</option>
+        <option value="sjr">Rank: SJR</option>
+        <option value="citescore">Rank: CiteScore</option>
+        <option value="jif">Rank: Impact Factor (JIF)</option>
+        <option value="h_index">Rank: H index</option>
+        <option value="cites_per_doc">Rank: Citations / Doc. (2y)</option>
+        <option value="cites_3y">Rank: Total Citations (3y)</option>
+        <option value="docs_year">Rank: Total Docs. (year)</option>
+        <option value="title">A–Z</option>
+      </select>
+      <div class="seg viewseg" id="viewSeg" role="group" aria-label="View">
+        <button data-view="cards" class="on" title="Card view"><svg viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>Cards</button>
+        <button data-view="table" title="SCImago-style table"><svg viewBox="0 0 24 24"><path d="M3 4h18v4H3V4Zm0 6h18v4H3v-4Zm0 6h18v4H3v-4Z"/></svg>Table</button>
+      </div>
+    </div>
+
+    <div class="filters card filtercard">
+      <div class="chips scroll" id="fieldChips" aria-label="Fields"></div>
+      <div class="filterline">
+        <div class="seg" data-filter="quartiles"><button data-v="Q1" class="on">Q1</button><button data-v="Q2" class="on">Q2</button><button data-v="Q3">Q3</button><button data-v="Q4">Q4</button></div>
+        <div class="seg" data-filter="indexes"><button data-v="SCIE">SCIE</button><button data-v="SSCI">SSCI</button><button data-v="Scopus">Scopus</button></div>
+        <div class="seg" data-filter="models">
+          <button data-v="diamond">Diamond</button><button data-v="s2o">S2O</button><button data-v="scoap3">SCOAP3</button><button data-v="hybrid">Hybrid</button><button data-v="subscription">Subscription</button><button data-v="likely-free">Likely no APC</button>
+        </div>
+        <select id="types" aria-label="Source type">
+          <option value="journal">Journals</option>
+          <option value="">All source types</option>
+          <option value="book series">Book series</option>
+          <option value="conference and proceedings">Conferences &amp; proceedings</option>
+          <option value="trade journal">Trade journals</option>
+        </select>
+      </div>
+      <div class="filterline toggles">
+        <label class="switch"><input type="checkbox" id="freeOnly" checked><span></span>No-APC route only<i class="help" tabindex="0" data-tip="Diamond OA, Subscribe-to-Open, SCOAP3, hybrid and subscription journals: there is a way to publish without paying an APC.">?</i></label>
+        <label class="switch"><input type="checkbox" id="oaOnly"><span></span>Only Open Access Journals<i class="help" tabindex="0" data-tip="Fully open-access journals: listed in DOAJ or verified in the curated list. (SCImago's own OA flag also marks hybrid journals, so it is not used here.)">?</i></label>
+        <label class="switch"><input type="checkbox" id="diamondOnly"><span></span>Only Diamond Open Access Journals<i class="help" tabindex="0" data-tip="Open access with no fee for authors or readers (DOAJ 'no APC', SCImago Diamond flag, or verified).">?</i></label>
+        <label class="switch"><input type="checkbox" id="wosOnly"><span></span>Only WoS Journals<i class="help" tabindex="0" data-tip="Web of Science (SCIE/SSCI/AHCI/ESCI). Sources: hand-verified list, any Clarivate MJL/JCR files you import, and Wikidata community data (marked *). Always confirm on the WoS link before submitting.">?</i></label>
+      </div>
+      <div class="filterline minrow">
+        <span>Display journals with at least</span>
+        <input id="minValue" type="number" min="0" step="1" value="0" inputmode="numeric">
+        <select id="minMetric" aria-label="Metric">
+          <option value="citable_3y">Citable Docs. (3years)</option>
+          <option value="docs_year">Total Docs. (year)</option>
+          <option value="docs_3y">Total Docs. (3years)</option>
+          <option value="cites_3y">Total Citations (3years)</option>
+          <option value="refs">Total Refs.</option>
+          <option value="h_index">H index</option>
+        </select>
+        <button class="btn dark" id="applyMin">Apply</button>
+      </div>
+    </div>
+
+    <div class="resulthead"><span id="count"></span><button class="link" id="resetFilters">Reset filters</button></div>
+    <div id="results" class="grid"></div>
+    <div id="tableWrap" class="tablewrap card" hidden>
+      <table class="jtable" id="jtable">
+        <thead><tr></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <button id="more" class="btn ghost wide" hidden>Show more</button>
+  </section>
+
+  <!-- MATCH -->
+  <section id="tab-match" class="panel">
+    <div class="card form">
+      <h2>Match my manuscript</h2>
+      <p class="muted">Paste your title, abstract or keywords. Journals are ranked by topical fit (60%) and Publish Score (40%).</p>
+      <textarea id="abstract" rows="7" placeholder="e.g. We propose a transformer-based model for automatic segmentation of organs-at-risk in head-and-neck CT for radiotherapy planning..."></textarea>
+      <div class="filterline">
+        <select id="matchField"><option value="">Any field</option></select>
+        <div class="seg" id="matchQ"><button data-v="Q1" class="on">Q1</button><button data-v="Q2" class="on">Q2</button></div>
+        <label class="switch"><input type="checkbox" id="matchFree" checked><span></span>No-APC route only</label>
+        <button class="btn" id="matchBtn">Find journals</button>
+      </div>
+    </div>
+    <div id="matchResults" class="grid"></div>
+  </section>
+
+  <!-- CHECK -->
+  <section id="tab-check" class="panel">
+    <div class="card form">
+      <h2>Predatory &amp; hijacked journal check</h2>
+      <p class="muted">Enter any of the fields, or paste the invitation e-mail / call for papers you received.</p>
+      <div class="two">
+        <input id="cName" placeholder="Journal name">
+        <input id="cIssn" placeholder="ISSN (e.g. 0031-9155)">
+      </div>
+      <input id="cUrl" placeholder="Website you were sent to (URL)">
+      <textarea id="cText" rows="5" placeholder="Paste the e-mail or call-for-papers text (optional)"></textarea>
+      <button class="btn" id="checkBtn">Assess risk</button>
+    </div>
+    <div id="checkResult"></div>
+  </section>
+
+  <!-- ADVISOR -->
+  <section id="tab-advisor" class="panel">
+    <div class="chat card">
+      <div class="chathead">
+        <div><strong>AI publication advisor</strong><span id="aiMode" class="pill"></span></div>
+        <button class="link" id="clearChat">New chat</button>
+      </div>
+      <div id="chatLog" class="chatlog">
+        <div class="msg bot"><div class="bubble">
+          Hi! Tell me your field and what you need, paste an abstract, or ask whether a journal is legitimate.
+          I'll suggest and rank SCIE / Scopus Q1–Q2 journals with a free (no-APC) route.
+        </div></div>
+      </div>
+      <div class="suggest" id="suggest">
+        <button>Best diamond OA journals in AI and machine learning</button>
+        <button>Q1 medical physics journals with a free subscription route</button>
+        <button>Is "Physics in Medicine and Biology" legitimate, and does it charge APCs?</button>
+        <button>Free Q1/Q2 SSCI journals for educational technology</button>
+      </div>
+      <form id="chatForm" class="composer">
+        <textarea id="chatInput" rows="1" placeholder="Ask about journals, APCs, indexing, or paste an abstract…"></textarea>
+        <button class="btn" type="submit" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M3 20.5 21 12 3 3.5v6.6L15 12 3 13.9v6.6Z"/></svg></button>
+      </form>
+    </div>
+  </section>
+  <!-- ABOUT -->
+  <section id="tab-about" class="panel">
+    <div class="about">
+      <div class="card creator">
+        <picture class="avatar photo">
+          <source srcset="/static/img/creator.webp" type="image/webp">
+          <img src="/static/img/creator.jpg" width="360" height="360" alt="Dr. Agughasi Victor Ikechukwu" loading="lazy">
+        </picture>
+        <div>
+          <p class="eyebrow">Created with <span class="heart" aria-label="love">♥</span> by</p>
+          <h2>Dr. Agughasi Victor Ikechukwu</h2>
+          <p class="role">Senior Assistant Professor</p>
+          <p class="affil">Department of Computer Science and Medical Engineering<br>
+            Dayananda Sagar University, Bangalore, Karnataka, India</p>
+          <p class="plinks"><a href="https://www.dsu.edu.in/agughasi-victor" target="_blank" rel="noopener">Official DSU profile ↗</a></p>
+        </div>
+      </div>
+
+      <div class="card prose">
+        <h2>Why I built Journal Compass</h2>
+        <p>As a researcher and academic, I have seen how much time colleagues and students lose before a paper is
+          even submitted. Portals such as <a href="https://www.scopus.com/sources" target="_blank" rel="noopener">Scopus</a>
+          and the <a href="https://mjl.clarivate.com/home" target="_blank" rel="noopener">Web of Science Master Journal List</a>
+          tell you which journals are indexed, but they do not answer the question most researchers actually ask:
+          <em>which SCIE or Scopus Q1/Q2 journals in my field can I publish in without paying an article processing charge?</em></p>
+        <p>Article processing charges can run to thousands of dollars per paper. For early-career researchers, PhD
+          scholars and researchers in many countries, that cost decides where good work can be published. At the
+          same time, inboxes fill with invitations from predatory and hijacked journals that promise fast publication
+          and fake impact factors.</p>
+        <p>I built this portal so that finding a reputable, highly indexed journal with a free publishing route takes
+          minutes instead of days. Diamond open-access journals, Subscribe-to-Open and SCOAP3 titles, and hybrid
+          journals whose subscription route is free are all included, ranked by field, with tools to match a
+          manuscript to journals and to check a journal before you trust it.</p>
+      </div>
+
+      <div class="card prose">
+        <h2>What the portal offers</h2>
+        <ul class="ticks">
+          <li><b>Explore & rank</b> Scopus Q1–Q4 journals by field, SJR, H index, citations and publishing model, in cards or a SCImago-style table.</li>
+          <li><b>No-APC filters</b> for diamond open access, hybrid (free subscription route), open access and Web of Science journals.</li>
+          <li><b>Match my paper</b>: paste an abstract and get journals ranked by topical fit and quality.</li>
+          <li><b>Predatory &amp; hijacked journal check</b> from a journal name, ISSN, website or invitation e-mail.</li>
+          <li><b>AI publication advisor</b> that answers from the portal's data, with Web of Science and Scopus links for every journal.</li>
+        </ul>
+      </div>
+
+      <div class="card prose">
+        <h2>Data &amp; acknowledgements</h2>
+        <p>Journal metrics come from <a href="https://www.scimagojr.com" target="_blank" rel="noopener">SCImago Journal Rank</a> (Scopus data),
+          open-access and APC information from <a href="https://doaj.org" target="_blank" rel="noopener">DOAJ</a>,
+          journal profiles from <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>, and Web of Science
+          index membership from <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> together with a hand-verified list.
+          Indexing, quartiles and APC policies change every year, so please confirm a journal on its Web of Science
+          and Scopus pages before you submit.</p>
+        <p class="small">Journal Compass is an independent tool and is not affiliated with Clarivate, Elsevier, SCImago or DOAJ.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Data: curated list verified against <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> &amp; <a href="https://doaj.org" target="_blank" rel="noopener">DOAJ</a><span id="srcInfo"></span>. Indexing and quartiles change every year. Always confirm on the
+  <a href="https://mjl.clarivate.com/home" target="_blank" rel="noopener">Web of Science MJL</a> and
+  <a href="https://www.scopus.com/sources" target="_blank" rel="noopener">Scopus Sources</a> before submitting.</p>
+  <p class="credit">Created with <span class="heart" aria-label="love">♥</span> by
+    <a href="#about" data-goto="about">Dr. Agughasi Victor Ikechukwu</a>, Department of Computer Science and Medical Engineering,
+    Dayananda Sagar University, Bangalore, Karnataka, India.</p>
+</footer>
+
+<template id="cardTpl">
+  <article class="jcard">
+    <div class="jtop">
+      <div class="jmain">
+        <h3></h3>
+        <p class="pub"></p>
+      </div>
+      <div class="ring" title="Publish Score"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" class="bg"/><circle cx="18" cy="18" r="15.9" class="fg"/></svg><b></b></div>
+    </div>
+    <div class="badges"></div>
+    <p class="fieldsline"></p>
+    <p class="note"></p>
+    <div class="links"></div>
+  </article>
+</template>
+</body>
+</html>

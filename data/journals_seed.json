@@ -1,0 +1,2328 @@
+{
+ "_about": "Hand-curated starter list. Fields: t=title, p=publisher, issn/eissn, f=fields, kw=scope keywords, idx=indexes (curated, verify on MJL/Scopus), q=best quartile (curated approximation, overridden by an SJR import), m=publishing model, note=caveats. Models: diamond=no APC & free to read; s2o=Subscribe-to-Open (OA, no APC); scoap3=OA with APC paid by the SCOAP3 consortium for high-energy-physics papers; hybrid=subscription route has no APC, optional paid OA; subscription=no APC; gold=APC required (kept for reference). Run scripts/enrich_seed.py to verify each entry against OpenAlex and DOAJ.",
+ "journals": [
+  {
+   "t": "Journal of Machine Learning Research",
+   "p": "JMLR / Microtome",
+   "issn": "1532-4435",
+   "eissn": "1533-7928",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "machine learning, statistical learning, kernel methods, deep learning theory, optimization, probabilistic models",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Journal of Artificial Intelligence Research",
+   "p": "AI Access Foundation",
+   "issn": "1076-9757",
+   "eissn": "1943-5037",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "artificial intelligence, planning, knowledge representation, multi-agent systems, search, reasoning, machine learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Computational Linguistics",
+   "p": "MIT Press / ACL",
+   "issn": "0891-2017",
+   "eissn": "1530-9312",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "natural language processing, computational linguistics, language models, parsing, machine translation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Artificial Intelligence Review",
+   "p": "Springer Nature",
+   "issn": "0269-2821",
+   "eissn": "1573-7462",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "artificial intelligence survey, review, machine learning, deep learning, metaheuristics, fuzzy systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "Became fully open access (APC, list price about USD 3,190 per OpenAlex). Springer transformative agreements may cover it; confirm on the journal site."
+  },
+  {
+   "t": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "p": "IEEE",
+   "issn": "0162-8828",
+   "eissn": "1939-3539",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "computer vision, pattern recognition, machine learning, image understanding",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "IEEE: free within page limit; overlength page charges may apply."
+  },
+  {
+   "t": "IEEE Transactions on Neural Networks and Learning Systems",
+   "p": "IEEE",
+   "issn": "2162-237X",
+   "eissn": "2162-2388",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "neural networks, deep learning, reinforcement learning, learning systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "IEEE: free within page limit; overlength page charges may apply."
+  },
+  {
+   "t": "IEEE Transactions on Image Processing",
+   "p": "IEEE",
+   "issn": "1057-7149",
+   "eissn": "1941-0042",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "image processing, computer vision, image restoration, video, compression",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "IEEE: free within page limit; overlength page charges may apply."
+  },
+  {
+   "t": "IEEE Transactions on Knowledge and Data Engineering",
+   "p": "IEEE",
+   "issn": "1041-4347",
+   "eissn": "1558-2191",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "data mining, databases, knowledge graphs, recommender systems, big data",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Cybernetics",
+   "p": "IEEE",
+   "issn": "2168-2267",
+   "eissn": "2168-2275",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "cybernetics, control, evolutionary computation, multi-agent systems, intelligent systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Fuzzy Systems",
+   "p": "IEEE",
+   "issn": "1063-6706",
+   "eissn": "1941-0034",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "fuzzy logic, fuzzy systems, uncertainty, soft computing",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Evolutionary Computation",
+   "p": "IEEE",
+   "issn": "1089-778X",
+   "eissn": "1941-0026",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "evolutionary algorithms, genetic algorithms, swarm intelligence, multi-objective optimization",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Internet of Things Journal",
+   "p": "IEEE",
+   "issn": "2327-4662",
+   "eissn": "2327-4662",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "internet of things, edge computing, sensor networks, wireless, cyber-physical systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Pattern Recognition",
+   "p": "Elsevier",
+   "issn": "0031-3203",
+   "eissn": "1873-5142",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "pattern recognition, computer vision, classification, deep learning, biometrics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Neural Networks",
+   "p": "Elsevier",
+   "issn": "0893-6080",
+   "eissn": "1879-2782",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "neural networks, computational neuroscience, deep learning, learning theory",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Expert Systems with Applications",
+   "p": "Elsevier",
+   "issn": "0957-4174",
+   "eissn": "1873-6793",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "expert systems, applied machine learning, decision support, optimization, intelligent applications",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Knowledge-Based Systems",
+   "p": "Elsevier",
+   "issn": "0950-7051",
+   "eissn": "1872-7409",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "knowledge-based systems, machine learning, data mining, decision making, recommender systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Information Sciences",
+   "p": "Elsevier",
+   "issn": "0020-0255",
+   "eissn": "1872-6291",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "information science, intelligent systems, fuzzy sets, data mining, computational intelligence",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Information Fusion",
+   "p": "Elsevier",
+   "issn": "1566-2535",
+   "eissn": "1872-6305",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "information fusion, multimodal learning, sensor fusion, explainable AI",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Applied Soft Computing",
+   "p": "Elsevier",
+   "issn": "1568-4946",
+   "eissn": "1872-9681",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "soft computing, metaheuristics, fuzzy systems, neural networks, optimization",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Engineering Applications of Artificial Intelligence",
+   "p": "Elsevier",
+   "issn": "0952-1976",
+   "eissn": "1873-6769",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "AI applications in engineering, fault diagnosis, intelligent control, deep learning applications",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Neurocomputing",
+   "p": "Elsevier",
+   "issn": "0925-2312",
+   "eissn": "1872-8286",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "neurocomputing, deep learning, neural networks, computer vision, machine learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Artificial Intelligence",
+   "p": "Elsevier",
+   "issn": "0004-3702",
+   "eissn": "1872-7921",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "artificial intelligence theory, reasoning, knowledge representation, planning, game theory",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Computer Science Review",
+   "p": "Elsevier",
+   "issn": "1574-0137",
+   "eissn": "1876-7745",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "computer science surveys, reviews, algorithms, systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Future Generation Computer Systems",
+   "p": "Elsevier",
+   "issn": "0167-739X",
+   "eissn": "1872-7115",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "distributed computing, cloud, edge computing, blockchain, high-performance computing",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Computers & Security",
+   "p": "Elsevier",
+   "issn": "0167-4048",
+   "eissn": "1872-6208",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "cybersecurity, intrusion detection, malware, privacy, network security",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Information Processing & Management",
+   "p": "Elsevier",
+   "issn": "0306-4573",
+   "eissn": "1873-5371",
+   "f": [
+    "cs-ai",
+    "social"
+   ],
+   "kw": "information retrieval, text mining, NLP, recommender systems, information behaviour",
+   "idx": [
+    "SCIE",
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Medical Image Analysis",
+   "p": "Elsevier",
+   "issn": "1361-8415",
+   "eissn": "1361-8423",
+   "f": [
+    "cs-ai",
+    "biomedical"
+   ],
+   "kw": "medical image analysis, segmentation, registration, deep learning in radiology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Computers in Biology and Medicine",
+   "p": "Elsevier",
+   "issn": "0010-4825",
+   "eissn": "1879-0534",
+   "f": [
+    "cs-ai",
+    "biomedical"
+   ],
+   "kw": "biomedical computing, medical AI, bioinformatics, signal processing, health informatics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Machine Learning",
+   "p": "Springer Nature",
+   "issn": "0885-6125",
+   "eissn": "1573-0565",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "machine learning, learning theory, statistical learning, data mining",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Neural Computing and Applications",
+   "p": "Springer Nature",
+   "issn": "0941-0643",
+   "eissn": "1433-3058",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "neural network applications, deep learning, soft computing, optimization",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Applied Intelligence",
+   "p": "Springer Nature",
+   "issn": "0924-669X",
+   "eissn": "1573-7497",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "applied artificial intelligence, intelligent systems, machine learning applications",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Access",
+   "p": "IEEE",
+   "issn": "2169-3536",
+   "eissn": "2169-3536",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "multidisciplinary engineering, computing, communications",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "APC required."
+  },
+  {
+   "t": "IEEE Transactions on Industrial Electronics",
+   "p": "IEEE",
+   "issn": "0278-0046",
+   "eissn": "1557-9948",
+   "f": [
+    "engineering",
+    "energy"
+   ],
+   "kw": "power electronics, motor drives, industrial control, mechatronics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Power Electronics",
+   "p": "IEEE",
+   "issn": "0885-8993",
+   "eissn": "1941-0107",
+   "f": [
+    "engineering",
+    "energy"
+   ],
+   "kw": "power converters, inverters, wide-bandgap devices, power electronics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Smart Grid",
+   "p": "IEEE",
+   "issn": "1949-3053",
+   "eissn": "1949-3061",
+   "f": [
+    "engineering",
+    "energy"
+   ],
+   "kw": "smart grid, power systems, demand response, microgrids, energy management",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Signal Processing",
+   "p": "IEEE",
+   "issn": "1053-587X",
+   "eissn": "1941-0476",
+   "f": [
+    "engineering"
+   ],
+   "kw": "signal processing, estimation, detection, array processing, graph signal processing",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "IEEE Signal Processing Society: overlength page charges apply."
+  },
+  {
+   "t": "IEEE Transactions on Wireless Communications",
+   "p": "IEEE",
+   "issn": "1536-1276",
+   "eissn": "1558-2248",
+   "f": [
+    "engineering"
+   ],
+   "kw": "wireless communications, 5G, 6G, MIMO, channel modelling",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Vehicular Technology",
+   "p": "IEEE",
+   "issn": "0018-9545",
+   "eissn": "1939-9359",
+   "f": [
+    "engineering"
+   ],
+   "kw": "vehicular networks, electric vehicles, mobile communications, V2X",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Biomedical Engineering",
+   "p": "IEEE",
+   "issn": "0018-9294",
+   "eissn": "1558-2531",
+   "f": [
+    "engineering",
+    "biomedical"
+   ],
+   "kw": "biomedical engineering, medical devices, biosignals, neural engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Geoscience and Remote Sensing",
+   "p": "IEEE",
+   "issn": "0196-2892",
+   "eissn": "1558-0644",
+   "f": [
+    "engineering",
+    "earth-env"
+   ],
+   "kw": "remote sensing, SAR, hyperspectral imaging, geoscience",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Mechanical Systems and Signal Processing",
+   "p": "Elsevier",
+   "issn": "0888-3270",
+   "eissn": "1096-1216",
+   "f": [
+    "engineering"
+   ],
+   "kw": "vibration, condition monitoring, fault diagnosis, structural dynamics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Sound and Vibration",
+   "p": "Elsevier",
+   "issn": "0022-460X",
+   "eissn": "1095-8568",
+   "f": [
+    "engineering"
+   ],
+   "kw": "acoustics, vibration, noise control, structural dynamics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Signal Processing",
+   "p": "Elsevier",
+   "issn": "0165-1684",
+   "eissn": "1872-7557",
+   "f": [
+    "engineering"
+   ],
+   "kw": "signal processing, filtering, estimation, audio, image processing",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Biomedical Signal Processing and Control",
+   "p": "Elsevier",
+   "issn": "1746-8094",
+   "eissn": "1746-8108",
+   "f": [
+    "engineering",
+    "biomedical"
+   ],
+   "kw": "biomedical signal processing, ECG, EEG, medical imaging, physiological control",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Measurement",
+   "p": "Elsevier",
+   "issn": "0263-2241",
+   "eissn": "1873-412X",
+   "f": [
+    "engineering"
+   ],
+   "kw": "measurement science, instrumentation, sensors, metrology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Composite Structures",
+   "p": "Elsevier",
+   "issn": "0263-8223",
+   "eissn": "1879-1085",
+   "f": [
+    "engineering",
+    "materials"
+   ],
+   "kw": "composite materials, structural mechanics, laminates, failure analysis",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Construction and Building Materials",
+   "p": "Elsevier",
+   "issn": "0950-0618",
+   "eissn": "1879-0526",
+   "f": [
+    "engineering",
+    "materials"
+   ],
+   "kw": "concrete, cement, construction materials, durability, civil engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Automation in Construction",
+   "p": "Elsevier",
+   "issn": "0926-5805",
+   "eissn": "1872-7891",
+   "f": [
+    "engineering"
+   ],
+   "kw": "construction automation, BIM, robotics, digital twin, civil engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "International Journal of Heat and Mass Transfer",
+   "p": "Elsevier",
+   "issn": "0017-9310",
+   "eissn": "1879-2189",
+   "f": [
+    "engineering"
+   ],
+   "kw": "heat transfer, mass transfer, thermal engineering, CFD, nanofluids",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Chemical Engineering Journal",
+   "p": "Elsevier",
+   "issn": "1385-8947",
+   "eissn": "1873-3212",
+   "f": [
+    "engineering",
+    "chemistry"
+   ],
+   "kw": "chemical engineering, catalysis, separation, reaction engineering, environmental engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Sensors and Actuators B: Chemical",
+   "p": "Elsevier",
+   "issn": "0925-4005",
+   "eissn": "1873-3077",
+   "f": [
+    "engineering",
+    "chemistry"
+   ],
+   "kw": "chemical sensors, biosensors, gas sensors, microfluidics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Water Research",
+   "p": "Elsevier",
+   "issn": "0043-1354",
+   "eissn": "1879-2448",
+   "f": [
+    "engineering",
+    "earth-env"
+   ],
+   "kw": "water treatment, wastewater, water quality, environmental engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Sensors",
+   "p": "MDPI",
+   "issn": "1424-8220",
+   "eissn": "1424-8220",
+   "f": [
+    "engineering"
+   ],
+   "kw": "sensors, sensor networks, instrumentation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "gold",
+   "note": "APC required."
+  },
+  {
+   "t": "Applied Energy",
+   "p": "Elsevier",
+   "issn": "0306-2619",
+   "eissn": "1872-9118",
+   "f": [
+    "energy",
+    "engineering"
+   ],
+   "kw": "energy systems, renewable energy, energy storage, energy efficiency",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Energy",
+   "p": "Elsevier",
+   "issn": "0360-5442",
+   "eissn": "1873-6785",
+   "f": [
+    "energy",
+    "engineering"
+   ],
+   "kw": "energy engineering, thermodynamics, energy policy, power generation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Renewable Energy",
+   "p": "Elsevier",
+   "issn": "0960-1481",
+   "eissn": "1879-0682",
+   "f": [
+    "energy"
+   ],
+   "kw": "solar energy, wind energy, biomass, geothermal, renewable systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Energy Conversion and Management",
+   "p": "Elsevier",
+   "issn": "0196-8904",
+   "eissn": "1879-2227",
+   "f": [
+    "energy"
+   ],
+   "kw": "energy conversion, fuel cells, heat pumps, hydrogen, thermal systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Cleaner Production",
+   "p": "Elsevier",
+   "issn": "0959-6526",
+   "eissn": "1879-1786",
+   "f": [
+    "energy",
+    "earth-env"
+   ],
+   "kw": "cleaner production, sustainability, life cycle assessment, circular economy",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Physics in Medicine and Biology",
+   "p": "IOP Publishing",
+   "issn": "0031-9155",
+   "eissn": "1361-6560",
+   "f": [
+    "biomedical",
+    "physics"
+   ],
+   "kw": "medical physics, radiotherapy, medical imaging, dosimetry, nuclear medicine",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Medical Physics",
+   "p": "Wiley / AAPM",
+   "issn": "0094-2405",
+   "eissn": "2473-4209",
+   "f": [
+    "biomedical",
+    "physics"
+   ],
+   "kw": "medical physics, radiation therapy, imaging physics, dosimetry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Physica Medica",
+   "p": "Elsevier",
+   "issn": "1120-1797",
+   "eissn": "1724-191X",
+   "f": [
+    "biomedical",
+    "physics"
+   ],
+   "kw": "medical physics, radiotherapy, imaging, radiation protection",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Radiotherapy and Oncology",
+   "p": "Elsevier",
+   "issn": "0167-8140",
+   "eissn": "1879-0887",
+   "f": [
+    "biomedical",
+    "medicine"
+   ],
+   "kw": "radiation oncology, radiotherapy, clinical oncology, radiobiology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "International Journal of Radiation Oncology, Biology, Physics",
+   "p": "Elsevier",
+   "issn": "0360-3016",
+   "eissn": "1879-355X",
+   "f": [
+    "biomedical",
+    "medicine"
+   ],
+   "kw": "radiation oncology, radiation biology, medical physics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "European Journal of Nuclear Medicine and Molecular Imaging",
+   "p": "Springer Nature",
+   "issn": "1619-7070",
+   "eissn": "1619-7089",
+   "f": [
+    "biomedical",
+    "medicine"
+   ],
+   "kw": "nuclear medicine, PET, SPECT, molecular imaging, theranostics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Medical Imaging",
+   "p": "IEEE",
+   "issn": "0278-0062",
+   "eissn": "1558-254X",
+   "f": [
+    "biomedical",
+    "cs-ai"
+   ],
+   "kw": "medical imaging, image reconstruction, CT, MRI, deep learning for imaging",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "IEEE Transactions on Radiation and Plasma Medical Sciences",
+   "p": "IEEE",
+   "issn": "2469-7311",
+   "eissn": "2469-7303",
+   "f": [
+    "biomedical",
+    "physics"
+   ],
+   "kw": "radiation detectors, PET instrumentation, plasma medicine, radiation imaging",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Astronomy & Astrophysics",
+   "p": "EDP Sciences",
+   "issn": "0004-6361",
+   "eissn": "1432-0746",
+   "f": [
+    "physics"
+   ],
+   "kw": "astronomy, astrophysics, cosmology, stellar physics, galaxies",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "s2o",
+   "note": "Subscribe-to-Open since 2022: open access with no APC for authors."
+  },
+  {
+   "t": "SciPost Physics",
+   "p": "SciPost Foundation",
+   "issn": "2542-4653",
+   "eissn": "2542-4653",
+   "f": [
+    "physics"
+   ],
+   "kw": "theoretical physics, condensed matter, quantum physics, high energy physics, statistical mechanics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Journal of High Energy Physics",
+   "p": "Springer / SISSA",
+   "issn": "1029-8479",
+   "eissn": "1029-8479",
+   "f": [
+    "physics"
+   ],
+   "kw": "high energy physics, particle physics, string theory, quantum field theory",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "scoap3",
+   "note": "APC paid by SCOAP3 for HEP articles; check SCOAP3 eligibility."
+  },
+  {
+   "t": "Physics Letters B",
+   "p": "Elsevier",
+   "issn": "0370-2693",
+   "eissn": "1873-2445",
+   "f": [
+    "physics"
+   ],
+   "kw": "nuclear physics, particle physics, astrophysics, letters",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "scoap3",
+   "note": "Fully open access; APC paid by SCOAP3 for eligible HEP articles."
+  },
+  {
+   "t": "European Physical Journal C",
+   "p": "Springer Nature",
+   "issn": "1434-6044",
+   "eissn": "1434-6052",
+   "f": [
+    "physics"
+   ],
+   "kw": "particle physics, field theory, gravitation, cosmology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "scoap3",
+   "note": "APC paid by SCOAP3 for eligible HEP articles."
+  },
+  {
+   "t": "Nuclear Physics B",
+   "p": "Elsevier",
+   "issn": "0550-3213",
+   "eissn": "1873-1562",
+   "f": [
+    "physics"
+   ],
+   "kw": "particle physics, quantum field theory, mathematical physics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "scoap3",
+   "note": "APC paid by SCOAP3 for eligible HEP articles."
+  },
+  {
+   "t": "Physical Review Letters",
+   "p": "American Physical Society",
+   "issn": "0031-9007",
+   "eissn": "1079-7114",
+   "f": [
+    "physics"
+   ],
+   "kw": "physics letters, condensed matter, quantum, atomic, particle physics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Physical Review B",
+   "p": "American Physical Society",
+   "issn": "2469-9950",
+   "eissn": "2469-9969",
+   "f": [
+    "physics",
+    "materials"
+   ],
+   "kw": "condensed matter, materials physics, superconductivity, magnetism, topological matter",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Physical Review D",
+   "p": "American Physical Society",
+   "issn": "2470-0010",
+   "eissn": "2470-0029",
+   "f": [
+    "physics"
+   ],
+   "kw": "particles, fields, gravitation, cosmology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "HEP articles may be made OA via SCOAP3 at no cost."
+  },
+  {
+   "t": "Journal of Applied Physics",
+   "p": "AIP Publishing",
+   "issn": "0021-8979",
+   "eissn": "1089-7550",
+   "f": [
+    "physics",
+    "materials"
+   ],
+   "kw": "applied physics, semiconductors, devices, plasma, magnetism",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "hybrid"
+  },
+  {
+   "t": "Applied Physics Letters",
+   "p": "AIP Publishing",
+   "issn": "0003-6951",
+   "eissn": "1077-3118",
+   "f": [
+    "physics",
+    "materials"
+   ],
+   "kw": "applied physics, photonics, semiconductors, nanotechnology, devices",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Chemical Physics",
+   "p": "AIP Publishing",
+   "issn": "0021-9606",
+   "eissn": "1089-7690",
+   "f": [
+    "physics",
+    "chemistry"
+   ],
+   "kw": "chemical physics, spectroscopy, molecular dynamics, quantum chemistry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Chemical Science",
+   "p": "Royal Society of Chemistry",
+   "issn": "2041-6520",
+   "eissn": "2041-6539",
+   "f": [
+    "chemistry"
+   ],
+   "kw": "chemistry, synthesis, catalysis, chemical biology, materials chemistry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "DOAJ now lists an APC (GBP 2,850) with waivers; the long-running RSC APC waiver appears to have ended. Check the RSC site."
+  },
+  {
+   "t": "Beilstein Journal of Organic Chemistry",
+   "p": "Beilstein-Institut",
+   "issn": "1860-5397",
+   "eissn": "1860-5397",
+   "f": [
+    "chemistry"
+   ],
+   "kw": "organic chemistry, synthesis, natural products, catalysis",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "diamond"
+  },
+  {
+   "t": "Beilstein Journal of Nanotechnology",
+   "p": "Beilstein-Institut",
+   "issn": "2190-4286",
+   "eissn": "2190-4286",
+   "f": [
+    "materials",
+    "chemistry"
+   ],
+   "kw": "nanotechnology, nanomaterials, nanoscience, surfaces",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "diamond"
+  },
+  {
+   "t": "Journal of the American Chemical Society",
+   "p": "American Chemical Society",
+   "issn": "0002-7863",
+   "eissn": "1520-5126",
+   "f": [
+    "chemistry"
+   ],
+   "kw": "chemistry, synthesis, catalysis, materials, chemical biology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Angewandte Chemie International Edition",
+   "p": "Wiley-VCH",
+   "issn": "1433-7851",
+   "eissn": "1521-3773",
+   "f": [
+    "chemistry"
+   ],
+   "kw": "chemistry, synthesis, catalysis, materials chemistry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Physical Chemistry Chemical Physics",
+   "p": "Royal Society of Chemistry",
+   "issn": "1463-9076",
+   "eissn": "1463-9084",
+   "f": [
+    "chemistry",
+    "physics"
+   ],
+   "kw": "physical chemistry, computational chemistry, spectroscopy, kinetics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Materials Chemistry A",
+   "p": "Royal Society of Chemistry",
+   "issn": "2050-7488",
+   "eissn": "2050-7496",
+   "f": [
+    "materials",
+    "energy",
+    "chemistry"
+   ],
+   "kw": "energy materials, batteries, catalysis, sustainability materials",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Nanoscale",
+   "p": "Royal Society of Chemistry",
+   "issn": "2040-3364",
+   "eissn": "2040-3372",
+   "f": [
+    "materials"
+   ],
+   "kw": "nanoscience, nanomaterials, nanomedicine, 2D materials",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Advanced Materials",
+   "p": "Wiley-VCH",
+   "issn": "0935-9648",
+   "eissn": "1521-4095",
+   "f": [
+    "materials"
+   ],
+   "kw": "advanced materials, nanomaterials, energy materials, biomaterials, electronics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Acta Materialia",
+   "p": "Elsevier",
+   "issn": "1359-6454",
+   "eissn": "1873-2453",
+   "f": [
+    "materials"
+   ],
+   "kw": "metallurgy, microstructure, alloys, mechanical behaviour, phase transformations",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Carbon",
+   "p": "Elsevier",
+   "issn": "0008-6223",
+   "eissn": "1873-3891",
+   "f": [
+    "materials"
+   ],
+   "kw": "carbon materials, graphene, carbon nanotubes, porous carbon",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Food Chemistry",
+   "p": "Elsevier",
+   "issn": "0308-8146",
+   "eissn": "1873-7072",
+   "f": [
+    "agri",
+    "chemistry"
+   ],
+   "kw": "food chemistry, food analysis, nutrition, bioactive compounds",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Annals of Mathematics",
+   "p": "Princeton University",
+   "issn": "0003-486X",
+   "eissn": "1939-8980",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "pure mathematics, number theory, geometry, analysis, topology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "subscription"
+  },
+  {
+   "t": "Journal of the European Mathematical Society",
+   "p": "EMS Press",
+   "issn": "1435-9855",
+   "eissn": "1435-9863",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "pure mathematics, applied mathematics, analysis, algebra, geometry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "s2o",
+   "note": "EMS Press Subscribe-to-Open: OA in years the model is funded; never an APC."
+  },
+  {
+   "t": "Inventiones Mathematicae",
+   "p": "Springer Nature",
+   "issn": "0020-9910",
+   "eissn": "1432-1297",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "pure mathematics, algebraic geometry, number theory, representation theory",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Electronic Journal of Probability",
+   "p": "IMS / Bernoulli Society",
+   "issn": "1083-6489",
+   "eissn": "1083-6489",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "probability, stochastic processes, random matrices, statistical physics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "DOAJ lists an APC of USD 675 with waivers available."
+  },
+  {
+   "t": "Electronic Journal of Combinatorics",
+   "p": "EJC",
+   "issn": "1077-8926",
+   "eissn": "1077-8926",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "combinatorics, graph theory, discrete mathematics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "diamond"
+  },
+  {
+   "t": "SIAM Journal on Numerical Analysis",
+   "p": "SIAM",
+   "issn": "0036-1429",
+   "eissn": "1095-7170",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "numerical analysis, finite elements, PDE discretization, approximation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "SIAM Journal on Scientific Computing",
+   "p": "SIAM",
+   "issn": "1064-8275",
+   "eissn": "1095-7197",
+   "f": [
+    "mathematics",
+    "engineering"
+   ],
+   "kw": "scientific computing, numerical methods, high-performance computing, linear algebra",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Computational Physics",
+   "p": "Elsevier",
+   "issn": "0021-9991",
+   "eissn": "1090-2716",
+   "f": [
+    "mathematics",
+    "physics"
+   ],
+   "kw": "computational physics, numerical methods, CFD, scientific machine learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Applied Mathematics and Computation",
+   "p": "Elsevier",
+   "issn": "0096-3003",
+   "eissn": "1873-5649",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "applied mathematics, numerical methods, dynamical systems, computation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Cell",
+   "p": "Cell Press",
+   "issn": "0092-8674",
+   "eissn": "1097-4172",
+   "f": [
+    "biology"
+   ],
+   "kw": "cell biology, molecular biology, genetics, immunology, neuroscience",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Development",
+   "p": "The Company of Biologists",
+   "issn": "0950-1991",
+   "eissn": "1477-9129",
+   "f": [
+    "biology"
+   ],
+   "kw": "developmental biology, stem cells, embryology, regeneration",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Cell Science",
+   "p": "The Company of Biologists",
+   "issn": "0021-9533",
+   "eissn": "1477-9137",
+   "f": [
+    "biology"
+   ],
+   "kw": "cell biology, cytoskeleton, membrane trafficking, cell signalling",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Experimental Biology",
+   "p": "The Company of Biologists",
+   "issn": "0022-0949",
+   "eissn": "1477-9145",
+   "f": [
+    "biology"
+   ],
+   "kw": "comparative physiology, biomechanics, animal behaviour, integrative biology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "New Phytologist",
+   "p": "Wiley / New Phytologist Foundation",
+   "issn": "0028-646X",
+   "eissn": "1469-8137",
+   "f": [
+    "biology",
+    "agri"
+   ],
+   "kw": "plant science, plant ecology, plant physiology, plant-microbe interactions",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Experimental Botany",
+   "p": "Oxford University Press",
+   "issn": "0022-0957",
+   "eissn": "1460-2431",
+   "f": [
+    "biology",
+    "agri"
+   ],
+   "kw": "plant biology, crop physiology, plant development, photosynthesis",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Molecular Ecology",
+   "p": "Wiley",
+   "issn": "0962-1083",
+   "eissn": "1365-294X",
+   "f": [
+    "biology",
+    "earth-env"
+   ],
+   "kw": "molecular ecology, population genetics, evolution, genomics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Global Change Biology",
+   "p": "Wiley",
+   "issn": "1354-1013",
+   "eissn": "1365-2486",
+   "f": [
+    "biology",
+    "earth-env"
+   ],
+   "kw": "climate change biology, ecosystems, biodiversity, carbon cycle",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "The FEBS Journal",
+   "p": "Wiley",
+   "issn": "1742-464X",
+   "eissn": "1742-4658",
+   "f": [
+    "biology"
+   ],
+   "kw": "biochemistry, molecular biology, structural biology, enzymology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Biosensors and Bioelectronics",
+   "p": "Elsevier",
+   "issn": "0956-5663",
+   "eissn": "1873-4235",
+   "f": [
+    "biology",
+    "biomedical",
+    "engineering"
+   ],
+   "kw": "biosensors, bioelectronics, point-of-care diagnostics, wearable sensors",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "International Journal of Biological Macromolecules",
+   "p": "Elsevier",
+   "issn": "0141-8130",
+   "eissn": "1879-0003",
+   "f": [
+    "biology",
+    "chemistry"
+   ],
+   "kw": "biopolymers, proteins, polysaccharides, macromolecules",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Acta Palaeontologica Polonica",
+   "p": "Institute of Paleobiology PAS",
+   "issn": "0567-7920",
+   "eissn": "1732-2421",
+   "f": [
+    "biology",
+    "earth-env"
+   ],
+   "kw": "palaeontology, palaeobiology, evolution, fossils",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "gold",
+   "note": "Nominal APC (about EUR 22) per DOAJ, waivers available."
+  },
+  {
+   "t": "The Lancet",
+   "p": "Elsevier",
+   "issn": "0140-6736",
+   "eissn": "1474-547X",
+   "f": [
+    "medicine"
+   ],
+   "kw": "general medicine, clinical trials, global health, public health",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "New England Journal of Medicine",
+   "p": "Massachusetts Medical Society",
+   "issn": "0028-4793",
+   "eissn": "1533-4406",
+   "f": [
+    "medicine"
+   ],
+   "kw": "general medicine, clinical trials, clinical research",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "subscription"
+  },
+  {
+   "t": "JAMA",
+   "p": "American Medical Association",
+   "issn": "0098-7484",
+   "eissn": "1538-3598",
+   "f": [
+    "medicine"
+   ],
+   "kw": "general medicine, clinical research, health policy",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "The BMJ",
+   "p": "BMJ Publishing Group",
+   "issn": "0959-8138",
+   "eissn": "1756-1833",
+   "f": [
+    "medicine"
+   ],
+   "kw": "general medicine, clinical research, evidence-based medicine, public health",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "Research articles are free to read; no APC for authors."
+  },
+  {
+   "t": "European Heart Journal",
+   "p": "Oxford University Press",
+   "issn": "0195-668X",
+   "eissn": "1522-9645",
+   "f": [
+    "medicine"
+   ],
+   "kw": "cardiology, cardiovascular medicine, heart failure",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Gut",
+   "p": "BMJ Publishing Group",
+   "issn": "0017-5749",
+   "eissn": "1468-3288",
+   "f": [
+    "medicine"
+   ],
+   "kw": "gastroenterology, hepatology, microbiome",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Brain",
+   "p": "Oxford University Press",
+   "issn": "0006-8950",
+   "eissn": "1460-2156",
+   "f": [
+    "medicine",
+    "biology"
+   ],
+   "kw": "neurology, neuroscience, neurodegeneration, clinical neurology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Bulletin of the World Health Organization",
+   "p": "World Health Organization",
+   "issn": "0042-9686",
+   "eissn": "1564-0604",
+   "f": [
+    "medicine"
+   ],
+   "kw": "global health, public health, health policy, epidemiology",
+   "idx": [
+    "SCIE",
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Eurosurveillance",
+   "p": "ECDC",
+   "issn": "1025-496X",
+   "eissn": "1560-7917",
+   "f": [
+    "medicine"
+   ],
+   "kw": "infectious disease surveillance, epidemiology, outbreaks, vaccination",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Emerging Infectious Diseases",
+   "p": "US CDC",
+   "issn": "1080-6040",
+   "eissn": "1080-6059",
+   "f": [
+    "medicine"
+   ],
+   "kw": "infectious diseases, epidemiology, zoonoses, antimicrobial resistance",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Preventing Chronic Disease",
+   "p": "US CDC",
+   "issn": "1545-1151",
+   "eissn": "1545-1151",
+   "f": [
+    "medicine"
+   ],
+   "kw": "chronic disease prevention, public health, health promotion",
+   "idx": [
+    "SCIE",
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Remote Sensing of Environment",
+   "p": "Elsevier",
+   "issn": "0034-4257",
+   "eissn": "1879-0704",
+   "f": [
+    "earth-env"
+   ],
+   "kw": "remote sensing, earth observation, land cover, satellite imagery",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "p": "Elsevier",
+   "issn": "0924-2716",
+   "eissn": "1872-8235",
+   "f": [
+    "earth-env",
+    "engineering"
+   ],
+   "kw": "photogrammetry, remote sensing, LiDAR, geospatial deep learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Hydrology",
+   "p": "Elsevier",
+   "issn": "0022-1694",
+   "eissn": "1879-2707",
+   "f": [
+    "earth-env"
+   ],
+   "kw": "hydrology, water resources, groundwater, floods, hydrological modelling",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Science of the Total Environment",
+   "p": "Elsevier",
+   "issn": "0048-9697",
+   "eissn": "1879-1026",
+   "f": [
+    "earth-env"
+   ],
+   "kw": "environmental science, pollution, ecotoxicology, climate",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Environmental Science & Technology",
+   "p": "American Chemical Society",
+   "issn": "0013-936X",
+   "eissn": "1520-5851",
+   "f": [
+    "earth-env",
+    "chemistry"
+   ],
+   "kw": "environmental chemistry, pollution, environmental technology, exposure",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Agricultural and Forest Meteorology",
+   "p": "Elsevier",
+   "issn": "0168-1923",
+   "eissn": "1873-2240",
+   "f": [
+    "agri",
+    "earth-env"
+   ],
+   "kw": "agrometeorology, forest meteorology, crop-climate interactions, evapotranspiration",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Computers and Electronics in Agriculture",
+   "p": "Elsevier",
+   "issn": "0168-1699",
+   "eissn": "1872-7107",
+   "f": [
+    "agri",
+    "cs-ai"
+   ],
+   "kw": "precision agriculture, agricultural robotics, crop monitoring, smart farming, deep learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Field Crops Research",
+   "p": "Elsevier",
+   "issn": "0378-4290",
+   "eissn": "1872-6852",
+   "f": [
+    "agri"
+   ],
+   "kw": "agronomy, crop physiology, crop yield, cropping systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Artificial Societies and Social Simulation",
+   "p": "JASSS",
+   "issn": "1460-7425",
+   "eissn": "1460-7425",
+   "f": [
+    "social",
+    "cs-ai"
+   ],
+   "kw": "agent-based modelling, social simulation, computational social science",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "DOAJ lists an APC (USD 1,300 / GBP 800 / EUR 1,000) with waivers."
+  },
+  {
+   "t": "Demographic Research",
+   "p": "Max Planck Institute for Demographic Research",
+   "issn": "1435-9871",
+   "eissn": "1435-9871",
+   "f": [
+    "social"
+   ],
+   "kw": "demography, population studies, fertility, mortality, migration",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Educational Technology & Society",
+   "p": "International Forum of Educational Technology & Society",
+   "issn": "1176-3647",
+   "eissn": "1436-4522",
+   "f": [
+    "social",
+    "cs-ai"
+   ],
+   "kw": "educational technology, e-learning, learning analytics, AI in education",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond"
+  },
+  {
+   "t": "Computers & Education",
+   "p": "Elsevier",
+   "issn": "0360-1315",
+   "eissn": "1873-782X",
+   "f": [
+    "social",
+    "cs-ai"
+   ],
+   "kw": "educational technology, online learning, learning analytics, AI in education",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "British Journal of Educational Technology",
+   "p": "Wiley",
+   "issn": "0007-1013",
+   "eissn": "1467-8535",
+   "f": [
+    "social"
+   ],
+   "kw": "educational technology, digital learning, learning design",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Management Science",
+   "p": "INFORMS",
+   "issn": "0025-1909",
+   "eissn": "1526-5501",
+   "f": [
+    "business"
+   ],
+   "kw": "management science, operations, finance, decision analysis",
+   "idx": [
+    "SSCI",
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Research Policy",
+   "p": "Elsevier",
+   "issn": "0048-7333",
+   "eissn": "1873-7625",
+   "f": [
+    "business",
+    "social"
+   ],
+   "kw": "innovation studies, science policy, technology management",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Technological Forecasting and Social Change",
+   "p": "Elsevier",
+   "issn": "0040-1625",
+   "eissn": "1873-5509",
+   "f": [
+    "business",
+    "social"
+   ],
+   "kw": "technology forecasting, innovation, digital transformation, foresight",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "Journal of Business Research",
+   "p": "Elsevier",
+   "issn": "0148-2963",
+   "eissn": "1873-7978",
+   "f": [
+    "business"
+   ],
+   "kw": "business research, marketing, management, consumer behaviour",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  },
+  {
+   "t": "International Journal of Information Management",
+   "p": "Elsevier",
+   "issn": "0268-4012",
+   "eissn": "1873-4707",
+   "f": [
+    "business",
+    "cs-ai"
+   ],
+   "kw": "information systems, digital transformation, AI adoption, analytics",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid"
+  }
+ ]
+}

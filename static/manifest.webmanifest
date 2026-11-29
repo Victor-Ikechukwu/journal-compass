@@ -1,0 +1,12 @@
+{
+  "name": "Journal Compass",
+  "short_name": "JournalCompass",
+  "description": "Find SCIE / Scopus Q1-Q2 journals with no-APC publishing routes and avoid predatory journals.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f4",
+  "theme_color": "#0f4c5c",
+  "icons": [
+    { "src": "/static/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

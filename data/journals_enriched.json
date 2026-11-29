@@ -1,0 +1,7544 @@
+{
+ "generated": "2026-11-30",
+ "journals": [
+  {
+   "t": "Journal of Machine Learning Research",
+   "p": "JMLR / Microtome",
+   "issn": "1532-4435",
+   "eissn": "1533-7928",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "machine learning, statistical learning, kernel methods, deep learning theory, optimization, probabilistic models",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S118988714",
+    "display_name": "Journal of Machine Learning Research",
+    "issn_l": "1532-4435",
+    "issns": [
+     "1532-4435",
+     "1533-7928"
+    ],
+    "publisher": "The MIT Press",
+    "homepage_url": "http://www.jmlr.org/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 1719,
+    "cited_by_count": 546458,
+    "h_index": 250,
+    "i10_index": 1437,
+    "two_yr_mean_citedness": 8.5,
+    "topics": [
+     "Machine Learning and Algorithms",
+     "Statistical Methods and Inference",
+     "Stochastic Gradient Optimization Techniques",
+     "Machine Learning and Data Classification",
+     "Bayesian Modeling and Causal Inference",
+     "Gaussian Processes and Bayesian Inference"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Mathematics"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Artificial Intelligence Research",
+   "p": "AI Access Foundation",
+   "issn": "1076-9757",
+   "eissn": "1943-5037",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "artificial intelligence, planning, knowledge representation, multi-agent systems, search, reasoning, machine learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S139930977",
+    "display_name": "Journal of Artificial Intelligence Research",
+    "issn_l": "1076-9757",
+    "issns": [
+     "1076-9757",
+     "1943-5037"
+    ],
+    "publisher": "AI Access Foundation",
+    "homepage_url": "http://www.jair.org/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 1899,
+    "cited_by_count": 245836,
+    "h_index": 196,
+    "i10_index": 1409,
+    "two_yr_mean_citedness": 8.95,
+    "topics": [
+     "Logic, Reasoning, and Knowledge",
+     "AI-based Problem Solving and Planning",
+     "Constraint Satisfaction and Optimization",
+     "Multi-Agent Systems and Negotiation",
+     "Reinforcement Learning in Robotics",
+     "Advanced Graph Theory Research"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "The Journal of Artificial Intelligence Research",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1943-5037"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Computational Linguistics",
+   "p": "MIT Press / ACL",
+   "issn": "0891-2017",
+   "eissn": "1530-9312",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "natural language processing, computational linguistics, language models, parsing, machine translation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S155526855",
+    "display_name": "Computational Linguistics",
+    "issn_l": "0891-2017",
+    "issns": [
+     "0891-2017",
+     "1530-9312"
+    ],
+    "publisher": "Association for Computational Linguistics",
+    "homepage_url": "http://mitpress.mit.edu/catalog/item/default.asp?ttype=4&tid=10",
+    "country": "US",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 1386,
+    "cited_by_count": 116443,
+    "h_index": 156,
+    "i10_index": 676,
+    "two_yr_mean_citedness": 33.46,
+    "topics": [
+     "Natural Language Processing Techniques",
+     "Syntax, Semantics, Linguistic Variation",
+     "Topic Modeling",
+     "Speech and dialogue systems",
+     "Speech Recognition and Synthesis",
+     "semigroups and automata theory"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Arts and Humanities"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Computational Linguistics",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY-NC-ND"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1530-9312"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Artificial Intelligence Review",
+   "p": "Springer Nature",
+   "issn": "0269-2821",
+   "eissn": "1573-7462",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "artificial intelligence survey, review, machine learning, deep learning, metaheuristics, fuzzy systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "Became fully open access (APC, list price about USD 3,190 per OpenAlex). Springer transformative agreements may cover it; confirm on the journal site.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S122814990",
+    "display_name": "Artificial Intelligence Review",
+    "issn_l": "0269-2821",
+    "issns": [
+     "0269-2821",
+     "1573-7462"
+    ],
+    "publisher": "Springer Science+Business Media",
+    "homepage_url": "https://link.springer.com/journal/10462",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3190,
+    "works_count": 3338,
+    "cited_by_count": 276276,
+    "h_index": 238,
+    "i10_index": 2312,
+    "two_yr_mean_citedness": 35.06,
+    "topics": [
+     "Metaheuristic Optimization Algorithms Research",
+     "Advanced Neural Network Applications",
+     "Topic Modeling",
+     "AI-based Problem Solving and Planning",
+     "Fuzzy and Soft Set Theory",
+     "Multi-Criteria Decision Making"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Decision Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "p": "IEEE",
+   "issn": "0162-8828",
+   "eissn": "1939-3539",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "computer vision, pattern recognition, machine learning, image understanding",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "IEEE: free within page limit; overlength page charges may apply.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S199944782",
+    "display_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "issn_l": "0162-8828",
+    "issns": [
+     "0162-8828",
+     "1939-3539",
+     "2160-9292"
+    ],
+    "publisher": "IEEE Computer Society",
+    "homepage_url": "http://www.computer.org/portal/web/tpami",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 12669,
+    "cited_by_count": 2329069,
+    "h_index": 605,
+    "i10_index": 9169,
+    "two_yr_mean_citedness": 28.89,
+    "topics": [
+     "Advanced Neural Network Applications",
+     "Advanced Vision and Imaging",
+     "Advanced Image and Video Retrieval Techniques",
+     "Domain Adaptation and Few-Shot Learning",
+     "3D Shape Modeling and Analysis",
+     "Image Retrieval and Classification Techniques"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Neural Networks and Learning Systems",
+   "p": "IEEE",
+   "issn": "2162-237X",
+   "eissn": "2162-2388",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "neural networks, deep learning, reinforcement learning, learning systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "IEEE: free within page limit; overlength page charges may apply.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4210175523",
+    "display_name": "IEEE Transactions on Neural Networks and Learning Systems",
+    "issn_l": "2162-237X",
+    "issns": [
+     "2162-237X",
+     "2162-2388"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://cis.ieee.org/ieee-transactions-on-neural-networks-and-learning-systems.html",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 9142,
+    "cited_by_count": 560293,
+    "h_index": 266,
+    "i10_index": 6536,
+    "two_yr_mean_citedness": 13.02,
+    "topics": [
+     "Neural Networks and Applications",
+     "Advanced Neural Network Applications",
+     "Domain Adaptation and Few-Shot Learning",
+     "Neural Networks Stability and Synchronization",
+     "Stability and Control of Uncertain Systems",
+     "Reinforcement Learning in Robotics"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Image Processing",
+   "p": "IEEE",
+   "issn": "1057-7149",
+   "eissn": "1941-0042",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "image processing, computer vision, image restoration, video, compression",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "IEEE: free within page limit; overlength page charges may apply.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4210173141",
+    "display_name": "IEEE Transactions on Image Processing",
+    "issn_l": "1057-7149",
+    "issns": [
+     "1057-7149",
+     "1941-0042"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://ieeexplore.ieee.org/servlet/opac?punumber=83",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 13543,
+    "cited_by_count": 1198017,
+    "h_index": 420,
+    "i10_index": 9551,
+    "two_yr_mean_citedness": 17.54,
+    "topics": [
+     "Image and Signal Denoising Methods",
+     "Advanced Neural Network Applications",
+     "Advanced Image Processing Techniques",
+     "Advanced Data Compression Techniques",
+     "Image Retrieval and Classification Techniques",
+     "Advanced Image and Video Retrieval Techniques"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Knowledge and Data Engineering",
+   "p": "IEEE",
+   "issn": "1041-4347",
+   "eissn": "1558-2191",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "data mining, databases, knowledge graphs, recommender systems, big data",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S30698027",
+    "display_name": "IEEE Transactions on Knowledge and Data Engineering",
+    "issn_l": "1041-4347",
+    "issns": [
+     "1041-4347",
+     "1558-2191",
+     "2326-3865"
+    ],
+    "publisher": "IEEE Computer Society",
+    "homepage_url": "https://www.computer.org/web/tkde",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 8166,
+    "cited_by_count": 578288,
+    "h_index": 297,
+    "i10_index": 5505,
+    "two_yr_mean_citedness": 15.52,
+    "topics": [
+     "Advanced Database Systems and Queries",
+     "Data Management and Algorithms",
+     "Data Mining Algorithms and Applications",
+     "Advanced Graph Neural Networks",
+     "Recommender Systems and Techniques",
+     "Graph Theory and Algorithms"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Cybernetics",
+   "p": "IEEE",
+   "issn": "2168-2267",
+   "eissn": "2168-2275",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "cybernetics, control, evolutionary computation, multi-agent systems, intelligent systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4210191041",
+    "display_name": "IEEE Transactions on Cybernetics",
+    "issn_l": "2168-2267",
+    "issns": [
+     "2168-2267",
+     "2168-2275"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://ieeexplore.ieee.org/servlet/opac?punumber=6221036",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 7368,
+    "cited_by_count": 430781,
+    "h_index": 255,
+    "i10_index": 5354,
+    "two_yr_mean_citedness": 11.85,
+    "topics": [
+     "Stability and Control of Uncertain Systems",
+     "Distributed Control Multi-Agent Systems",
+     "Neural Networks Stability and Synchronization",
+     "Adaptive Control of Nonlinear Systems",
+     "Metaheuristic Optimization Algorithms Research",
+     "Advanced Control Systems Optimization"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Fuzzy Systems",
+   "p": "IEEE",
+   "issn": "1063-6706",
+   "eissn": "1941-0034",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "fuzzy logic, fuzzy systems, uncertainty, soft computing",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S134177497",
+    "display_name": "IEEE Transactions on Fuzzy Systems",
+    "issn_l": "1063-6706",
+    "issns": [
+     "1063-6706",
+     "1941-0034"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://cis.ieee.org/ieee-transactions-on-fuzzy-systems.html",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 6321,
+    "cited_by_count": 423108,
+    "h_index": 262,
+    "i10_index": 4471,
+    "two_yr_mean_citedness": 10.6,
+    "topics": [
+     "Fuzzy Logic and Control Systems",
+     "Stability and Control of Uncertain Systems",
+     "Adaptive Control of Nonlinear Systems",
+     "Advanced Algebra and Logic",
+     "Fuzzy and Soft Set Theory",
+     "Multi-Criteria Decision Making"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Engineering",
+     "Decision Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Evolutionary Computation",
+   "p": "IEEE",
+   "issn": "1089-778X",
+   "eissn": "1941-0026",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "evolutionary algorithms, genetic algorithms, swarm intelligence, multi-objective optimization",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S93787993",
+    "display_name": "IEEE Transactions on Evolutionary Computation",
+    "issn_l": "1089-778X",
+    "issns": [
+     "1089-778X",
+     "1941-0026"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://cis.ieee.org/ieee-transactions-on-evolutionary-computation.html",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 3337,
+    "cited_by_count": 424068,
+    "h_index": 256,
+    "i10_index": 1816,
+    "two_yr_mean_citedness": 11.49,
+    "topics": [
+     "Metaheuristic Optimization Algorithms Research",
+     "Evolutionary Algorithms and Applications",
+     "Advanced Multi-Objective Optimization Algorithms",
+     "Evolution and Genetic Dynamics",
+     "Scheduling and Optimization Algorithms",
+     "Transportation Planning and Optimization"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Biochemistry, Genetics and Molecular Biology",
+     "Engineering",
+     "Social Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Internet of Things Journal",
+   "p": "IEEE",
+   "issn": "2327-4662",
+   "eissn": "2327-4662",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "internet of things, edge computing, sensor networks, wireless, cyber-physical systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S2480266640",
+    "display_name": "IEEE Internet of Things Journal",
+    "issn_l": "2327-4662",
+    "issns": [
+     "2327-4662",
+     "2372-2541"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6488907",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 20884,
+    "cited_by_count": 707404,
+    "h_index": 283,
+    "i10_index": 10806,
+    "two_yr_mean_citedness": 10.41,
+    "topics": [
+     "IoT and Edge/Fog Computing",
+     "Privacy-Preserving Technologies in Data",
+     "Reconfigurable Intelligent Surfaces and NOMA",
+     "Blockchain Technology Applications and Security",
+     "IoT Networks and Protocols",
+     "UAV Applications and Optimization"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Pattern Recognition",
+   "p": "Elsevier",
+   "issn": "0031-3203",
+   "eissn": "1873-5142",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "pattern recognition, computer vision, classification, deep learning, biometrics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S414566",
+    "display_name": "Pattern Recognition",
+    "issn_l": "0031-3203",
+    "issns": [
+     "0031-3203",
+     "1873-5142"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/pattern-recognition",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2590,
+    "works_count": 17073,
+    "cited_by_count": 856653,
+    "h_index": 320,
+    "i10_index": 10754,
+    "two_yr_mean_citedness": 12.03,
+    "topics": [
+     "Advanced Neural Network Applications",
+     "Advanced Image and Video Retrieval Techniques",
+     "Image Retrieval and Classification Techniques",
+     "Face and Expression Recognition",
+     "Domain Adaptation and Few-Shot Learning",
+     "Medical Image Segmentation Techniques"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Neural Networks",
+   "p": "Elsevier",
+   "issn": "0893-6080",
+   "eissn": "1879-2782",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "neural networks, computational neuroscience, deep learning, learning theory",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S123019304",
+    "display_name": "Neural Networks",
+    "issn_l": "0893-6080",
+    "issns": [
+     "0893-6080",
+     "1879-2782"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.elsevier.com/locate/neunet",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3110,
+    "works_count": 10664,
+    "cited_by_count": 567325,
+    "h_index": 268,
+    "i10_index": 5778,
+    "two_yr_mean_citedness": 9.29,
+    "topics": [
+     "Neural Networks and Applications",
+     "Advanced Neural Network Applications",
+     "Neural dynamics and brain function",
+     "Domain Adaptation and Few-Shot Learning",
+     "Machine Learning and ELM",
+     "Neural Networks Stability and Synchronization"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Neuroscience",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Expert Systems with Applications",
+   "p": "Elsevier",
+   "issn": "0957-4174",
+   "eissn": "1873-6793",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "expert systems, applied machine learning, decision support, optimization, intelligent applications",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S13144211",
+    "display_name": "Expert Systems with Applications",
+    "issn_l": "0957-4174",
+    "issns": [
+     "0957-4174",
+     "1873-6793"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/expert-systems-with-applications",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3500,
+    "works_count": 32972,
+    "cited_by_count": 1507015,
+    "h_index": 391,
+    "i10_index": 21616,
+    "two_yr_mean_citedness": 13.26,
+    "topics": [
+     "Advanced Neural Network Applications",
+     "Metaheuristic Optimization Algorithms Research",
+     "Multi-Criteria Decision Making",
+     "Topic Modeling",
+     "Recommender Systems and Techniques",
+     "Data Mining and Machine Learning Applications"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Decision Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Knowledge-Based Systems",
+   "p": "Elsevier",
+   "issn": "0950-7051",
+   "eissn": "1872-7409",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "knowledge-based systems, machine learning, data mining, decision making, recommender systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S10169007",
+    "display_name": "Knowledge-Based Systems",
+    "issn_l": "0950-7051",
+    "issns": [
+     "0950-7051",
+     "1872-7409"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/knowledge-based-systems",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3430,
+    "works_count": 14233,
+    "cited_by_count": 512054,
+    "h_index": 240,
+    "i10_index": 8312,
+    "two_yr_mean_citedness": 10.52,
+    "topics": [
+     "Advanced Neural Network Applications",
+     "Domain Adaptation and Few-Shot Learning",
+     "Topic Modeling",
+     "Advanced Graph Neural Networks",
+     "Recommender Systems and Techniques",
+     "Metaheuristic Optimization Algorithms Research"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Information Sciences",
+   "p": "Elsevier",
+   "issn": "0020-0255",
+   "eissn": "1872-6291",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "information science, intelligent systems, fuzzy sets, data mining, computational intelligence",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S192650101",
+    "display_name": "Information Sciences",
+    "issn_l": "0020-0255",
+    "issns": [
+     "0020-0255",
+     "1872-6291"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/information-sciences",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3200,
+    "works_count": 20069,
+    "cited_by_count": 873331,
+    "h_index": 300,
+    "i10_index": 13047,
+    "two_yr_mean_citedness": 7.46,
+    "topics": [
+     "Fuzzy and Soft Set Theory",
+     "Advanced Algebra and Logic",
+     "Rough Sets and Fuzzy Logic",
+     "Metaheuristic Optimization Algorithms Research",
+     "Multi-Criteria Decision Making",
+     "Stability and Control of Uncertain Systems"
+    ],
+    "oa_fields": [
+     "Decision Sciences",
+     "Computer Science",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Information Fusion",
+   "p": "Elsevier",
+   "issn": "1566-2535",
+   "eissn": "1872-6305",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "information fusion, multimodal learning, sensor fusion, explainable AI",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S7560371",
+    "display_name": "Information Fusion",
+    "issn_l": "1566-2535",
+    "issns": [
+     "1566-2535",
+     "1872-6305"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/information-fusion",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4740,
+    "works_count": 4774,
+    "cited_by_count": 301377,
+    "h_index": 239,
+    "i10_index": 2899,
+    "two_yr_mean_citedness": 24.72,
+    "topics": [
+     "Advanced Neural Network Applications",
+     "Advanced Image Fusion Techniques",
+     "Target Tracking and Data Fusion in Sensor Networks",
+     "Multimodal Machine Learning Applications",
+     "Multi-Criteria Decision Making",
+     "Domain Adaptation and Few-Shot Learning"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Engineering",
+     "Decision Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Applied Soft Computing",
+   "p": "Elsevier",
+   "issn": "1568-4946",
+   "eissn": "1872-9681",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "soft computing, metaheuristics, fuzzy systems, neural networks, optimization",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S140556538",
+    "display_name": "Applied Soft Computing",
+    "issn_l": "1568-4946",
+    "issns": [
+     "1568-4946",
+     "1872-9681"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/applied-soft-computing",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3730,
+    "works_count": 15231,
+    "cited_by_count": 616854,
+    "h_index": 253,
+    "i10_index": 9929,
+    "two_yr_mean_citedness": 10.32,
+    "topics": [
+     "Metaheuristic Optimization Algorithms Research",
+     "Advanced Multi-Objective Optimization Algorithms",
+     "Multi-Criteria Decision Making",
+     "Evolutionary Algorithms and Applications",
+     "Advanced Neural Network Applications",
+     "Fuzzy Logic and Control Systems"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Decision Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Engineering Applications of Artificial Intelligence",
+   "p": "Elsevier",
+   "issn": "0952-1976",
+   "eissn": "1873-6769",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "AI applications in engineering, fault diagnosis, intelligent control, deep learning applications",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S900972176",
+    "display_name": "Engineering Applications of Artificial Intelligence",
+    "issn_l": "0952-1976",
+    "issns": [
+     "0952-1976",
+     "1873-6769"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/engineering-applications-of-artificial-intelligence",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3200,
+    "works_count": 15136,
+    "cited_by_count": 397804,
+    "h_index": 204,
+    "i10_index": 8015,
+    "two_yr_mean_citedness": 12.07,
+    "topics": [
+     "Advanced Neural Network Applications",
+     "Fault Detection and Control Systems",
+     "Metaheuristic Optimization Algorithms Research",
+     "Machine Fault Diagnosis Techniques",
+     "Neural Networks and Applications",
+     "Multi-Criteria Decision Making"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Engineering",
+     "Decision Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Neurocomputing",
+   "p": "Elsevier",
+   "issn": "0925-2312",
+   "eissn": "1872-8286",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "neurocomputing, deep learning, neural networks, computer vision, machine learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S45693802",
+    "display_name": "Neurocomputing",
+    "issn_l": "0925-2312",
+    "issns": [
+     "0925-2312",
+     "1872-8286"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.elsevier.com/locate/neucom",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2670,
+    "works_count": 27570,
+    "cited_by_count": 924027,
+    "h_index": 277,
+    "i10_index": 15988,
+    "two_yr_mean_citedness": 9.96,
+    "topics": [
+     "Neural Networks and Applications",
+     "Advanced Neural Network Applications",
+     "Neural Networks Stability and Synchronization",
+     "Stability and Control of Uncertain Systems",
+     "Domain Adaptation and Few-Shot Learning",
+     "Neural dynamics and brain function"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Engineering",
+     "Neuroscience"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Artificial Intelligence",
+   "p": "Elsevier",
+   "issn": "0004-3702",
+   "eissn": "1872-7921",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "artificial intelligence theory, reasoning, knowledge representation, planning, game theory",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S196139623",
+    "display_name": "Artificial Intelligence",
+    "issn_l": "0004-3702",
+    "issns": [
+     "0004-3702",
+     "1872-7921"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.elsevier.com/locate/artint",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4260,
+    "works_count": 4861,
+    "cited_by_count": 517461,
+    "h_index": 320,
+    "i10_index": 2947,
+    "two_yr_mean_citedness": 7.39,
+    "topics": [
+     "Logic, Reasoning, and Knowledge",
+     "AI-based Problem Solving and Planning",
+     "Constraint Satisfaction and Optimization",
+     "Multi-Agent Systems and Negotiation",
+     "Bayesian Modeling and Causal Inference",
+     "Advanced Graph Theory Research"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Computer Science Review",
+   "p": "Elsevier",
+   "issn": "1574-0137",
+   "eissn": "1876-7745",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "computer science surveys, reviews, algorithms, systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S73121659",
+    "display_name": "Computer Science Review",
+    "issn_l": "1574-0137",
+    "issns": [
+     "1574-0137",
+     "1876-7745"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/computer-science-review",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4190,
+    "works_count": 839,
+    "cited_by_count": 66897,
+    "h_index": 136,
+    "i10_index": 520,
+    "two_yr_mean_citedness": 31.11,
+    "topics": [
+     "Complexity and Algorithms in Graphs",
+     "IoT and Edge/Fog Computing",
+     "Network Security and Intrusion Detection",
+     "Topic Modeling",
+     "Advanced Graph Theory Research",
+     "Blockchain Technology Applications and Security"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Future Generation Computer Systems",
+   "p": "Elsevier",
+   "issn": "0167-739X",
+   "eissn": "1872-7115",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "distributed computing, cloud, edge computing, blockchain, high-performance computing",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S186357190",
+    "display_name": "Future Generation Computer Systems",
+    "issn_l": "0167-739X",
+    "issns": [
+     "0167-739X",
+     "1872-7115"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/future-generation-computer-systems",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3000,
+    "works_count": 9395,
+    "cited_by_count": 419883,
+    "h_index": 237,
+    "i10_index": 5610,
+    "two_yr_mean_citedness": 9.52,
+    "topics": [
+     "Distributed and Parallel Computing Systems",
+     "Cloud Computing and Resource Management",
+     "Parallel Computing and Optimization Techniques",
+     "IoT and Edge/Fog Computing",
+     "Energy Efficiency in Computing",
+     "Distributed systems and fault tolerance"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Computers & Security",
+   "p": "Elsevier",
+   "issn": "0167-4048",
+   "eissn": "1872-6208",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "cybersecurity, intrusion detection, malware, privacy, network security",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S12529635",
+    "display_name": "Computers & Security",
+    "issn_l": "0167-4048",
+    "issns": [
+     "0167-4048",
+     "1872-6208"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/computers-and-security",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3100,
+    "works_count": 9970,
+    "cited_by_count": 247144,
+    "h_index": 206,
+    "i10_index": 3457,
+    "two_yr_mean_citedness": 13.04,
+    "topics": [
+     "Information and Cyber Security",
+     "Network Security and Intrusion Detection",
+     "Security and Verification in Computing",
+     "Cybersecurity and Information Systems",
+     "User Authentication and Security Systems",
+     "Privacy, Security, and Data Protection"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Social Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Information Processing & Management",
+   "p": "Elsevier",
+   "issn": "0306-4573",
+   "eissn": "1873-5371",
+   "f": [
+    "cs-ai",
+    "social"
+   ],
+   "kw": "information retrieval, text mining, NLP, recommender systems, information behaviour",
+   "idx": [
+    "SCIE",
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S174847851",
+    "display_name": "Information Processing & Management",
+    "issn_l": "0020-0271",
+    "issns": [
+     "0020-0271",
+     "0306-4573",
+     "1873-5371",
+     "1878-4089"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.journals.elsevier.com/information-processing-and-management/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3670,
+    "works_count": 7201,
+    "cited_by_count": 268951,
+    "h_index": 204,
+    "i10_index": 3736,
+    "two_yr_mean_citedness": 11.03,
+    "topics": [
+     "Information Retrieval and Search Behavior",
+     "Topic Modeling",
+     "Library Services and Librarianship",
+     "Recommender Systems and Techniques",
+     "Natural Language Processing Techniques",
+     "Advanced Text Analysis Techniques"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Social Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Medical Image Analysis",
+   "p": "Elsevier",
+   "issn": "1361-8415",
+   "eissn": "1361-8423",
+   "f": [
+    "cs-ai",
+    "biomedical"
+   ],
+   "kw": "medical image analysis, segmentation, registration, deep learning in radiology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S116571295",
+    "display_name": "Medical Image Analysis",
+    "issn_l": "1361-8415",
+    "issns": [
+     "1361-8415",
+     "1361-8423",
+     "1361-8431"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/medical-image-analysis",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4170,
+    "works_count": 4138,
+    "cited_by_count": 368064,
+    "h_index": 248,
+    "i10_index": 3062,
+    "two_yr_mean_citedness": 21.94,
+    "topics": [
+     "Medical Image Segmentation Techniques",
+     "Advanced MRI Techniques and Applications",
+     "Advanced Neural Network Applications",
+     "AI in cancer detection",
+     "Medical Imaging and Analysis",
+     "Domain Adaptation and Few-Shot Learning"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Medicine",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Computers in Biology and Medicine",
+   "p": "Elsevier",
+   "issn": "0010-4825",
+   "eissn": "1879-0534",
+   "f": [
+    "cs-ai",
+    "biomedical"
+   ],
+   "kw": "biomedical computing, medical AI, bioinformatics, signal processing, health informatics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S44278595",
+    "display_name": "Computers in Biology and Medicine",
+    "issn_l": "0010-4825",
+    "issns": [
+     "0010-4825",
+     "1879-0534"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/computers-in-biology-and-medicine",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3080,
+    "works_count": 12139,
+    "cited_by_count": 371930,
+    "h_index": 208,
+    "i10_index": 7103,
+    "two_yr_mean_citedness": 9.79,
+    "topics": [
+     "Medical Image Segmentation Techniques",
+     "Artificial Intelligence in Healthcare",
+     "AI in cancer detection",
+     "Computational Drug Discovery Methods",
+     "Advanced Neural Network Applications",
+     "ECG Monitoring and Analysis"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Health Professions",
+     "Pharmacology, Toxicology and Pharmaceutics",
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Machine Learning",
+   "p": "Springer Nature",
+   "issn": "0885-6125",
+   "eissn": "1573-0565",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "machine learning, learning theory, statistical learning, data mining",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S62148650",
+    "display_name": "Machine Learning",
+    "issn_l": "0885-6125",
+    "issns": [
+     "0885-6125",
+     "1573-0565"
+    ],
+    "publisher": "Springer Science+Business Media",
+    "homepage_url": "http://www.springer.com/west/home/computer/artificial?SGWID=4-147-70-35726603-0",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3290,
+    "works_count": 3148,
+    "cited_by_count": 744820,
+    "h_index": 268,
+    "i10_index": 1980,
+    "two_yr_mean_citedness": 9.23,
+    "topics": [
+     "Machine Learning and Algorithms",
+     "Machine Learning and Data Classification",
+     "Data Mining Algorithms and Applications",
+     "Reinforcement Learning in Robotics",
+     "Domain Adaptation and Few-Shot Learning",
+     "Stochastic Gradient Optimization Techniques"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Neural Computing and Applications",
+   "p": "Springer Nature",
+   "issn": "0941-0643",
+   "eissn": "1433-3058",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "neural network applications, deep learning, soft computing, optimization",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S147897268",
+    "display_name": "Neural Computing and Applications",
+    "issn_l": "0941-0643",
+    "issns": [
+     "0941-0643",
+     "1433-3058"
+    ],
+    "publisher": "Springer Science+Business Media",
+    "homepage_url": "https://www.springer.com/journal/521",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3290,
+    "works_count": 12844,
+    "cited_by_count": 389112,
+    "h_index": 211,
+    "i10_index": 7499,
+    "two_yr_mean_citedness": 7.1,
+    "topics": [
+     "Neural Networks and Applications",
+     "Advanced Neural Network Applications",
+     "Metaheuristic Optimization Algorithms Research",
+     "Machine Learning and ELM",
+     "Topic Modeling",
+     "Artificial Intelligence in Healthcare"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Health Professions"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Applied Intelligence",
+   "p": "Springer Nature",
+   "issn": "0924-669X",
+   "eissn": "1573-7497",
+   "f": [
+    "cs-ai"
+   ],
+   "kw": "applied artificial intelligence, intelligent systems, machine learning applications",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S74726891",
+    "display_name": "Applied Intelligence",
+    "issn_l": "0924-669X",
+    "issns": [
+     "0924-669X",
+     "1573-7497"
+    ],
+    "publisher": "Springer Science+Business Media",
+    "homepage_url": "https://link.springer.com/journal/10489",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3190,
+    "works_count": 8029,
+    "cited_by_count": 181274,
+    "h_index": 142,
+    "i10_index": 4245,
+    "two_yr_mean_citedness": 4.8,
+    "topics": [
+     "Advanced Neural Network Applications",
+     "Metaheuristic Optimization Algorithms Research",
+     "Domain Adaptation and Few-Shot Learning",
+     "Machine Learning and Data Classification",
+     "Topic Modeling",
+     "Advanced Graph Neural Networks"
+    ],
+    "oa_fields": [
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Access",
+   "p": "IEEE",
+   "issn": "2169-3536",
+   "eissn": "2169-3536",
+   "f": [
+    "cs-ai",
+    "engineering"
+   ],
+   "kw": "multidisciplinary engineering, computing, communications",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "APC required.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S2485537415",
+    "display_name": "IEEE Access",
+    "issn_l": "2169-3536",
+    "issns": [
+     "2169-3536"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://ieeexplore.ieee.org/servlet/opac?punumber=6287639",
+    "country": "US",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 2075,
+    "works_count": 114898,
+    "cited_by_count": 3234508,
+    "h_index": 435,
+    "i10_index": 63140,
+    "two_yr_mean_citedness": 8.49,
+    "topics": [
+     "Advanced Neural Network Applications",
+     "IoT and Edge/Fog Computing",
+     "Antenna Design and Analysis",
+     "Topic Modeling",
+     "Metaheuristic Optimization Algorithms Research",
+     "Microgrid Control and Optimization"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Engineering"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "IEEE Access",
+    "has_apc": true,
+    "apc_max": [
+     "2160 USD"
+    ],
+    "has_waiver": true,
+    "license": [
+     "CC BY",
+     "CC BY-NC-ND"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/2169-3536"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Industrial Electronics",
+   "p": "IEEE",
+   "issn": "0278-0046",
+   "eissn": "1557-9948",
+   "f": [
+    "engineering",
+    "energy"
+   ],
+   "kw": "power electronics, motor drives, industrial control, mechatronics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S58031724",
+    "display_name": "IEEE Transactions on Industrial Electronics",
+    "issn_l": "0278-0046",
+    "issns": [
+     "0278-0046",
+     "1557-9948"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://ieeexplore.ieee.org/servlet/opac?punumber=41",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 22597,
+    "cited_by_count": 1524907,
+    "h_index": 409,
+    "i10_index": 16365,
+    "two_yr_mean_citedness": 8.11,
+    "topics": [
+     "Multilevel Inverters and Converters",
+     "Advanced DC-DC Converters",
+     "Sensorless Control of Electric Motors",
+     "Electric Motor Design and Analysis",
+     "Power Quality and Harmonics",
+     "Microgrid Control and Optimization"
+    ],
+    "oa_fields": [
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Power Electronics",
+   "p": "IEEE",
+   "issn": "0885-8993",
+   "eissn": "1941-0107",
+   "f": [
+    "engineering",
+    "energy"
+   ],
+   "kw": "power converters, inverters, wide-bandgap devices, power electronics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S29875816",
+    "display_name": "IEEE Transactions on Power Electronics",
+    "issn_l": "0885-8993",
+    "issns": [
+     "0885-8993",
+     "1941-0107"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://ieeexplore.ieee.org/servlet/opac?punumber=63",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 21822,
+    "cited_by_count": 1333391,
+    "h_index": 390,
+    "i10_index": 15357,
+    "two_yr_mean_citedness": 7.9,
+    "topics": [
+     "Advanced DC-DC Converters",
+     "Multilevel Inverters and Converters",
+     "Wireless Power Transfer Systems",
+     "Power Quality and Harmonics",
+     "Sensorless Control of Electric Motors",
+     "Microgrid Control and Optimization"
+    ],
+    "oa_fields": [
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Smart Grid",
+   "p": "IEEE",
+   "issn": "1949-3053",
+   "eissn": "1949-3061",
+   "f": [
+    "engineering",
+    "energy"
+   ],
+   "kw": "smart grid, power systems, demand response, microgrids, energy management",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S59604973",
+    "display_name": "IEEE Transactions on Smart Grid",
+    "issn_l": "1949-3053",
+    "issns": [
+     "1949-3053",
+     "1949-3061"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5165411",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 7040,
+    "cited_by_count": 577582,
+    "h_index": 305,
+    "i10_index": 5427,
+    "two_yr_mean_citedness": 12.4,
+    "topics": [
+     "Smart Grid Energy Management",
+     "Microgrid Control and Optimization",
+     "Optimal Power Flow Distribution",
+     "Electric Power System Optimization",
+     "Power System Optimization and Stability",
+     "Smart Grid Security and Resilience"
+    ],
+    "oa_fields": [
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Signal Processing",
+   "p": "IEEE",
+   "issn": "1053-587X",
+   "eissn": "1941-0476",
+   "f": [
+    "engineering"
+   ],
+   "kw": "signal processing, estimation, detection, array processing, graph signal processing",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "IEEE Signal Processing Society: overlength page charges apply.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S168680287",
+    "display_name": "IEEE Transactions on Signal Processing",
+    "issn_l": "1053-587X",
+    "issns": [
+     "1053-587X",
+     "1941-0476"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://www.signalprocessingsociety.org/publications/periodicals/tsp/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 17848,
+    "cited_by_count": 1117263,
+    "h_index": 385,
+    "i10_index": 12064,
+    "two_yr_mean_citedness": 7.88,
+    "topics": [
+     "Advanced Adaptive Filtering Techniques",
+     "Digital Filter Design and Implementation",
+     "Sparse and Compressive Sensing Techniques",
+     "Mathematical Analysis and Transform Methods",
+     "Radar Systems and Signal Processing",
+     "Direction-of-Arrival Estimation Techniques"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Mathematics",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Wireless Communications",
+   "p": "IEEE",
+   "issn": "1536-1276",
+   "eissn": "1558-2248",
+   "f": [
+    "engineering"
+   ],
+   "kw": "wireless communications, 5G, 6G, MIMO, channel modelling",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S63459445",
+    "display_name": "IEEE Transactions on Wireless Communications",
+    "issn_l": "1536-1276",
+    "issns": [
+     "1536-1276",
+     "1558-2248"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://www.comsoc.org/twc/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 15650,
+    "cited_by_count": 817489,
+    "h_index": 320,
+    "i10_index": 10898,
+    "two_yr_mean_citedness": 13.99,
+    "topics": [
+     "MIMO-OFDM Transmission and Space-Time Coding",
+     "Advanced MIMO Systems Optimization",
+     "Reconfigurable Intelligent Surfaces and NOMA",
+     "Advanced Wireless Network Optimization",
+     "Millimeter-Wave Propagation and Modeling",
+     "Wireless Communication Networks Research"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Vehicular Technology",
+   "p": "IEEE",
+   "issn": "0018-9545",
+   "eissn": "1939-9359",
+   "f": [
+    "engineering"
+   ],
+   "kw": "vehicular networks, electric vehicles, mobile communications, V2X",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S10936095",
+    "display_name": "IEEE Transactions on Vehicular Technology",
+    "issn_l": "0018-9545",
+    "issns": [
+     "0018-9545",
+     "1939-9359"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": null,
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 23630,
+    "cited_by_count": 913773,
+    "h_index": 303,
+    "i10_index": 15058,
+    "two_yr_mean_citedness": 9.09,
+    "topics": [
+     "MIMO-OFDM Transmission and Space-Time Coding",
+     "Wireless Communication Networks Research",
+     "Reconfigurable Intelligent Surfaces and NOMA",
+     "Advanced MIMO Systems Optimization",
+     "Advanced Wireless Network Optimization",
+     "Millimeter-Wave Propagation and Modeling"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Biomedical Engineering",
+   "p": "IEEE",
+   "issn": "0018-9294",
+   "eissn": "1558-2531",
+   "f": [
+    "engineering",
+    "biomedical"
+   ],
+   "kw": "biomedical engineering, medical devices, biosignals, neural engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S5240358",
+    "display_name": "IEEE Transactions on Biomedical Engineering",
+    "issn_l": "0018-9294",
+    "issns": [
+     "0018-9294",
+     "1558-2531"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 15628,
+    "cited_by_count": 782171,
+    "h_index": 335,
+    "i10_index": 9536,
+    "two_yr_mean_citedness": 4.41,
+    "topics": [
+     "EEG and Brain-Computer Interfaces",
+     "ECG Monitoring and Analysis",
+     "Neuroscience and Neural Engineering",
+     "Non-Invasive Vital Sign Monitoring",
+     "Muscle activation and electromyography studies",
+     "Medical Image Segmentation Techniques"
+    ],
+    "oa_fields": [
+     "Neuroscience",
+     "Medicine",
+     "Engineering",
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Geoscience and Remote Sensing",
+   "p": "IEEE",
+   "issn": "0196-2892",
+   "eissn": "1558-0644",
+   "f": [
+    "engineering",
+    "earth-env"
+   ],
+   "kw": "remote sensing, SAR, hyperspectral imaging, geoscience",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S111326731",
+    "display_name": "IEEE Transactions on Geoscience and Remote Sensing",
+    "issn_l": "0196-2892",
+    "issns": [
+     "0196-2892",
+     "1558-0644"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://ieeexplore.ieee.org/servlet/opac?punumber=36",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 27903,
+    "cited_by_count": 1403652,
+    "h_index": 418,
+    "i10_index": 17819,
+    "two_yr_mean_citedness": 11.0,
+    "topics": [
+     "Remote-Sensing Image Classification",
+     "Synthetic Aperture Radar (SAR) Applications and Techniques",
+     "Advanced SAR Imaging Techniques",
+     "Advanced Neural Network Applications",
+     "Soil Moisture and Remote Sensing",
+     "Satellite Image Processing and Photogrammetry"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Earth and Planetary Sciences",
+     "Engineering",
+     "Environmental Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Mechanical Systems and Signal Processing",
+   "p": "Elsevier",
+   "issn": "0888-3270",
+   "eissn": "1096-1216",
+   "f": [
+    "engineering"
+   ],
+   "kw": "vibration, condition monitoring, fault diagnosis, structural dynamics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S128368299",
+    "display_name": "Mechanical Systems and Signal Processing",
+    "issn_l": "0888-3270",
+    "issns": [
+     "0888-3270",
+     "1096-1216"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/mechanical-systems-and-signal-processing",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4730,
+    "works_count": 13821,
+    "cited_by_count": 675882,
+    "h_index": 268,
+    "i10_index": 9992,
+    "two_yr_mean_citedness": 11.26,
+    "topics": [
+     "Structural Health Monitoring Techniques",
+     "Machine Fault Diagnosis Techniques",
+     "Vibration and Dynamic Analysis",
+     "Control Systems and Identification",
+     "Gear and Bearing Dynamics Analysis",
+     "Fault Detection and Control Systems"
+    ],
+    "oa_fields": [
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Sound and Vibration",
+   "p": "Elsevier",
+   "issn": "0022-460X",
+   "eissn": "1095-8568",
+   "f": [
+    "engineering"
+   ],
+   "kw": "acoustics, vibration, noise control, structural dynamics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S99182027",
+    "display_name": "Journal of Sound and Vibration",
+    "issn_l": "0022-460X",
+    "issns": [
+     "0022-460X",
+     "1095-8568"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.sciencedirect.com/science/journal/0022460x",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4190,
+    "works_count": 29591,
+    "cited_by_count": 1023800,
+    "h_index": 289,
+    "i10_index": 18163,
+    "two_yr_mean_citedness": 5.88,
+    "topics": [
+     "Vibration and Dynamic Analysis",
+     "Acoustic Wave Phenomena Research",
+     "Aeroelasticity and Vibration Control",
+     "Composite Structure Analysis and Optimization",
+     "Vehicle Noise and Vibration Control",
+     "Elasticity and Wave Propagation"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Signal Processing",
+   "p": "Elsevier",
+   "issn": "0165-1684",
+   "eissn": "1872-7557",
+   "f": [
+    "engineering"
+   ],
+   "kw": "signal processing, filtering, estimation, audio, image processing",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S154637859",
+    "display_name": "Signal Processing",
+    "issn_l": "0165-1684",
+    "issns": [
+     "0165-1684",
+     "1872-7557"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/signal-processing",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3190,
+    "works_count": 12084,
+    "cited_by_count": 361432,
+    "h_index": 207,
+    "i10_index": 6462,
+    "two_yr_mean_citedness": 4.56,
+    "topics": [
+     "Advanced Adaptive Filtering Techniques",
+     "Digital Filter Design and Implementation",
+     "Mathematical Analysis and Transform Methods",
+     "Radar Systems and Signal Processing",
+     "Sparse and Compressive Sensing Techniques",
+     "Direction-of-Arrival Estimation Techniques"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Mathematics",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Biomedical Signal Processing and Control",
+   "p": "Elsevier",
+   "issn": "1746-8094",
+   "eissn": "1746-8108",
+   "f": [
+    "engineering",
+    "biomedical"
+   ],
+   "kw": "biomedical signal processing, ECG, EEG, medical imaging, physiological control",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S8427965",
+    "display_name": "Biomedical Signal Processing and Control",
+    "issn_l": "1746-8094",
+    "issns": [
+     "1746-8094",
+     "1746-8108"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/biomedical-signal-processing-and-control",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2590,
+    "works_count": 10918,
+    "cited_by_count": 246849,
+    "h_index": 168,
+    "i10_index": 5268,
+    "two_yr_mean_citedness": 8.87,
+    "topics": [
+     "Medical Image Segmentation Techniques",
+     "EEG and Brain-Computer Interfaces",
+     "ECG Monitoring and Analysis",
+     "AI in cancer detection",
+     "Emotion and Mood Recognition",
+     "Advanced Neural Network Applications"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Neuroscience",
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Measurement",
+   "p": "Elsevier",
+   "issn": "0263-2241",
+   "eissn": "1873-412X",
+   "f": [
+    "engineering"
+   ],
+   "kw": "measurement science, instrumentation, sensors, metrology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S147767848",
+    "display_name": "Measurement",
+    "issn_l": "0263-2241",
+    "issns": [
+     "0263-2241",
+     "1873-412X"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/measurement",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3760,
+    "works_count": 22951,
+    "cited_by_count": 506581,
+    "h_index": 186,
+    "i10_index": 11879,
+    "two_yr_mean_citedness": 7.15,
+    "topics": [
+     "Machine Fault Diagnosis Techniques",
+     "Advanced Measurement and Metrology Techniques",
+     "Optical measurement and interference techniques",
+     "Fault Detection and Control Systems",
+     "Structural Health Monitoring Techniques",
+     "Sensor Technology and Measurement Systems"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Computer Science",
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Composite Structures",
+   "p": "Elsevier",
+   "issn": "0263-8223",
+   "eissn": "1879-1085",
+   "f": [
+    "engineering",
+    "materials"
+   ],
+   "kw": "composite materials, structural mechanics, laminates, failure analysis",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S52363224",
+    "display_name": "Composite Structures",
+    "issn_l": "0263-8223",
+    "issns": [
+     "0263-8223",
+     "1879-1085"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/composite-structures",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4660,
+    "works_count": 20135,
+    "cited_by_count": 872463,
+    "h_index": 248,
+    "i10_index": 15825,
+    "two_yr_mean_citedness": 8.35,
+    "topics": [
+     "Mechanical Behavior of Composites",
+     "Composite Structure Analysis and Optimization",
+     "Cellular and Composite Structures",
+     "Aeroelasticity and Vibration Control",
+     "Fiber-reinforced polymer composites",
+     "Composite Material Mechanics"
+    ],
+    "oa_fields": [
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Construction and Building Materials",
+   "p": "Elsevier",
+   "issn": "0950-0618",
+   "eissn": "1879-0526",
+   "f": [
+    "engineering",
+    "materials"
+   ],
+   "kw": "concrete, cement, construction materials, durability, civil engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S29980478",
+    "display_name": "Construction and Building Materials",
+    "issn_l": "0950-0618",
+    "issns": [
+     "0950-0618",
+     "1879-0526"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/construction-and-building-materials",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4540,
+    "works_count": 48304,
+    "cited_by_count": 2441521,
+    "h_index": 382,
+    "i10_index": 37016,
+    "two_yr_mean_citedness": 10.02,
+    "topics": [
+     "Concrete and Cement Materials Research",
+     "Innovative concrete reinforcement materials",
+     "Structural Behavior of Reinforced Concrete",
+     "Asphalt Pavement Performance Evaluation",
+     "Materials Engineering and Processing",
+     "Geotechnical and construction materials studies"
+    ],
+    "oa_fields": [
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Automation in Construction",
+   "p": "Elsevier",
+   "issn": "0926-5805",
+   "eissn": "1872-7891",
+   "f": [
+    "engineering"
+   ],
+   "kw": "construction automation, BIM, robotics, digital twin, civil engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S172073041",
+    "display_name": "Automation in Construction",
+    "issn_l": "0926-5805",
+    "issns": [
+     "0926-5805",
+     "1872-7891"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/automation-in-construction",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5490,
+    "works_count": 7137,
+    "cited_by_count": 485317,
+    "h_index": 276,
+    "i10_index": 5401,
+    "two_yr_mean_citedness": 17.21,
+    "topics": [
+     "BIM and Construction Integration",
+     "Infrastructure Maintenance and Monitoring",
+     "Construction Project Management and Performance",
+     "Architecture and Computational Design",
+     "3D Surveying and Cultural Heritage",
+     "3D Modeling in Geospatial Applications"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Decision Sciences",
+     "Earth and Planetary Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "International Journal of Heat and Mass Transfer",
+   "p": "Elsevier",
+   "issn": "0017-9310",
+   "eissn": "1879-2189",
+   "f": [
+    "engineering"
+   ],
+   "kw": "heat transfer, mass transfer, thermal engineering, CFD, nanofluids",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S90999920",
+    "display_name": "International Journal of Heat and Mass Transfer",
+    "issn_l": "0017-9310",
+    "issns": [
+     "0017-9310",
+     "1879-2189"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/international-journal-of-heat-and-mass-transfer",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4220,
+    "works_count": 36474,
+    "cited_by_count": 1584881,
+    "h_index": 345,
+    "i10_index": 26156,
+    "two_yr_mean_citedness": 7.24,
+    "topics": [
+     "Heat Transfer and Optimization",
+     "Heat Transfer and Boiling Studies",
+     "Heat Transfer and Numerical Methods",
+     "Heat Transfer Mechanisms",
+     "Fluid Dynamics and Turbulent Flows",
+     "Heat and Mass Transfer in Porous Media"
+    ],
+    "oa_fields": [
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Chemical Engineering Journal",
+   "p": "Elsevier",
+   "issn": "1385-8947",
+   "eissn": "1873-3212",
+   "f": [
+    "engineering",
+    "chemistry"
+   ],
+   "kw": "chemical engineering, catalysis, separation, reaction engineering, environmental engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S149937609",
+    "display_name": "Chemical Engineering Journal",
+    "issn_l": "1385-8947",
+    "issns": [
+     "1385-8947",
+     "1873-3212"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/chemical-engineering-journal",
+    "country": "CH",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4830,
+    "works_count": 80715,
+    "cited_by_count": 3743544,
+    "h_index": 409,
+    "i10_index": 57339,
+    "two_yr_mean_citedness": 13.09,
+    "topics": [
+     "Advanced oxidation water treatment",
+     "Advanced Photocatalysis Techniques",
+     "Electrocatalysts for Energy Conversion",
+     "Adsorption and biosorption for pollutant removal",
+     "Lithium- and Sodium-Ion Battery Electrodes",
+     "Environmental remediation with nanomaterials"
+    ],
+    "oa_fields": [
+     "Environmental Science",
+     "Energy",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Sensors and Actuators B: Chemical",
+   "p": "Elsevier",
+   "issn": "0925-4005",
+   "eissn": "1873-3077",
+   "f": [
+    "engineering",
+    "chemistry"
+   ],
+   "kw": "chemical sensors, biosensors, gas sensors, microfluidics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S98455728",
+    "display_name": "Sensors and Actuators B Chemical",
+    "issn_l": "0925-4005",
+    "issns": [
+     "0925-4005",
+     "1873-3077"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/sensors-and-actuators-b-chemical",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5010,
+    "works_count": 38017,
+    "cited_by_count": 1758705,
+    "h_index": 289,
+    "i10_index": 30718,
+    "two_yr_mean_citedness": 8.65,
+    "topics": [
+     "Gas Sensing Nanomaterials and Sensors",
+     "Analytical Chemistry and Sensors",
+     "Electrochemical sensors and biosensors",
+     "Advanced biosensing and bioanalysis techniques",
+     "Molecular Sensors and Ion Detection",
+     "Electrochemical Analysis and Applications"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Chemistry",
+     "Biochemistry, Genetics and Molecular Biology"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Water Research",
+   "p": "Elsevier",
+   "issn": "0043-1354",
+   "eissn": "1879-2448",
+   "f": [
+    "engineering",
+    "earth-env"
+   ],
+   "kw": "water treatment, wastewater, water quality, environmental engineering",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S52566953",
+    "display_name": "Water Research",
+    "issn_l": "0043-1354",
+    "issns": [
+     "0043-1354",
+     "1879-2448"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.elsevier.com/wps/find/journaldescription.cws_home/309/description",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4660,
+    "works_count": 31922,
+    "cited_by_count": 2607083,
+    "h_index": 500,
+    "i10_index": 25633,
+    "two_yr_mean_citedness": 14.17,
+    "topics": [
+     "Wastewater Treatment and Nitrogen Removal",
+     "Wastewater Treatment and Reuse",
+     "Water Treatment and Disinfection",
+     "Advanced oxidation water treatment",
+     "Pharmaceutical and Antibiotic Environmental Impacts",
+     "Coagulation and Flocculation Studies"
+    ],
+    "oa_fields": [
+     "Environmental Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Sensors",
+   "p": "MDPI",
+   "issn": "1424-8220",
+   "eissn": "1424-8220",
+   "f": [
+    "engineering"
+   ],
+   "kw": "sensors, sensor networks, instrumentation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "gold",
+   "note": "APC required.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S101949793",
+    "display_name": "Sensors",
+    "issn_l": "1424-8220",
+    "issns": [
+     "1424-8220"
+    ],
+    "publisher": "Multidisciplinary Digital Publishing Institute",
+    "homepage_url": "http://www.mdpi.com/journal/sensors",
+    "country": "CH",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 3137,
+    "works_count": 82937,
+    "cited_by_count": 2391793,
+    "h_index": 382,
+    "i10_index": 49098,
+    "two_yr_mean_citedness": 6.86,
+    "topics": [
+     "Advanced Neural Network Applications",
+     "Context-Aware Activity Recognition Systems",
+     "Inertial Sensor and Navigation",
+     "Non-Invasive Vital Sign Monitoring",
+     "Advanced Fiber Optic Sensors",
+     "Indoor and Outdoor Localization Technologies"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Engineering"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Sensors",
+    "has_apc": true,
+    "apc_max": [
+     "2600 CHF"
+    ],
+    "has_waiver": true,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1424-8220"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Applied Energy",
+   "p": "Elsevier",
+   "issn": "0306-2619",
+   "eissn": "1872-9118",
+   "f": [
+    "energy",
+    "engineering"
+   ],
+   "kw": "energy systems, renewable energy, energy storage, energy efficiency",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S109565702",
+    "display_name": "Applied Energy",
+    "issn_l": "0306-2619",
+    "issns": [
+     "0306-2619",
+     "1872-9118"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/applied-energy",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4430,
+    "works_count": 28443,
+    "cited_by_count": 2115201,
+    "h_index": 420,
+    "i10_index": 23559,
+    "two_yr_mean_citedness": 15.02,
+    "topics": [
+     "Integrated Energy Systems Optimization",
+     "Smart Grid Energy Management",
+     "Building Energy and Comfort Optimization",
+     "Electric Power System Optimization",
+     "Hybrid Renewable Energy Systems",
+     "Solar Thermal and Photovoltaic Systems"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Energy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Energy",
+   "p": "Elsevier",
+   "issn": "0360-5442",
+   "eissn": "1873-6785",
+   "f": [
+    "energy",
+    "engineering"
+   ],
+   "kw": "energy engineering, thermodynamics, energy policy, power generation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S2497375143",
+    "display_name": "Energy",
+    "issn_l": "0360-5442",
+    "issns": [
+     "0360-5442",
+     "1873-6785"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.journals.elsevier.com/energy",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4260,
+    "works_count": 44924,
+    "cited_by_count": 2133277,
+    "h_index": 357,
+    "i10_index": 33794,
+    "two_yr_mean_citedness": 11.89,
+    "topics": [
+     "Integrated Energy Systems Optimization",
+     "Thermodynamic and Exergetic Analyses of Power and Cooling Systems",
+     "Building Energy and Comfort Optimization",
+     "Electric Power System Optimization",
+     "Thermochemical Biomass Conversion Processes",
+     "Hybrid Renewable Energy Systems"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Energy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Renewable Energy",
+   "p": "Elsevier",
+   "issn": "0960-1481",
+   "eissn": "1879-0682",
+   "f": [
+    "energy"
+   ],
+   "kw": "solar energy, wind energy, biomass, geothermal, renewable systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S815301",
+    "display_name": "Renewable Energy",
+    "issn_l": "0960-1481",
+    "issns": [
+     "0960-1481",
+     "1879-0682"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/renewable-energy",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4460,
+    "works_count": 27605,
+    "cited_by_count": 1438431,
+    "h_index": 346,
+    "i10_index": 21042,
+    "two_yr_mean_citedness": 10.9,
+    "topics": [
+     "Solar Thermal and Photovoltaic Systems",
+     "Wind Energy Research and Development",
+     "Integrated Energy Systems Optimization",
+     "Thermochemical Biomass Conversion Processes",
+     "Solar Radiation and Photovoltaics",
+     "Wave and Wind Energy Systems"
+    ],
+    "oa_fields": [
+     "Energy",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Energy Conversion and Management",
+   "p": "Elsevier",
+   "issn": "0196-8904",
+   "eissn": "1879-2227",
+   "f": [
+    "energy"
+   ],
+   "kw": "energy conversion, fuel cells, heat pumps, hydrogen, thermal systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S105637730",
+    "display_name": "Energy Conversion and Management",
+    "issn_l": "0196-8904",
+    "issns": [
+     "0196-8904",
+     "1879-2227"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/energy-conversion-and-management",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4600,
+    "works_count": 22447,
+    "cited_by_count": 1389661,
+    "h_index": 341,
+    "i10_index": 18059,
+    "two_yr_mean_citedness": 14.11,
+    "topics": [
+     "Thermodynamic and Exergetic Analyses of Power and Cooling Systems",
+     "Solar Thermal and Photovoltaic Systems",
+     "Integrated Energy Systems Optimization",
+     "Hybrid Renewable Energy Systems",
+     "Advanced Thermodynamic Systems and Engines",
+     "Adsorption and Cooling Systems"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Energy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Cleaner Production",
+   "p": "Elsevier",
+   "issn": "0959-6526",
+   "eissn": "1879-1786",
+   "f": [
+    "energy",
+    "earth-env"
+   ],
+   "kw": "cleaner production, sustainability, life cycle assessment, circular economy",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S58516903",
+    "display_name": "Journal of Cleaner Production",
+    "issn_l": "0959-6526",
+    "issns": [
+     "0959-6526",
+     "1879-1786"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/journal-of-cleaner-production",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4660,
+    "works_count": 49777,
+    "cited_by_count": 3638052,
+    "h_index": 524,
+    "i10_index": 40997,
+    "two_yr_mean_citedness": 13.61,
+    "topics": [
+     "Environmental Impact and Sustainability",
+     "Sustainable Supply Chain Management",
+     "Environmental Sustainability in Business",
+     "Energy, Environment, Economic Growth",
+     "Concrete and Cement Materials Research",
+     "Climate Change Policy and Economics"
+    ],
+    "oa_fields": [
+     "Environmental Science",
+     "Business, Management and Accounting",
+     "Economics, Econometrics and Finance",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Physics in Medicine and Biology",
+   "p": "IOP Publishing",
+   "issn": "0031-9155",
+   "eissn": "1361-6560",
+   "f": [
+    "biomedical",
+    "physics"
+   ],
+   "kw": "medical physics, radiotherapy, medical imaging, dosimetry, nuclear medicine",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S20241394",
+    "display_name": "Physics in Medicine and Biology",
+    "issn_l": "0031-9155",
+    "issns": [
+     "0031-9155",
+     "1361-6560"
+    ],
+    "publisher": "IOP Publishing",
+    "homepage_url": "http://iopscience.org/pmb",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3325,
+    "works_count": 19273,
+    "cited_by_count": 779576,
+    "h_index": 289,
+    "i10_index": 12546,
+    "two_yr_mean_citedness": 3.98,
+    "topics": [
+     "Advanced Radiotherapy Techniques",
+     "Radiation Therapy and Dosimetry",
+     "Medical Imaging Techniques and Applications",
+     "Radiation Dose and Imaging",
+     "Medical Image Segmentation Techniques",
+     "Advanced X-ray and CT Imaging"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Medicine",
+     "Computer Science",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Medical Physics",
+   "p": "Wiley / AAPM",
+   "issn": "0094-2405",
+   "eissn": "2473-4209",
+   "f": [
+    "biomedical",
+    "physics"
+   ],
+   "kw": "medical physics, radiation therapy, imaging physics, dosimetry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S95522064",
+    "display_name": "Medical Physics",
+    "issn_l": "0094-2405",
+    "issns": [
+     "0094-2405",
+     "1522-8541",
+     "2473-4209"
+    ],
+    "publisher": "Wiley",
+    "homepage_url": "https://aapm.onlinelibrary.wiley.com/journal/24734209",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3360,
+    "works_count": 45430,
+    "cited_by_count": 786606,
+    "h_index": 289,
+    "i10_index": 12786,
+    "two_yr_mean_citedness": 3.75,
+    "topics": [
+     "Advanced Radiotherapy Techniques",
+     "Radiation Therapy and Dosimetry",
+     "Radiation Dose and Imaging",
+     "Medical Image Segmentation Techniques",
+     "Medical Imaging Techniques and Applications",
+     "Digital Radiography and Breast Imaging"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Medicine",
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Physica Medica",
+   "p": "Elsevier",
+   "issn": "1120-1797",
+   "eissn": "1724-191X",
+   "f": [
+    "biomedical",
+    "physics"
+   ],
+   "kw": "medical physics, radiotherapy, imaging, radiation protection",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S138998826",
+    "display_name": "Physica Medica",
+    "issn_l": "1120-1797",
+    "issns": [
+     "1120-1797",
+     "1724-191X"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/physica-medica",
+    "country": "IT",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2780,
+    "works_count": 12171,
+    "cited_by_count": 71422,
+    "h_index": 96,
+    "i10_index": 1742,
+    "two_yr_mean_citedness": 0.75,
+    "topics": [
+     "Advanced Radiotherapy Techniques",
+     "Radiation Dose and Imaging",
+     "Radiation Therapy and Dosimetry",
+     "Medical Imaging Techniques and Applications",
+     "Digital Radiography and Breast Imaging",
+     "Medical Image Segmentation Techniques"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Medicine",
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Radiotherapy and Oncology",
+   "p": "Elsevier",
+   "issn": "0167-8140",
+   "eissn": "1879-0887",
+   "f": [
+    "biomedical",
+    "medicine"
+   ],
+   "kw": "radiation oncology, radiotherapy, clinical oncology, radiobiology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S144507673",
+    "display_name": "Radiotherapy and Oncology",
+    "issn_l": "0167-8140",
+    "issns": [
+     "0167-8140",
+     "1879-0887"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/radiotherapy-and-oncology",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3770,
+    "works_count": 61780,
+    "cited_by_count": 528366,
+    "h_index": 240,
+    "i10_index": 8124,
+    "two_yr_mean_citedness": 0.75,
+    "topics": [
+     "Advanced Radiotherapy Techniques",
+     "Radiation Therapy and Dosimetry",
+     "Head and Neck Cancer Studies",
+     "Radiation Dose and Imaging",
+     "Breast Cancer Treatment Studies",
+     "Prostate Cancer Diagnosis and Treatment"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Medicine",
+     "Biochemistry, Genetics and Molecular Biology"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "International Journal of Radiation Oncology, Biology, Physics",
+   "p": "Elsevier",
+   "issn": "0360-3016",
+   "eissn": "1879-355X",
+   "f": [
+    "biomedical",
+    "medicine"
+   ],
+   "kw": "radiation oncology, radiation biology, medical physics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S110533041",
+    "display_name": "International Journal of Radiation Oncology*Biology*Physics",
+    "issn_l": "0360-3016",
+    "issns": [
+     "0360-3016",
+     "1879-355X"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/international-journal-of-radiation-oncology-biology-physics",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4130,
+    "works_count": 87295,
+    "cited_by_count": 1539576,
+    "h_index": 362,
+    "i10_index": 20142,
+    "two_yr_mean_citedness": 1.08,
+    "topics": [
+     "Advanced Radiotherapy Techniques",
+     "Radiation Therapy and Dosimetry",
+     "Head and Neck Cancer Studies",
+     "Breast Cancer Treatment Studies",
+     "Effects of Radiation Exposure",
+     "Prostate Cancer Diagnosis and Treatment"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Medicine",
+     "Biochemistry, Genetics and Molecular Biology"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "European Journal of Nuclear Medicine and Molecular Imaging",
+   "p": "Springer Nature",
+   "issn": "1619-7070",
+   "eissn": "1619-7089",
+   "f": [
+    "biomedical",
+    "medicine"
+   ],
+   "kw": "nuclear medicine, PET, SPECT, molecular imaging, theranostics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S191349260",
+    "display_name": "European Journal of Nuclear Medicine and Molecular Imaging",
+    "issn_l": "1619-7070",
+    "issns": [
+     "1619-7070",
+     "1619-7089"
+    ],
+    "publisher": "Springer Science+Business Media",
+    "homepage_url": "http://www.springer.com/medicine/radiology/journal/259",
+    "country": "DE",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3490,
+    "works_count": 14672,
+    "cited_by_count": 500489,
+    "h_index": 238,
+    "i10_index": 8044,
+    "two_yr_mean_citedness": 6.15,
+    "topics": [
+     "Medical Imaging Techniques and Applications",
+     "Radiopharmaceutical Chemistry and Applications",
+     "Cardiac Imaging and Diagnostics",
+     "Neuroendocrine Tumor Research Advances",
+     "Lung Cancer Diagnosis and Treatment",
+     "Prostate Cancer Diagnosis and Treatment"
+    ],
+    "oa_fields": [
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Medical Imaging",
+   "p": "IEEE",
+   "issn": "0278-0062",
+   "eissn": "1558-254X",
+   "f": [
+    "biomedical",
+    "cs-ai"
+   ],
+   "kw": "medical imaging, image reconstruction, CT, MRI, deep learning for imaging",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S58069681",
+    "display_name": "IEEE Transactions on Medical Imaging",
+    "issn_l": "0278-0062",
+    "issns": [
+     "0278-0062",
+     "1558-254X"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=42",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 8772,
+    "cited_by_count": 752914,
+    "h_index": 349,
+    "i10_index": 6174,
+    "two_yr_mean_citedness": 14.31,
+    "topics": [
+     "Medical Image Segmentation Techniques",
+     "Medical Imaging Techniques and Applications",
+     "Advanced MRI Techniques and Applications",
+     "Image and Signal Denoising Methods",
+     "Cardiac Imaging and Diagnostics",
+     "AI in cancer detection"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "IEEE Transactions on Radiation and Plasma Medical Sciences",
+   "p": "IEEE",
+   "issn": "2469-7311",
+   "eissn": "2469-7303",
+   "f": [
+    "biomedical",
+    "physics"
+   ],
+   "kw": "radiation detectors, PET instrumentation, plasma medicine, radiation imaging",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4210231342",
+    "display_name": "IEEE Transactions on Radiation and Plasma Medical Sciences",
+    "issn_l": "2469-7303",
+    "issns": [
+     "2469-7303",
+     "2469-7311"
+    ],
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "homepage_url": "http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?reload=true&punumber=7433213",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 2645,
+    "works_count": 1356,
+    "cited_by_count": 17738,
+    "h_index": 60,
+    "i10_index": 423,
+    "two_yr_mean_citedness": 3.3,
+    "topics": [
+     "Medical Imaging Techniques and Applications",
+     "Radiation Detection and Scintillator Technologies",
+     "Particle Detector Development and Performance",
+     "Image and Signal Denoising Methods",
+     "Advanced X-ray and CT Imaging",
+     "Advanced Radiotherapy Techniques"
+    ],
+    "oa_fields": [
+     "Medicine",
+     "Physics and Astronomy",
+     "Computer Science",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Astronomy & Astrophysics",
+   "p": "EDP Sciences",
+   "issn": "0004-6361",
+   "eissn": "1432-0746",
+   "f": [
+    "physics"
+   ],
+   "kw": "astronomy, astrophysics, cosmology, stellar physics, galaxies",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "s2o",
+   "note": "Subscribe-to-Open since 2022: open access with no APC for authors.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S205231332",
+    "display_name": "Astronomy and Astrophysics",
+    "issn_l": "0004-6361",
+    "issns": [
+     "0004-6361",
+     "1432-0746"
+    ],
+    "publisher": "EDP Sciences",
+    "homepage_url": "http://www.aanda.org/",
+    "country": "FR",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 1865,
+    "works_count": 60357,
+    "cited_by_count": 2868881,
+    "h_index": 438,
+    "i10_index": 43788,
+    "two_yr_mean_citedness": 7.32,
+    "topics": [
+     "Stellar, planetary, and galactic studies",
+     "Galaxies: Formation, Evolution, Phenomena",
+     "Astrophysics and Star Formation Studies",
+     "Astrophysical Phenomena and Observations",
+     "Astronomy and Astrophysical Research",
+     "Solar and Space Plasma Dynamics"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Astronomy & Astrophysics",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1432-0746"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "SciPost Physics",
+   "p": "SciPost Foundation",
+   "issn": "2542-4653",
+   "eissn": "2542-4653",
+   "f": [
+    "physics"
+   ],
+   "kw": "theoretical physics, condensed matter, quantum physics, high energy physics, statistical mechanics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4210195687",
+    "display_name": "SciPost Physics",
+    "issn_l": "2542-4653",
+    "issns": [
+     "2542-4653"
+    ],
+    "publisher": "SciPost.org",
+    "homepage_url": "https://scipost.org/SciPostPhys",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 9136,
+    "cited_by_count": 88810,
+    "h_index": 122,
+    "i10_index": 1764,
+    "two_yr_mean_citedness": 7.45,
+    "topics": [
+     "Quantum many-body systems",
+     "Black Holes and Theoretical Physics",
+     "Particle physics theoretical and experimental studies",
+     "Algebraic structures and combinatorial models",
+     "Advanced Condensed Matter Physics",
+     "Topological Materials and Phenomena"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Mathematics"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "SciPost Physics",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/2542-4653"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of High Energy Physics",
+   "p": "Springer / SISSA",
+   "issn": "1029-8479",
+   "eissn": "1029-8479",
+   "f": [
+    "physics"
+   ],
+   "kw": "high energy physics, particle physics, string theory, quantum field theory",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "scoap3",
+   "note": "APC paid by SCOAP3 for HEP articles; check SCOAP3 eligibility.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S187585107",
+    "display_name": "Journal of High Energy Physics",
+    "issn_l": "1029-8479",
+    "issns": [
+     "1029-8479",
+     "1126-6708",
+     "1127-2236"
+    ],
+    "publisher": "Springer Nature",
+    "homepage_url": "http://www.springer.com/13130",
+    "country": "IT",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 0,
+    "works_count": 49165,
+    "cited_by_count": 2624205,
+    "h_index": 453,
+    "i10_index": 37307,
+    "two_yr_mean_citedness": 6.27,
+    "topics": [
+     "Black Holes and Theoretical Physics",
+     "Particle physics theoretical and experimental studies",
+     "Quantum Chromodynamics and Particle Interactions",
+     "Algebraic structures and combinatorial models",
+     "Noncommutative and Quantum Gravity Theories",
+     "High-Energy Particle Collisions Research"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Mathematics"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Journal of High Energy Physics",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1029-8479"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Physics Letters B",
+   "p": "Elsevier",
+   "issn": "0370-2693",
+   "eissn": "1873-2445",
+   "f": [
+    "physics"
+   ],
+   "kw": "nuclear physics, particle physics, astrophysics, letters",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "scoap3",
+   "note": "Fully open access; APC paid by SCOAP3 for eligible HEP articles.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S173952182",
+    "display_name": "Physics Letters B",
+    "issn_l": "0370-2693",
+    "issns": [
+     "0370-2693",
+     "1873-2445"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/physics-letters-b",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 0,
+    "works_count": 67933,
+    "cited_by_count": 3136894,
+    "h_index": 518,
+    "i10_index": 45301,
+    "two_yr_mean_citedness": 5.74,
+    "topics": [
+     "Particle physics theoretical and experimental studies",
+     "Quantum Chromodynamics and Particle Interactions",
+     "High-Energy Particle Collisions Research",
+     "Black Holes and Theoretical Physics",
+     "Nuclear physics research studies",
+     "Noncommutative and Quantum Gravity Theories"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Physics Letters B",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1873-2445"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "European Physical Journal C",
+   "p": "Springer Nature",
+   "issn": "1434-6044",
+   "eissn": "1434-6052",
+   "f": [
+    "physics"
+   ],
+   "kw": "particle physics, field theory, gravitation, cosmology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "scoap3",
+   "note": "APC paid by SCOAP3 for eligible HEP articles.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S94052278",
+    "display_name": "The European Physical Journal C",
+    "issn_l": "1434-6044",
+    "issns": [
+     "1434-6044",
+     "1434-6052"
+    ],
+    "publisher": "Springer Science+Business Media",
+    "homepage_url": "https://link.springer.com/journal/10052",
+    "country": "DE",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 0,
+    "works_count": 24967,
+    "cited_by_count": 904025,
+    "h_index": 305,
+    "i10_index": 14513,
+    "two_yr_mean_citedness": 5.77,
+    "topics": [
+     "Particle physics theoretical and experimental studies",
+     "Quantum Chromodynamics and Particle Interactions",
+     "High-Energy Particle Collisions Research",
+     "Black Holes and Theoretical Physics",
+     "Cosmology and Gravitation Theories",
+     "Particle Detector Development and Performance"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "European Physical Journal C: Particles and Fields",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1434-6052"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Nuclear Physics B",
+   "p": "Elsevier",
+   "issn": "0550-3213",
+   "eissn": "1873-1562",
+   "f": [
+    "physics"
+   ],
+   "kw": "particle physics, quantum field theory, mathematical physics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "scoap3",
+   "note": "APC paid by SCOAP3 for eligible HEP articles.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4210194812",
+    "display_name": "Nuclear Physics B",
+    "issn_l": "0550-3213",
+    "issns": [
+     "0550-3213",
+     "1873-1562"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/nuclear-physics-b",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 0,
+    "works_count": 31603,
+    "cited_by_count": 2149506,
+    "h_index": 563,
+    "i10_index": 20513,
+    "two_yr_mean_citedness": 3.63,
+    "topics": [
+     "Particle physics theoretical and experimental studies",
+     "Quantum Chromodynamics and Particle Interactions",
+     "Black Holes and Theoretical Physics",
+     "High-Energy Particle Collisions Research",
+     "Algebraic structures and combinatorial models",
+     "Noncommutative and Quantum Gravity Theories"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Mathematics"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Nuclear Physics B",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1873-1562"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Physical Review Letters",
+   "p": "American Physical Society",
+   "issn": "0031-9007",
+   "eissn": "1079-7114",
+   "f": [
+    "physics"
+   ],
+   "kw": "physics letters, condensed matter, quantum, atomic, particle physics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S24807848",
+    "display_name": "Physical Review Letters",
+    "issn_l": "0031-9007",
+    "issns": [
+     "0031-9007",
+     "1079-7114",
+     "1092-0145"
+    ],
+    "publisher": "American Physical Society",
+    "homepage_url": "http://journals.aps.org/prl/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3750,
+    "works_count": 145750,
+    "cited_by_count": 15547431,
+    "h_index": 1078,
+    "i10_index": 125396,
+    "two_yr_mean_citedness": 11.66,
+    "topics": [
+     "Particle physics theoretical and experimental studies",
+     "Quantum Chromodynamics and Particle Interactions",
+     "Physics of Superconductivity and Magnetism",
+     "Theoretical and Computational Physics",
+     "Quantum and electron transport phenomena",
+     "Advanced Condensed Matter Physics"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Physical Review B",
+   "p": "American Physical Society",
+   "issn": "2469-9950",
+   "eissn": "2469-9969",
+   "f": [
+    "physics",
+    "materials"
+   ],
+   "kw": "condensed matter, materials physics, superconductivity, magnetism, topological matter",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4210237713",
+    "display_name": "Physical review. B./Physical review. B",
+    "issn_l": "2469-9950",
+    "issns": [
+     "2469-9950",
+     "2469-9969",
+     "2469-9977"
+    ],
+    "publisher": "American Physical Society",
+    "homepage_url": "http://journals.aps.org",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 57843,
+    "cited_by_count": 1251521,
+    "h_index": 241,
+    "i10_index": 31695,
+    "two_yr_mean_citedness": 4.44,
+    "topics": [
+     "Advanced Condensed Matter Physics",
+     "Topological Materials and Phenomena",
+     "Physics of Superconductivity and Magnetism",
+     "Quantum and electron transport phenomena",
+     "Quantum many-body systems",
+     "Magnetic properties of thin films"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Physical Review D",
+   "p": "American Physical Society",
+   "issn": "2470-0010",
+   "eissn": "2470-0029",
+   "f": [
+    "physics"
+   ],
+   "kw": "particles, fields, gravitation, cosmology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "HEP articles may be made OA via SCOAP3 at no cost.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4210238307",
+    "display_name": "Physical review. D/Physical review. D.",
+    "issn_l": "2470-0010",
+    "issns": [
+     "2470-0010",
+     "2470-0029",
+     "2470-0037"
+    ],
+    "publisher": "American Physical Society",
+    "homepage_url": "http://journals.aps.org",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 47253,
+    "cited_by_count": 1385073,
+    "h_index": 275,
+    "i10_index": 29191,
+    "two_yr_mean_citedness": 6.72,
+    "topics": [
+     "Particle physics theoretical and experimental studies",
+     "Quantum Chromodynamics and Particle Interactions",
+     "Black Holes and Theoretical Physics",
+     "Cosmology and Gravitation Theories",
+     "High-Energy Particle Collisions Research",
+     "Pulsars and Gravitational Waves Research"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Applied Physics",
+   "p": "AIP Publishing",
+   "issn": "0021-8979",
+   "eissn": "1089-7550",
+   "f": [
+    "physics",
+    "materials"
+   ],
+   "kw": "applied physics, semiconductors, devices, plasma, magnetism",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S187991544",
+    "display_name": "Journal of Applied Physics",
+    "issn_l": "0021-8979",
+    "issns": [
+     "0021-8979",
+     "1089-7550",
+     "1520-8850"
+    ],
+    "publisher": "American Institute of Physics",
+    "homepage_url": "http://aip.scitation.org/journal/jap/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3500,
+    "works_count": 153151,
+    "cited_by_count": 5478835,
+    "h_index": 572,
+    "i10_index": 96877,
+    "two_yr_mean_citedness": 2.92,
+    "topics": [
+     "Semiconductor materials and interfaces",
+     "Magnetic properties of thin films",
+     "Semiconductor materials and devices",
+     "Magnetic Properties and Applications",
+     "Magnetic Properties of Alloys",
+     "Semiconductor Quantum Structures and Devices"
+    ],
+    "oa_fields": [
+     "Materials Science",
+     "Physics and Astronomy",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Applied Physics Letters",
+   "p": "AIP Publishing",
+   "issn": "0003-6951",
+   "eissn": "1077-3118",
+   "f": [
+    "physics",
+    "materials"
+   ],
+   "kw": "applied physics, photonics, semiconductors, nanotechnology, devices",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S105243760",
+    "display_name": "Applied Physics Letters",
+    "issn_l": "0003-6951",
+    "issns": [
+     "0003-6951",
+     "1077-3118",
+     "1520-8842"
+    ],
+    "publisher": "American Institute of Physics",
+    "homepage_url": "http://apl.aip.org/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 141404,
+    "cited_by_count": 6618468,
+    "h_index": 594,
+    "i10_index": 106747,
+    "two_yr_mean_citedness": 4.11,
+    "topics": [
+     "Semiconductor materials and interfaces",
+     "Semiconductor Quantum Structures and Devices",
+     "Semiconductor materials and devices",
+     "GaN-based semiconductor devices and materials",
+     "Magnetic properties of thin films",
+     "Semiconductor Lasers and Optical Devices"
+    ],
+    "oa_fields": [
+     "Materials Science",
+     "Physics and Astronomy",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Chemical Physics",
+   "p": "AIP Publishing",
+   "issn": "0021-9606",
+   "eissn": "1089-7690",
+   "f": [
+    "physics",
+    "chemistry"
+   ],
+   "kw": "chemical physics, spectroscopy, molecular dynamics, quantum chemistry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S77047749",
+    "display_name": "The Journal of Chemical Physics",
+    "issn_l": "0021-9606",
+    "issns": [
+     "0021-9606",
+     "1089-7690",
+     "1520-9032"
+    ],
+    "publisher": "American Institute of Physics",
+    "homepage_url": "http://jcp.aip.org/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3500,
+    "works_count": 151796,
+    "cited_by_count": 8573079,
+    "h_index": 751,
+    "i10_index": 113401,
+    "two_yr_mean_citedness": 4.14,
+    "topics": [
+     "Advanced Physical and Chemical Molecular Interactions",
+     "Advanced Chemical Physics Studies",
+     "Atomic and Molecular Physics",
+     "Spectroscopy and Quantum Chemical Studies",
+     "Molecular Spectroscopy and Structure",
+     "Material Dynamics and Properties"
+    ],
+    "oa_fields": [
+     "Chemistry",
+     "Physics and Astronomy",
+     "Materials Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Chemical Science",
+   "p": "Royal Society of Chemistry",
+   "issn": "2041-6520",
+   "eissn": "2041-6539",
+   "f": [
+    "chemistry"
+   ],
+   "kw": "chemistry, synthesis, catalysis, chemical biology, materials chemistry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "DOAJ now lists an APC (GBP 2,850) with waivers; the long-running RSC APC waiver appears to have ended. Check the RSC site.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S184645833",
+    "display_name": "Chemical Science",
+    "issn_l": "2041-6520",
+    "issns": [
+     "2041-6520",
+     "2041-6539"
+    ],
+    "publisher": "Royal Society of Chemistry",
+    "homepage_url": "http://www.rsc.org/chemicalscience",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 21718,
+    "cited_by_count": 984213,
+    "h_index": 295,
+    "i10_index": 14662,
+    "two_yr_mean_citedness": 8.27,
+    "topics": [
+     "Supramolecular Chemistry and Complexes",
+     "Luminescence and Fluorescent Materials",
+     "Organometallic Complex Synthesis and Catalysis",
+     "Radical Photochemical Reactions",
+     "Asymmetric Synthesis and Catalysis",
+     "Metal-Organic Frameworks: Synthesis and Applications"
+    ],
+    "oa_fields": [
+     "Chemistry",
+     "Materials Science"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Chemical Science",
+    "has_apc": true,
+    "apc_max": [
+     "2850 GBP"
+    ],
+    "has_waiver": true,
+    "license": [
+     "CC BY",
+     "CC BY-NC"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/2041-6539"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Beilstein Journal of Organic Chemistry",
+   "p": "Beilstein-Institut",
+   "issn": "1860-5397",
+   "eissn": "1860-5397",
+   "f": [
+    "chemistry"
+   ],
+   "kw": "organic chemistry, synthesis, natural products, catalysis",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S13215905",
+    "display_name": "Beilstein Journal of Organic Chemistry",
+    "issn_l": "1860-5397",
+    "issns": [
+     "1860-5397",
+     "2195-951X"
+    ],
+    "publisher": "Beilstein Institute for the Advancement of Chemical Sciences",
+    "homepage_url": "http://www.beilstein-journals.org/bjoc/",
+    "country": "DE",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 4402,
+    "cited_by_count": 102480,
+    "h_index": 108,
+    "i10_index": 2620,
+    "two_yr_mean_citedness": 3.06,
+    "topics": [
+     "Organic Chemistry Synthesis Methods",
+     "Asymmetric Synthesis and Catalysis",
+     "Supramolecular Chemistry and Complexes",
+     "Catalytic Cross-Coupling Reactions",
+     "Radical Photochemical Reactions",
+     "Catalytic Alkyne Reactions"
+    ],
+    "oa_fields": [
+     "Chemistry"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Beilstein Journal of Organic Chemistry",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1860-5397"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Beilstein Journal of Nanotechnology",
+   "p": "Beilstein-Institut",
+   "issn": "2190-4286",
+   "eissn": "2190-4286",
+   "f": [
+    "materials",
+    "chemistry"
+   ],
+   "kw": "nanotechnology, nanomaterials, nanoscience, surfaces",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S2504426957",
+    "display_name": "Beilstein Journal of Nanotechnology",
+    "issn_l": "2190-4286",
+    "issns": [
+     "2190-4286"
+    ],
+    "publisher": "Beilstein Institute for the Advancement of Chemical Sciences",
+    "homepage_url": "http://www.beilstein-journals.org/bjnano/home/home.htm",
+    "country": "DE",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 2791,
+    "cited_by_count": 79533,
+    "h_index": 103,
+    "i10_index": 1711,
+    "two_yr_mean_citedness": 4.16,
+    "topics": [
+     "Force Microscopy Techniques and Applications",
+     "Gold and Silver Nanoparticles Synthesis and Applications",
+     "Graphene research and applications",
+     "Nanoparticle-Based Drug Delivery",
+     "Surface Chemistry and Catalysis",
+     "Molecular Junctions and Nanostructures"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Materials Science",
+     "Chemistry",
+     "Engineering"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Beilstein Journal of Nanotechnology",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/2190-4286"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of the American Chemical Society",
+   "p": "American Chemical Society",
+   "issn": "0002-7863",
+   "eissn": "1520-5126",
+   "f": [
+    "chemistry"
+   ],
+   "kw": "chemistry, synthesis, catalysis, materials, chemical biology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S111155417",
+    "display_name": "Journal of the American Chemical Society",
+    "issn_l": "0002-7863",
+    "issns": [
+     "0002-7863",
+     "1520-5126",
+     "1943-2984"
+    ],
+    "publisher": "American Chemical Society",
+    "homepage_url": "http://pubs.acs.org/journals/jacsat/index.html",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4500,
+    "works_count": 222332,
+    "cited_by_count": 17236279,
+    "h_index": 945,
+    "i10_index": 174550,
+    "two_yr_mean_citedness": 17.71,
+    "topics": [
+     "Physical Organic Chemistry and Reaction Kinetics",
+     "Organometallic Complex Synthesis and Catalysis",
+     "Inorganic and Organometallic Chemistry",
+     "Chemical Synthesis and Reactions",
+     "Photolysis and Reactive Intermediates",
+     "Synthesis and characterization of novel inorganic/organometallic compounds"
+    ],
+    "oa_fields": [
+     "Chemistry"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Angewandte Chemie International Edition",
+   "p": "Wiley-VCH",
+   "issn": "1433-7851",
+   "eissn": "1521-3773",
+   "f": [
+    "chemistry"
+   ],
+   "kw": "chemistry, synthesis, catalysis, materials chemistry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S67393510",
+    "display_name": "Angewandte Chemie International Edition",
+    "issn_l": "1433-7851",
+    "issns": [
+     "1433-7851",
+     "1521-3773"
+    ],
+    "publisher": "Wiley",
+    "homepage_url": "https://onlinelibrary.wiley.com/journal/15213773",
+    "country": "DE",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5510,
+    "works_count": 81900,
+    "cited_by_count": 7190303,
+    "h_index": 759,
+    "i10_index": 61117,
+    "two_yr_mean_citedness": 16.64,
+    "topics": [
+     "Supramolecular Chemistry and Complexes",
+     "Asymmetric Synthesis and Catalysis",
+     "Organometallic Complex Synthesis and Catalysis",
+     "Synthesis and characterization of novel inorganic/organometallic compounds",
+     "Catalytic Cross-Coupling Reactions",
+     "Electrocatalysts for Energy Conversion"
+    ],
+    "oa_fields": [
+     "Chemistry",
+     "Energy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Physical Chemistry Chemical Physics",
+   "p": "Royal Society of Chemistry",
+   "issn": "1463-9076",
+   "eissn": "1463-9084",
+   "f": [
+    "chemistry",
+    "physics"
+   ],
+   "kw": "physical chemistry, computational chemistry, spectroscopy, kinetics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S181332294",
+    "display_name": "Physical Chemistry Chemical Physics",
+    "issn_l": "1463-9076",
+    "issns": [
+     "1463-9076",
+     "1463-9084"
+    ],
+    "publisher": "Royal Society of Chemistry",
+    "homepage_url": "http://www.rsc.org/Publishing/Journals/CP/index.asp",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 59232,
+    "cited_by_count": 1933453,
+    "h_index": 348,
+    "i10_index": 37401,
+    "two_yr_mean_citedness": 3.14,
+    "topics": [
+     "Advanced Chemical Physics Studies",
+     "Spectroscopy and Quantum Chemical Studies",
+     "Photochemistry and Electron Transfer Studies",
+     "Advanced Physical and Chemical Molecular Interactions",
+     "Catalytic Processes in Materials Science",
+     "2D Materials and Applications"
+    ],
+    "oa_fields": [
+     "Physics and Astronomy",
+     "Chemistry",
+     "Materials Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Materials Chemistry A",
+   "p": "Royal Society of Chemistry",
+   "issn": "2050-7488",
+   "eissn": "2050-7496",
+   "f": [
+    "materials",
+    "energy",
+    "chemistry"
+   ],
+   "kw": "energy materials, batteries, catalysis, sustainability materials",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S2764437742",
+    "display_name": "Journal of Materials Chemistry A",
+    "issn_l": "2050-7496",
+    "issns": [
+     "2050-7496",
+     "2050-7488"
+    ],
+    "publisher": "Royal Society of Chemistry",
+    "homepage_url": "http://www.rsc.org/Publishing/Journals/ta",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 39263,
+    "cited_by_count": 2179580,
+    "h_index": 374,
+    "i10_index": 28544,
+    "two_yr_mean_citedness": 9.19,
+    "topics": [
+     "Electrocatalysts for Energy Conversion",
+     "Lithium- and Sodium-Ion Battery Electrodes",
+     "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+     "Supercapacitor Materials and Fabrication",
+     "Advanced Photocatalysis Techniques",
+     "CO2 Reduction Techniques and Catalysts"
+    ],
+    "oa_fields": [
+     "Energy",
+     "Engineering",
+     "Materials Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Nanoscale",
+   "p": "Royal Society of Chemistry",
+   "issn": "2040-3364",
+   "eissn": "2040-3372",
+   "f": [
+    "materials"
+   ],
+   "kw": "nanoscience, nanomaterials, nanomedicine, 2D materials",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S23181512",
+    "display_name": "Nanoscale",
+    "issn_l": "2040-3364",
+    "issns": [
+     "2040-3364",
+     "2040-3372"
+    ],
+    "publisher": "Royal Society of Chemistry",
+    "homepage_url": "http://pubs.rsc.org/en/journals/journalissues/nr",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 33444,
+    "cited_by_count": 1486136,
+    "h_index": 343,
+    "i10_index": 23113,
+    "two_yr_mean_citedness": 5.33,
+    "topics": [
+     "Graphene research and applications",
+     "2D Materials and Applications",
+     "Gold and Silver Nanoparticles Synthesis and Applications",
+     "Electrocatalysts for Energy Conversion",
+     "Nanoparticle-Based Drug Delivery",
+     "Quantum Dots Synthesis And Properties"
+    ],
+    "oa_fields": [
+     "Materials Science",
+     "Energy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Advanced Materials",
+   "p": "Wiley-VCH",
+   "issn": "0935-9648",
+   "eissn": "1521-4095",
+   "f": [
+    "materials"
+   ],
+   "kw": "advanced materials, nanomaterials, energy materials, biomaterials, electronics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S99352657",
+    "display_name": "Advanced Materials",
+    "issn_l": "0935-9648",
+    "issns": [
+     "0935-9648",
+     "1521-4095"
+    ],
+    "publisher": "Wiley",
+    "homepage_url": "http://www.advmat.de/",
+    "country": "DE",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 6070,
+    "works_count": 45721,
+    "cited_by_count": 5296458,
+    "h_index": 776,
+    "i10_index": 32824,
+    "two_yr_mean_citedness": 26.16,
+    "topics": [
+     "Organic Electronics and Photovoltaics",
+     "2D Materials and Applications",
+     "Lithium- and Sodium-Ion Battery Electrodes",
+     "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+     "Organic Light-Emitting Diodes Research",
+     "Advanced Materials and Mechanics"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Materials Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Acta Materialia",
+   "p": "Elsevier",
+   "issn": "1359-6454",
+   "eissn": "1873-2453",
+   "f": [
+    "materials"
+   ],
+   "kw": "metallurgy, microstructure, alloys, mechanical behaviour, phase transformations",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S64016596",
+    "display_name": "Acta Materialia",
+    "issn_l": "1359-6454",
+    "issns": [
+     "1359-6454",
+     "1873-2453"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.sciencedirect.com/journal/acta-materialia",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3700,
+    "works_count": 21480,
+    "cited_by_count": 1760382,
+    "h_index": 442,
+    "i10_index": 18017,
+    "two_yr_mean_citedness": 10.61,
+    "topics": [
+     "Microstructure and mechanical properties",
+     "Microstructure and Mechanical Properties of Steels",
+     "High Temperature Alloys and Creep",
+     "Intermetallics and Advanced Alloy Properties",
+     "Fusion materials and technologies",
+     "Solidification and crystal growth phenomena"
+    ],
+    "oa_fields": [
+     "Materials Science",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Carbon",
+   "p": "Elsevier",
+   "issn": "0008-6223",
+   "eissn": "1873-3891",
+   "f": [
+    "materials"
+   ],
+   "kw": "carbon materials, graphene, carbon nanotubes, porous carbon",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S188605413",
+    "display_name": "Carbon",
+    "issn_l": "0008-6223",
+    "issns": [
+     "0008-6223",
+     "1873-3891"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.elsevier.com/wps/find/journaldescription.cws_home/258/description#description",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4830,
+    "works_count": 30481,
+    "cited_by_count": 1643228,
+    "h_index": 406,
+    "i10_index": 20209,
+    "two_yr_mean_citedness": 11.51,
+    "topics": [
+     "Graphene research and applications",
+     "Graphite, nuclear technology, radiation studies",
+     "Carbon Nanotubes in Composites",
+     "Supercapacitor Materials and Fabrication",
+     "Adsorption, diffusion, and thermodynamic properties of materials",
+     "Electrocatalysts for Energy Conversion"
+    ],
+    "oa_fields": [
+     "Materials Science",
+     "Chemistry",
+     "Energy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Food Chemistry",
+   "p": "Elsevier",
+   "issn": "0308-8146",
+   "eissn": "1873-7072",
+   "f": [
+    "agri",
+    "chemistry"
+   ],
+   "kw": "food chemistry, food analysis, nutrition, bioactive compounds",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S98026630",
+    "display_name": "Food Chemistry",
+    "issn_l": "0308-8146",
+    "issns": [
+     "0308-8146",
+     "1873-7072"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.elsevier.com/wps/find/journaldescription.cws_home/405857/description#description",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4930,
+    "works_count": 52462,
+    "cited_by_count": 3165576,
+    "h_index": 445,
+    "i10_index": 41022,
+    "two_yr_mean_citedness": 11.29,
+    "topics": [
+     "Proteins in Food Systems",
+     "Food Nutrient Composition and Product Development",
+     "Phytochemicals and Antioxidant Activities",
+     "Food composition and properties",
+     "Meat and Animal Product Quality",
+     "Postharvest Quality and Shelf Life Management"
+    ],
+    "oa_fields": [
+     "Agricultural and Biological Sciences",
+     "Medicine",
+     "Nursing"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Annals of Mathematics",
+   "p": "Princeton University",
+   "issn": "0003-486X",
+   "eissn": "1939-8980",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "pure mathematics, number theory, geometry, analysis, topology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "subscription",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S45918994",
+    "display_name": "Annals of Mathematics",
+    "issn_l": "0003-486X",
+    "issns": [
+     "0003-486X",
+     "1939-8980"
+    ],
+    "publisher": "Princeton University",
+    "homepage_url": "http://annals.math.princeton.edu/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 6311,
+    "cited_by_count": 643558,
+    "h_index": 370,
+    "i10_index": 4323,
+    "two_yr_mean_citedness": 12.01,
+    "topics": [
+     "Algebraic Geometry and Number Theory",
+     "Advanced Algebra and Geometry",
+     "Geometric and Algebraic Topology",
+     "Advanced Differential Geometry Research",
+     "Homotopy and Cohomology in Algebraic Topology",
+     "Geometric Analysis and Curvature Flows"
+    ],
+    "oa_fields": [
+     "Mathematics"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of the European Mathematical Society",
+   "p": "EMS Press",
+   "issn": "1435-9855",
+   "eissn": "1435-9863",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "pure mathematics, applied mathematics, analysis, algebra, geometry",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "s2o",
+   "note": "EMS Press Subscribe-to-Open: OA in years the model is funded; never an APC.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S88235189",
+    "display_name": "Journal of the European Mathematical Society",
+    "issn_l": "1435-9855",
+    "issns": [
+     "1435-9855",
+     "1435-9863"
+    ],
+    "publisher": "European Mathematical Society",
+    "homepage_url": "http://www.ems-ph.org/journals/journal.php?jrn=jems",
+    "country": "DE",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 1892,
+    "cited_by_count": 73237,
+    "h_index": 114,
+    "i10_index": 1504,
+    "two_yr_mean_citedness": 5.76,
+    "topics": [
+     "Algebraic Geometry and Number Theory",
+     "Geometric Analysis and Curvature Flows",
+     "Advanced Algebra and Geometry",
+     "Nonlinear Partial Differential Equations",
+     "Geometric and Algebraic Topology",
+     "Mathematical Dynamics and Fractals"
+    ],
+    "oa_fields": [
+     "Mathematics"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Journal of the European Mathematical Society",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1435-9863"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Inventiones Mathematicae",
+   "p": "Springer Nature",
+   "issn": "0020-9910",
+   "eissn": "1432-1297",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "pure mathematics, algebraic geometry, number theory, representation theory",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S98347115",
+    "display_name": "Inventiones mathematicae",
+    "issn_l": "0020-9910",
+    "issns": [
+     "0020-9910",
+     "1432-1297"
+    ],
+    "publisher": "Springer Science+Business Media",
+    "homepage_url": "http://www.springerlink.com/content/100476/",
+    "country": "DE",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3090,
+    "works_count": 4877,
+    "cited_by_count": 454387,
+    "h_index": 295,
+    "i10_index": 4331,
+    "two_yr_mean_citedness": 9.6,
+    "topics": [
+     "Algebraic Geometry and Number Theory",
+     "Advanced Algebra and Geometry",
+     "Geometric and Algebraic Topology",
+     "Geometry and complex manifolds",
+     "Homotopy and Cohomology in Algebraic Topology",
+     "Geometric Analysis and Curvature Flows"
+    ],
+    "oa_fields": [
+     "Mathematics"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Electronic Journal of Probability",
+   "p": "IMS / Bernoulli Society",
+   "issn": "1083-6489",
+   "eissn": "1083-6489",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "probability, stochastic processes, random matrices, statistical physics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "DOAJ lists an APC of USD 675 with waivers available.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S181633058",
+    "display_name": "Electronic Journal of Probability",
+    "issn_l": "1083-6489",
+    "issns": [
+     "1083-6489"
+    ],
+    "publisher": "Institute of Mathematical Statistics",
+    "homepage_url": "http://ejp.ejpecp.org/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 675,
+    "works_count": 2825,
+    "cited_by_count": 57478,
+    "h_index": 86,
+    "i10_index": 1521,
+    "two_yr_mean_citedness": 2.54,
+    "topics": [
+     "Stochastic processes and statistical mechanics",
+     "Probability and Statistical Research",
+     "Stochastic processes and financial applications",
+     "Geometric Analysis and Curvature Flows",
+     "Mathematical Dynamics and Fractals",
+     "Random Matrices and Applications"
+    ],
+    "oa_fields": [
+     "Mathematics",
+     "Economics, Econometrics and Finance"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Electronic Journal of Probability",
+    "has_apc": true,
+    "apc_max": [
+     "675 USD"
+    ],
+    "has_waiver": true,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1083-6489"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Electronic Journal of Combinatorics",
+   "p": "EJC",
+   "issn": "1077-8926",
+   "eissn": "1077-8926",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "combinatorics, graph theory, discrete mathematics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S38448739",
+    "display_name": "The Electronic Journal of Combinatorics",
+    "issn_l": "1077-8926",
+    "issns": [
+     "1077-8926",
+     "1097-1440"
+    ],
+    "publisher": "Electronic Journal of Combinatorics",
+    "homepage_url": "http://www.combinatorics.org/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 5406,
+    "cited_by_count": 69282,
+    "h_index": 81,
+    "i10_index": 2048,
+    "two_yr_mean_citedness": 1.5,
+    "topics": [
+     "Advanced Combinatorial Mathematics",
+     "Advanced Graph Theory Research",
+     "Limits and Structures in Graph Theory",
+     "Finite Group Theory Research",
+     "Advanced Mathematical Identities",
+     "Complexity and Algorithms in Graphs"
+    ],
+    "oa_fields": [
+     "Mathematics",
+     "Computer Science"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Electronic Journal of Combinatorics",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1077-8926"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "SIAM Journal on Numerical Analysis",
+   "p": "SIAM",
+   "issn": "0036-1429",
+   "eissn": "1095-7170",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "numerical analysis, finite elements, PDE discretization, approximation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S203348814",
+    "display_name": "SIAM Journal on Numerical Analysis",
+    "issn_l": "0036-1429",
+    "issns": [
+     "0036-1429",
+     "1095-7170"
+    ],
+    "publisher": "Society for Industrial and Applied Mathematics",
+    "homepage_url": "http://www.siam.org/journals/sinum.php",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 6305,
+    "cited_by_count": 435248,
+    "h_index": 265,
+    "i10_index": 5028,
+    "two_yr_mean_citedness": 4.78,
+    "topics": [
+     "Advanced Numerical Methods in Computational Mathematics",
+     "Singular Perturbation, Asymptotics and Difference Schemes",
+     "Matrix Theory and Algorithms",
+     "Computational Fluid Dynamics and Aerodynamics",
+     "Numerical Solvers for Ordinary Differential Equations",
+     "Mathematical functions and polynomials"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Mathematics",
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "SIAM Journal on Scientific Computing",
+   "p": "SIAM",
+   "issn": "1064-8275",
+   "eissn": "1095-7197",
+   "f": [
+    "mathematics",
+    "engineering"
+   ],
+   "kw": "scientific computing, numerical methods, high-performance computing, linear algebra",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S165512578",
+    "display_name": "SIAM Journal on Scientific Computing",
+    "issn_l": "1064-8275",
+    "issns": [
+     "1064-8275",
+     "1095-7197"
+    ],
+    "publisher": "Society for Industrial and Applied Mathematics",
+    "homepage_url": "http://www.siam.org/journals/sisc.php",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 5901,
+    "cited_by_count": 363737,
+    "h_index": 233,
+    "i10_index": 4446,
+    "two_yr_mean_citedness": 4.79,
+    "topics": [
+     "Advanced Numerical Methods in Computational Mathematics",
+     "Matrix Theory and Algorithms",
+     "Computational Fluid Dynamics and Aerodynamics",
+     "Numerical Solvers for Ordinary Differential Equations",
+     "Advanced Mathematical Modeling in Engineering",
+     "Model Reduction and Neural Networks"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Computer Science",
+     "Mathematics",
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Computational Physics",
+   "p": "Elsevier",
+   "issn": "0021-9991",
+   "eissn": "1090-2716",
+   "f": [
+    "mathematics",
+    "physics"
+   ],
+   "kw": "computational physics, numerical methods, CFD, scientific machine learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S148709879",
+    "display_name": "Journal of Computational Physics",
+    "issn_l": "0021-9991",
+    "issns": [
+     "0021-9991",
+     "1090-2716"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.elsevier.com/locate/jcp",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3980,
+    "works_count": 21487,
+    "cited_by_count": 1598192,
+    "h_index": 456,
+    "i10_index": 14344,
+    "two_yr_mean_citedness": 5.05,
+    "topics": [
+     "Advanced Numerical Methods in Computational Mathematics",
+     "Computational Fluid Dynamics and Aerodynamics",
+     "Singular Perturbation, Asymptotics and Difference Schemes",
+     "Numerical Solvers for Ordinary Differential Equations",
+     "Fluid Dynamics and Turbulent Flows",
+     "Model Reduction and Neural Networks"
+    ],
+    "oa_fields": [
+     "Engineering",
+     "Mathematics",
+     "Physics and Astronomy"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Applied Mathematics and Computation",
+   "p": "Elsevier",
+   "issn": "0096-3003",
+   "eissn": "1873-5649",
+   "f": [
+    "mathematics"
+   ],
+   "kw": "applied mathematics, numerical methods, dynamical systems, computation",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S50372074",
+    "display_name": "Applied Mathematics and Computation",
+    "issn_l": "0096-3003",
+    "issns": [
+     "0096-3003",
+     "1873-5649"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/applied-mathematics-and-computation",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3470,
+    "works_count": 25170,
+    "cited_by_count": 623023,
+    "h_index": 214,
+    "i10_index": 13851,
+    "two_yr_mean_citedness": 3.49,
+    "topics": [
+     "Nonlinear Differential Equations Analysis",
+     "Differential Equations and Boundary Problems",
+     "Advanced Numerical Methods in Computational Mathematics",
+     "Matrix Theory and Algorithms",
+     "Mathematical functions and polynomials",
+     "Numerical Solvers for Ordinary Differential Equations"
+    ],
+    "oa_fields": [
+     "Mathematics",
+     "Engineering",
+     "Computer Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Cell",
+   "p": "Cell Press",
+   "issn": "0092-8674",
+   "eissn": "1097-4172",
+   "f": [
+    "biology"
+   ],
+   "kw": "cell biology, molecular biology, genetics, immunology, neuroscience",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S110447773",
+    "display_name": "Cell",
+    "issn_l": "0092-8674",
+    "issns": [
+     "0092-8674",
+     "1097-4172"
+    ],
+    "publisher": "Cell Press",
+    "homepage_url": "https://www.sciencedirect.com/journal/cell",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 11400,
+    "works_count": 27145,
+    "cited_by_count": 9870049,
+    "h_index": 1317,
+    "i10_index": 22068,
+    "two_yr_mean_citedness": 41.07,
+    "topics": [
+     "Genomics and Chromatin Dynamics",
+     "Developmental Biology and Gene Regulation",
+     "RNA Research and Splicing",
+     "RNA and protein synthesis mechanisms",
+     "Bacterial Genetics and Biotechnology",
+     "DNA Repair Mechanisms"
+    ],
+    "oa_fields": [
+     "Biochemistry, Genetics and Molecular Biology"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Development",
+   "p": "The Company of Biologists",
+   "issn": "0950-1991",
+   "eissn": "1477-9129",
+   "f": [
+    "biology"
+   ],
+   "kw": "developmental biology, stem cells, embryology, regeneration",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S86558740",
+    "display_name": "Development",
+    "issn_l": "0950-1991",
+    "issns": [
+     "0950-1991",
+     "1477-9129"
+    ],
+    "publisher": "The Company of Biologists",
+    "homepage_url": "http://dev.biologists.org/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 20791,
+    "cited_by_count": 2178008,
+    "h_index": 507,
+    "i10_index": 17443,
+    "two_yr_mean_citedness": 3.92,
+    "topics": [
+     "Developmental Biology and Gene Regulation",
+     "Neurogenesis and neuroplasticity mechanisms",
+     "Genomics and Chromatin Dynamics",
+     "Axon Guidance and Neuronal Signaling",
+     "Wnt/β-catenin signaling in development and cancer",
+     "Neurobiology and Insect Physiology Research"
+    ],
+    "oa_fields": [
+     "Biochemistry, Genetics and Molecular Biology",
+     "Neuroscience"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Cell Science",
+   "p": "The Company of Biologists",
+   "issn": "0021-9533",
+   "eissn": "1477-9137",
+   "f": [
+    "biology"
+   ],
+   "kw": "cell biology, cytoskeleton, membrane trafficking, cell signalling",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S5677253",
+    "display_name": "Journal of Cell Science",
+    "issn_l": "0021-9533",
+    "issns": [
+     "0021-9533",
+     "1477-9137"
+    ],
+    "publisher": "The Company of Biologists",
+    "homepage_url": "http://jcs.biologists.org/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 24212,
+    "cited_by_count": 1607459,
+    "h_index": 423,
+    "i10_index": 17706,
+    "two_yr_mean_citedness": 3.23,
+    "topics": [
+     "Microtubule and mitosis dynamics",
+     "Cellular transport and secretion",
+     "Cellular Mechanics and Interactions",
+     "Developmental Biology and Gene Regulation",
+     "Cell Adhesion Molecules Research",
+     "Protein Kinase Regulation and GTPase Signaling"
+    ],
+    "oa_fields": [
+     "Biochemistry, Genetics and Molecular Biology",
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Experimental Biology",
+   "p": "The Company of Biologists",
+   "issn": "0022-0949",
+   "eissn": "1477-9145",
+   "f": [
+    "biology"
+   ],
+   "kw": "comparative physiology, biomechanics, animal behaviour, integrative biology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S20257348",
+    "display_name": "Journal of Experimental Biology",
+    "issn_l": "0022-0949",
+    "issns": [
+     "0022-0949",
+     "1477-9145"
+    ],
+    "publisher": "The Company of Biologists",
+    "homepage_url": "http://jeb.biologists.org/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 24156,
+    "cited_by_count": 1178884,
+    "h_index": 310,
+    "i10_index": 16984,
+    "two_yr_mean_citedness": 2.26,
+    "topics": [
+     "Physiological and biochemical adaptations",
+     "Neurobiology and Insect Physiology Research",
+     "Biomimetic flight and propulsion mechanisms",
+     "Animal Behavior and Reproduction",
+     "Ion Transport and Channel Regulation",
+     "Comparative Animal Anatomy Studies"
+    ],
+    "oa_fields": [
+     "Environmental Science",
+     "Neuroscience",
+     "Engineering",
+     "Agricultural and Biological Sciences",
+     "Biochemistry, Genetics and Molecular Biology",
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "New Phytologist",
+   "p": "Wiley / New Phytologist Foundation",
+   "issn": "0028-646X",
+   "eissn": "1469-8137",
+   "f": [
+    "biology",
+    "agri"
+   ],
+   "kw": "plant science, plant ecology, plant physiology, plant-microbe interactions",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S58631098",
+    "display_name": "New Phytologist",
+    "issn_l": "0028-646X",
+    "issns": [
+     "0028-646X",
+     "1469-8137"
+    ],
+    "publisher": "Wiley",
+    "homepage_url": "https://nph.onlinelibrary.wiley.com/journal/14698137",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5790,
+    "works_count": 23858,
+    "cited_by_count": 1759078,
+    "h_index": 454,
+    "i10_index": 17204,
+    "two_yr_mean_citedness": 8.51,
+    "topics": [
+     "Plant Molecular Biology Research",
+     "Mycorrhizal Fungi and Plant Interactions",
+     "Plant Water Relations and Carbon Dynamics",
+     "Plant Stress Responses and Tolerance",
+     "Plant nutrient uptake and metabolism",
+     "Plant-Microbe Interactions and Immunity"
+    ],
+    "oa_fields": [
+     "Agricultural and Biological Sciences",
+     "Environmental Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Experimental Botany",
+   "p": "Oxford University Press",
+   "issn": "0022-0957",
+   "eissn": "1460-2431",
+   "f": [
+    "biology",
+    "agri"
+   ],
+   "kw": "plant biology, crop physiology, plant development, photosynthesis",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S32610980",
+    "display_name": "Journal of Experimental Botany",
+    "issn_l": "0022-0957",
+    "issns": [
+     "0022-0957",
+     "1460-2431"
+    ],
+    "publisher": "Oxford University Press",
+    "homepage_url": "http://jxb.oxfordjournals.org/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4341,
+    "works_count": 19045,
+    "cited_by_count": 1435442,
+    "h_index": 411,
+    "i10_index": 15183,
+    "two_yr_mean_citedness": 7.14,
+    "topics": [
+     "Plant Molecular Biology Research",
+     "Plant Stress Responses and Tolerance",
+     "Plant nutrient uptake and metabolism",
+     "Photosynthetic Processes and Mechanisms",
+     "Plant Water Relations and Carbon Dynamics",
+     "Plant-Microbe Interactions and Immunity"
+    ],
+    "oa_fields": [
+     "Agricultural and Biological Sciences",
+     "Biochemistry, Genetics and Molecular Biology",
+     "Environmental Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Molecular Ecology",
+   "p": "Wiley",
+   "issn": "0962-1083",
+   "eissn": "1365-294X",
+   "f": [
+    "biology",
+    "earth-env"
+   ],
+   "kw": "molecular ecology, population genetics, evolution, genomics",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S22454499",
+    "display_name": "Molecular Ecology",
+    "issn_l": "0962-1083",
+    "issns": [
+     "0962-1083",
+     "1365-294X"
+    ],
+    "publisher": "Wiley",
+    "homepage_url": "http://www.wiley.com/bw/journal.asp?ref=0962-1083",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5150,
+    "works_count": 12837,
+    "cited_by_count": 1080023,
+    "h_index": 357,
+    "i10_index": 10101,
+    "two_yr_mean_citedness": 4.09,
+    "topics": [
+     "Genetic diversity and population structure",
+     "Animal Behavior and Reproduction",
+     "Forensic and Genetic Research",
+     "Evolution and Genetic Dynamics",
+     "Genetic Mapping and Diversity in Plants and Animals",
+     "Chromosomal and Genetic Variations"
+    ],
+    "oa_fields": [
+     "Biochemistry, Genetics and Molecular Biology",
+     "Agricultural and Biological Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Global Change Biology",
+   "p": "Wiley",
+   "issn": "1354-1013",
+   "eissn": "1365-2486",
+   "f": [
+    "biology",
+    "earth-env"
+   ],
+   "kw": "climate change biology, ecosystems, biodiversity, carbon cycle",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S74970393",
+    "display_name": "Global Change Biology",
+    "issn_l": "1354-1013",
+    "issns": [
+     "1354-1013",
+     "1365-2486"
+    ],
+    "publisher": "Wiley",
+    "homepage_url": "https://onlinelibrary.wiley.com/journal/13652486",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4550,
+    "works_count": 9956,
+    "cited_by_count": 1200618,
+    "h_index": 441,
+    "i10_index": 8175,
+    "two_yr_mean_citedness": 12.84,
+    "topics": [
+     "Soil Carbon and Nitrogen Dynamics",
+     "Plant Water Relations and Carbon Dynamics",
+     "Ecology and Vegetation Dynamics Studies",
+     "Species Distribution and Climate Change",
+     "Plant responses to elevated CO2",
+     "Peatlands and Wetlands Ecology"
+    ],
+    "oa_fields": [
+     "Agricultural and Biological Sciences",
+     "Environmental Science"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "The FEBS Journal",
+   "p": "Wiley",
+   "issn": "1742-464X",
+   "eissn": "1742-4658",
+   "f": [
+    "biology"
+   ],
+   "kw": "biochemistry, molecular biology, structural biology, enzymology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S37672443",
+    "display_name": "FEBS Journal",
+    "issn_l": "1742-464X",
+    "issns": [
+     "1742-464X",
+     "1742-4658"
+    ],
+    "publisher": "Wiley",
+    "homepage_url": "http://febs.onlinelibrary.wiley.com/hub/journal/10.1111/(ISSN)1742-4658/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5000,
+    "works_count": 11523,
+    "cited_by_count": 468179,
+    "h_index": 245,
+    "i10_index": 7210,
+    "two_yr_mean_citedness": 3.84,
+    "topics": [
+     "Protein Structure and Dynamics",
+     "Enzyme Structure and Function",
+     "Bacterial Genetics and Biotechnology",
+     "Genomics and Chromatin Dynamics",
+     "Protein Kinase Regulation and GTPase Signaling",
+     "Biochemical and Molecular Research"
+    ],
+    "oa_fields": [
+     "Biochemistry, Genetics and Molecular Biology"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Biosensors and Bioelectronics",
+   "p": "Elsevier",
+   "issn": "0956-5663",
+   "eissn": "1873-4235",
+   "f": [
+    "biology",
+    "biomedical",
+    "engineering"
+   ],
+   "kw": "biosensors, bioelectronics, point-of-care diagnostics, wearable sensors",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S156181945",
+    "display_name": "Biosensors and Bioelectronics",
+    "issn_l": "0956-5663",
+    "issns": [
+     "0956-5663",
+     "1873-4235"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.journals.elsevier.com/biosensors-and-bioelectronics/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5540,
+    "works_count": 19834,
+    "cited_by_count": 1168901,
+    "h_index": 301,
+    "i10_index": 15864,
+    "two_yr_mean_citedness": 11.57,
+    "topics": [
+     "Electrochemical sensors and biosensors",
+     "Advanced biosensing and bioanalysis techniques",
+     "Biosensors and Analytical Detection",
+     "Electrochemical Analysis and Applications",
+     "Analytical Chemistry and Sensors",
+     "Advanced Biosensing Techniques and Applications"
+    ],
+    "oa_fields": [
+     "Chemistry",
+     "Biochemistry, Genetics and Molecular Biology",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "International Journal of Biological Macromolecules",
+   "p": "Elsevier",
+   "issn": "0141-8130",
+   "eissn": "1879-0003",
+   "f": [
+    "biology",
+    "chemistry"
+   ],
+   "kw": "biopolymers, proteins, polysaccharides, macromolecules",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S83853393",
+    "display_name": "International Journal of Biological Macromolecules",
+    "issn_l": "0141-8130",
+    "issns": [
+     "0141-8130",
+     "1879-0003"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.journals.elsevier.com/international-journal-of-biological-macromolecules/",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4390,
+    "works_count": 53715,
+    "cited_by_count": 1767053,
+    "h_index": 290,
+    "i10_index": 34954,
+    "two_yr_mean_citedness": 9.51,
+    "topics": [
+     "Polysaccharides Composition and Applications",
+     "Hydrogels: synthesis, properties, applications",
+     "Nanocomposite Films for Food Packaging",
+     "Proteins in Food Systems",
+     "Advanced Drug Delivery Systems",
+     "Advanced Cellulose Research Studies"
+    ],
+    "oa_fields": [
+     "Agricultural and Biological Sciences",
+     "Materials Science",
+     "Pharmacology, Toxicology and Pharmaceutics"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Acta Palaeontologica Polonica",
+   "p": "Institute of Paleobiology PAS",
+   "issn": "0567-7920",
+   "eissn": "1732-2421",
+   "f": [
+    "biology",
+    "earth-env"
+   ],
+   "kw": "palaeontology, palaeobiology, evolution, fossils",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q2",
+   "m": "gold",
+   "note": "Nominal APC (about EUR 22) per DOAJ, waivers available.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S63318184",
+    "display_name": "Acta Palaeontologica Polonica",
+    "issn_l": "0567-7920",
+    "issns": [
+     "0567-7920",
+     "1732-2421"
+    ],
+    "publisher": "Institute of Paleobiology",
+    "homepage_url": "http://www.app.pan.pl/home.html",
+    "country": "PL",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 23,
+    "works_count": 2032,
+    "cited_by_count": 40445,
+    "h_index": 70,
+    "i10_index": 1197,
+    "two_yr_mean_citedness": 1.33,
+    "topics": [
+     "Paleontology and Evolutionary Biology",
+     "Evolution and Paleontology Studies",
+     "Paleontology and Stratigraphy of Fossils",
+     "Fossil Insects in Amber",
+     "Comparative Animal Anatomy Studies",
+     "Plant Diversity and Evolution"
+    ],
+    "oa_fields": [
+     "Earth and Planetary Sciences",
+     "Agricultural and Biological Sciences",
+     "Medicine"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Acta Palaeontologica Polonica",
+    "has_apc": true,
+    "apc_max": [
+     "22 EUR"
+    ],
+    "has_waiver": true,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1732-2421"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "The Lancet",
+   "p": "Elsevier",
+   "issn": "0140-6736",
+   "eissn": "1474-547X",
+   "f": [
+    "medicine"
+   ],
+   "kw": "general medicine, clinical trials, global health, public health",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S49861241",
+    "display_name": "The Lancet",
+    "issn_l": "0099-5355",
+    "issns": [
+     "0099-5355",
+     "0140-6736",
+     "1474-547X"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.sciencedirect.com/journal/the-lancet",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 7890,
+    "works_count": 475186,
+    "cited_by_count": 11123438,
+    "h_index": 1310,
+    "i10_index": 68208,
+    "two_yr_mean_citedness": 19.88,
+    "topics": [
+     "Medical History and Innovations",
+     "History of Science and Medicine",
+     "Health Services Management and Policy",
+     "General Medicine and Therapeutics",
+     "Medical Case Reports and Studies",
+     "History of Medicine and Tropical Health"
+    ],
+    "oa_fields": [
+     "Arts and Humanities",
+     "Health Professions",
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "New England Journal of Medicine",
+   "p": "Massachusetts Medical Society",
+   "issn": "0028-4793",
+   "eissn": "1533-4406",
+   "f": [
+    "medicine"
+   ],
+   "kw": "general medicine, clinical trials, clinical research",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "subscription",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S62468778",
+    "display_name": "New England Journal of Medicine",
+    "issn_l": "0028-4793",
+    "issns": [
+     "0028-4793",
+     "0096-6762",
+     "1533-4406",
+     "2163-2928",
+     "2163-2952",
+     "2331-4710"
+    ],
+    "publisher": "Massachusetts Medical Society",
+    "homepage_url": "http://www.nejm.org/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 191458,
+    "cited_by_count": 13253467,
+    "h_index": 1590,
+    "i10_index": 44246,
+    "two_yr_mean_citedness": 31.19,
+    "topics": [
+     "Medical History and Innovations",
+     "History of Science and Medicine",
+     "General Medicine and Therapeutics",
+     "Medical Case Reports and Studies",
+     "Healthcare Policy and Management",
+     "Health Services Management and Policy"
+    ],
+    "oa_fields": [
+     "Arts and Humanities",
+     "Medicine",
+     "Economics, Econometrics and Finance",
+     "Health Professions"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "JAMA",
+   "p": "American Medical Association",
+   "issn": "0098-7484",
+   "eissn": "1538-3598",
+   "f": [
+    "medicine"
+   ],
+   "kw": "general medicine, clinical research, health policy",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S172573765",
+    "display_name": "JAMA",
+    "issn_l": "0002-9955",
+    "issns": [
+     "0002-9955",
+     "0098-7484",
+     "1538-3598",
+     "2376-8118"
+    ],
+    "publisher": "American Medical Association",
+    "homepage_url": "http://jama.ama-assn.org/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 326701,
+    "cited_by_count": 7132864,
+    "h_index": 1041,
+    "i10_index": 49401,
+    "two_yr_mean_citedness": 10.21,
+    "topics": [
+     "History of Science and Medicine",
+     "Medical History and Innovations",
+     "General Medicine and Therapeutics",
+     "Health and Medical Education",
+     "Health Services Management and Policy",
+     "Health, Medicine and Society"
+    ],
+    "oa_fields": [
+     "Arts and Humanities",
+     "Medicine",
+     "Health Professions"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "The BMJ",
+   "p": "BMJ Publishing Group",
+   "issn": "0959-8138",
+   "eissn": "1756-1833",
+   "f": [
+    "medicine"
+   ],
+   "kw": "general medicine, clinical research, evidence-based medicine, public health",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "note": "Research articles are free to read; no APC for authors.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4393917726",
+    "display_name": "BMJ",
+    "issn_l": "1756-1833",
+    "issns": [
+     "1756-1833",
+     "0959-8138"
+    ],
+    "publisher": "BMJ",
+    "homepage_url": "https://www.bmj.com/thebmj",
+    "country": null,
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 67024,
+    "cited_by_count": 1697307,
+    "h_index": 488,
+    "i10_index": 10432,
+    "two_yr_mean_citedness": 3.33,
+    "topics": [
+     "Health Services Management and Policy",
+     "Healthcare Systems and Challenges",
+     "History of Science and Medicine",
+     "Innovations in Medical Education",
+     "Diversity and Career in Medicine",
+     "Biographical and Historical Analysis"
+    ],
+    "oa_fields": [
+     "Health Professions",
+     "Arts and Humanities",
+     "Social Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "European Heart Journal",
+   "p": "Oxford University Press",
+   "issn": "0195-668X",
+   "eissn": "1522-9645",
+   "f": [
+    "medicine"
+   ],
+   "kw": "cardiology, cardiovascular medicine, heart failure",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S181568219",
+    "display_name": "European Heart Journal",
+    "issn_l": "0195-668X",
+    "issns": [
+     "0195-668X",
+     "1522-9645"
+    ],
+    "publisher": "Oxford University Press",
+    "homepage_url": "http://eurheartj.oxfordjournals.org/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5922,
+    "works_count": 75326,
+    "cited_by_count": 1811646,
+    "h_index": 482,
+    "i10_index": 12976,
+    "two_yr_mean_citedness": 3.36,
+    "topics": [
+     "Cardiac Imaging and Diagnostics",
+     "Acute Myocardial Infarction Research",
+     "Coronary Interventions and Diagnostics",
+     "Cardiovascular Function and Risk Factors",
+     "Heart Failure Treatment and Management",
+     "Cardiac electrophysiology and arrhythmias"
+    ],
+    "oa_fields": [
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Gut",
+   "p": "BMJ Publishing Group",
+   "issn": "0017-5749",
+   "eissn": "1468-3288",
+   "f": [
+    "medicine"
+   ],
+   "kw": "gastroenterology, hepatology, microbiome",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S3251770",
+    "display_name": "Gut",
+    "issn_l": "0017-5749",
+    "issns": [
+     "0017-5749",
+     "1468-3288"
+    ],
+    "publisher": "BMJ",
+    "homepage_url": "http://gut.bmj.com/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 35141,
+    "cited_by_count": 1684493,
+    "h_index": 481,
+    "i10_index": 14307,
+    "two_yr_mean_citedness": 3.71,
+    "topics": [
+     "Inflammatory Bowel Disease",
+     "Gastrointestinal motility and disorders",
+     "Gastrointestinal Bleeding Diagnosis and Treatment",
+     "Helicobacter pylori-related gastroenterology studies",
+     "Colorectal Cancer Screening and Detection",
+     "Liver Disease and Transplantation"
+    ],
+    "oa_fields": [
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Brain",
+   "p": "Oxford University Press",
+   "issn": "0006-8950",
+   "eissn": "1460-2156",
+   "f": [
+    "medicine",
+    "biology"
+   ],
+   "kw": "neurology, neuroscience, neurodegeneration, clinical neurology",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S118357697",
+    "display_name": "Brain",
+    "issn_l": "0006-8950",
+    "issns": [
+     "0006-8950",
+     "1460-2156"
+    ],
+    "publisher": "Oxford University Press",
+    "homepage_url": "http://brain.oxfordjournals.org/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5570,
+    "works_count": 19611,
+    "cited_by_count": 1952125,
+    "h_index": 543,
+    "i10_index": 11621,
+    "two_yr_mean_citedness": 11.06,
+    "topics": [
+     "Neurology and Historical Studies",
+     "Dementia and Cognitive Impairment Research",
+     "Deep Brain Stimulation and Movement Disorders",
+     "Alzheimer's disease research and treatments",
+     "Parkinson's Disease Mechanisms and Treatments",
+     "Multiple Sclerosis Research Studies"
+    ],
+    "oa_fields": [
+     "Neuroscience",
+     "Medicine"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Bulletin of the World Health Organization",
+   "p": "World Health Organization",
+   "issn": "0042-9686",
+   "eissn": "1564-0604",
+   "f": [
+    "medicine"
+   ],
+   "kw": "global health, public health, health policy, epidemiology",
+   "idx": [
+    "SCIE",
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S22004576",
+    "display_name": "Bulletin of the World Health Organization",
+    "issn_l": "0042-9686",
+    "issns": [
+     "0042-9686",
+     "1564-0604"
+    ],
+    "publisher": "World Health Organization",
+    "homepage_url": "https://www.who.int/publications/journals/bulletin",
+    "country": "CH",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 5841,
+    "cited_by_count": 268892,
+    "h_index": 227,
+    "i10_index": 2706,
+    "two_yr_mean_citedness": 4.47,
+    "topics": [
+     "Global Maternal and Child Health",
+     "Healthcare Systems and Reforms",
+     "Public health and occupational medicine",
+     "Health and Medical Education",
+     "Public Health Policies and Education",
+     "History of Medicine and Tropical Health"
+    ],
+    "oa_fields": [
+     "Medicine",
+     "Social Sciences",
+     "Health Professions",
+     "Arts and Humanities"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Bulletin of the World Health Organization",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1564-0604"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Eurosurveillance",
+   "p": "ECDC",
+   "issn": "1025-496X",
+   "eissn": "1560-7917",
+   "f": [
+    "medicine"
+   ],
+   "kw": "infectious disease surveillance, epidemiology, outbreaks, vaccination",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S50690046",
+    "display_name": "Eurosurveillance",
+    "issn_l": "1025-496X",
+    "issns": [
+     "1025-496X",
+     "1560-7917"
+    ],
+    "publisher": "European Centre for Disease Prevention and Control",
+    "homepage_url": "http://www.eurosurveillance.org",
+    "country": "SE",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 6923,
+    "cited_by_count": 245924,
+    "h_index": 182,
+    "i10_index": 3774,
+    "two_yr_mean_citedness": 8.04,
+    "topics": [
+     "Salmonella and Campylobacter epidemiology",
+     "Influenza Virus Research Studies",
+     "Data-Driven Disease Surveillance",
+     "Vaccine Coverage and Hesitancy",
+     "Bacterial Infections and Vaccines",
+     "Virology and Viral Diseases"
+    ],
+    "oa_fields": [
+     "Agricultural and Biological Sciences",
+     "Medicine",
+     "Social Sciences",
+     "Immunology and Microbiology"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Eurosurveillance",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1560-7917"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Emerging Infectious Diseases",
+   "p": "US CDC",
+   "issn": "1080-6040",
+   "eissn": "1080-6059",
+   "f": [
+    "medicine"
+   ],
+   "kw": "infectious diseases, epidemiology, zoonoses, antimicrobial resistance",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S189281586",
+    "display_name": "Emerging infectious diseases",
+    "issn_l": "1080-6040",
+    "issns": [
+     "1080-6040",
+     "1080-6059"
+    ],
+    "publisher": "Centers for Disease Control and Prevention",
+    "homepage_url": "http://www.cdc.gov/ncidod/eid/index.htm",
+    "country": "US",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 14592,
+    "cited_by_count": 964000,
+    "h_index": 357,
+    "i10_index": 10813,
+    "two_yr_mean_citedness": 6.44,
+    "topics": [
+     "Viral Infections and Vectors",
+     "Virology and Viral Diseases",
+     "Mosquito-borne diseases and control",
+     "Zoonotic diseases and public health",
+     "Viral Infections and Outbreaks Research",
+     "Vector-borne infectious diseases"
+    ],
+    "oa_fields": [
+     "Medicine",
+     "Immunology and Microbiology"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Emerging Infectious Diseases",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1080-6059"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Preventing Chronic Disease",
+   "p": "US CDC",
+   "issn": "1545-1151",
+   "eissn": "1545-1151",
+   "f": [
+    "medicine"
+   ],
+   "kw": "chronic disease prevention, public health, health promotion",
+   "idx": [
+    "SCIE",
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S2475403985",
+    "display_name": "Preventing Chronic Disease",
+    "issn_l": "1545-1151",
+    "issns": [
+     "1545-1151"
+    ],
+    "publisher": "Centers for Disease Control and Prevention",
+    "homepage_url": "http://www.cdc.gov/pcd/index.htm",
+    "country": "US",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 2820,
+    "cited_by_count": 104934,
+    "h_index": 129,
+    "i10_index": 1937,
+    "two_yr_mean_citedness": 6.91,
+    "topics": [
+     "Obesity, Physical Activity, Diet",
+     "Physical Activity and Health",
+     "Public Health Policies and Education",
+     "Health Promotion and Cardiovascular Prevention",
+     "Smoking Behavior and Cessation",
+     "Global Cancer Incidence and Screening"
+    ],
+    "oa_fields": [
+     "Medicine"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Preventing Chronic Disease",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "Public domain"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1545-1151"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Remote Sensing of Environment",
+   "p": "Elsevier",
+   "issn": "0034-4257",
+   "eissn": "1879-0704",
+   "f": [
+    "earth-env"
+   ],
+   "kw": "remote sensing, earth observation, land cover, satellite imagery",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S141808269",
+    "display_name": "Remote Sensing of Environment",
+    "issn_l": "0034-4257",
+    "issns": [
+     "0034-4257",
+     "1879-0704"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/remote-sensing-of-environment",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4450,
+    "works_count": 12000,
+    "cited_by_count": 1572366,
+    "h_index": 498,
+    "i10_index": 9992,
+    "two_yr_mean_citedness": 14.1,
+    "topics": [
+     "Remote Sensing in Agriculture",
+     "Remote-Sensing Image Classification",
+     "Remote Sensing and LiDAR Applications",
+     "Soil Moisture and Remote Sensing",
+     "Remote Sensing and Land Use",
+     "Synthetic Aperture Radar (SAR) Applications and Techniques"
+    ],
+    "oa_fields": [
+     "Environmental Science",
+     "Computer Science",
+     "Agricultural and Biological Sciences",
+     "Social Sciences",
+     "Earth and Planetary Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "p": "Elsevier",
+   "issn": "0924-2716",
+   "eissn": "1872-8235",
+   "f": [
+    "earth-env",
+    "engineering"
+   ],
+   "kw": "photogrammetry, remote sensing, LiDAR, geospatial deep learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S173339282",
+    "display_name": "ISPRS Journal of Photogrammetry and Remote Sensing",
+    "issn_l": "0924-2716",
+    "issns": [
+     "0924-2716",
+     "1872-8235"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/isprs-journal-of-photogrammetry-and-remote-sensing",
+    "country": null,
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3310,
+    "works_count": 5229,
+    "cited_by_count": 387944,
+    "h_index": 257,
+    "i10_index": 3565,
+    "two_yr_mean_citedness": 15.03,
+    "topics": [
+     "Remote-Sensing Image Classification",
+     "3D Surveying and Cultural Heritage",
+     "Remote Sensing in Agriculture",
+     "Satellite Image Processing and Photogrammetry",
+     "Remote Sensing and Land Use",
+     "Remote Sensing and LiDAR Applications"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Earth and Planetary Sciences",
+     "Environmental Science",
+     "Social Sciences",
+     "Agricultural and Biological Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Hydrology",
+   "p": "Elsevier",
+   "issn": "0022-1694",
+   "eissn": "1879-2707",
+   "f": [
+    "earth-env"
+   ],
+   "kw": "hydrology, water resources, groundwater, floods, hydrological modelling",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S55737203",
+    "display_name": "Journal of Hydrology",
+    "issn_l": "0022-1694",
+    "issns": [
+     "0022-1694",
+     "1879-2707"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.elsevier.com/wps/find/journaldescription.cws_home/503343/description",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4030,
+    "works_count": 29618,
+    "cited_by_count": 1670292,
+    "h_index": 390,
+    "i10_index": 21033,
+    "two_yr_mean_citedness": 8.63,
+    "topics": [
+     "Hydrology and Watershed Management Studies",
+     "Groundwater flow and contamination studies",
+     "Groundwater and Isotope Geochemistry",
+     "Soil and Unsaturated Flow",
+     "Soil Moisture and Remote Sensing",
+     "Hydrology and Drought Analysis"
+    ],
+    "oa_fields": [
+     "Environmental Science",
+     "Earth and Planetary Sciences",
+     "Engineering"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Science of the Total Environment",
+   "p": "Elsevier",
+   "issn": "0048-9697",
+   "eissn": "1879-1026",
+   "f": [
+    "earth-env"
+   ],
+   "kw": "environmental science, pollution, ecotoxicology, climate",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S86852077",
+    "display_name": "The Science of The Total Environment",
+    "issn_l": "0048-9697",
+    "issns": [
+     "0048-9697",
+     "1879-1026"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/science-of-the-total-environment",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4250,
+    "works_count": 83047,
+    "cited_by_count": 4639730,
+    "h_index": 532,
+    "i10_index": 67344,
+    "two_yr_mean_citedness": 9.86,
+    "topics": [
+     "Environmental Toxicology and Ecotoxicology",
+     "Heavy metals in environment",
+     "Pharmaceutical and Antibiotic Environmental Impacts",
+     "Toxic Organic Pollutants Impact",
+     "Soil Carbon and Nitrogen Dynamics",
+     "Atmospheric chemistry and aerosols"
+    ],
+    "oa_fields": [
+     "Environmental Science",
+     "Agricultural and Biological Sciences",
+     "Earth and Planetary Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Environmental Science & Technology",
+   "p": "American Chemical Society",
+   "issn": "0013-936X",
+   "eissn": "1520-5851",
+   "f": [
+    "earth-env",
+    "chemistry"
+   ],
+   "kw": "environmental chemistry, pollution, environmental technology, exposure",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S13479253",
+    "display_name": "Environmental Science & Technology",
+    "issn_l": "0013-936X",
+    "issns": [
+     "0013-936X",
+     "1520-5851"
+    ],
+    "publisher": "American Chemical Society",
+    "homepage_url": "http://pubs.acs.org/journals/esthag/",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4500,
+    "works_count": 64459,
+    "cited_by_count": 4757933,
+    "h_index": 640,
+    "i10_index": 43169,
+    "two_yr_mean_citedness": 12.86,
+    "topics": [
+     "Toxic Organic Pollutants Impact",
+     "Atmospheric chemistry and aerosols",
+     "Environmental Toxicology and Ecotoxicology",
+     "Environmental and Analytical Chemistry Studies",
+     "Advanced oxidation water treatment",
+     "Pesticide and Herbicide Environmental Studies"
+    ],
+    "oa_fields": [
+     "Environmental Science",
+     "Earth and Planetary Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Agricultural and Forest Meteorology",
+   "p": "Elsevier",
+   "issn": "0168-1923",
+   "eissn": "1873-2240",
+   "f": [
+    "agri",
+    "earth-env"
+   ],
+   "kw": "agrometeorology, forest meteorology, crop-climate interactions, evapotranspiration",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S17729819",
+    "display_name": "Agricultural and Forest Meteorology",
+    "issn_l": "0168-1923",
+    "issns": [
+     "0168-1923",
+     "1873-2240"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "http://www.elsevier.com/wps/find/journaldescription.cws_home/503295/description",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3590,
+    "works_count": 9888,
+    "cited_by_count": 555198,
+    "h_index": 275,
+    "i10_index": 6603,
+    "two_yr_mean_citedness": 7.53,
+    "topics": [
+     "Plant Water Relations and Carbon Dynamics",
+     "Remote Sensing in Agriculture",
+     "Soil Carbon and Nitrogen Dynamics",
+     "Climate change impacts on agriculture",
+     "Irrigation Practices and Water Management",
+     "Meteorological Phenomena and Simulations"
+    ],
+    "oa_fields": [
+     "Environmental Science",
+     "Agricultural and Biological Sciences",
+     "Earth and Planetary Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Computers and Electronics in Agriculture",
+   "p": "Elsevier",
+   "issn": "0168-1699",
+   "eissn": "1872-7107",
+   "f": [
+    "agri",
+    "cs-ai"
+   ],
+   "kw": "precision agriculture, agricultural robotics, crop monitoring, smart farming, deep learning",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S116775814",
+    "display_name": "Computers and Electronics in Agriculture",
+    "issn_l": "0168-1699",
+    "issns": [
+     "0168-1699",
+     "1872-7107"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/computers-and-electronics-in-agriculture",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3870,
+    "works_count": 11453,
+    "cited_by_count": 539143,
+    "h_index": 250,
+    "i10_index": 7957,
+    "two_yr_mean_citedness": 12.9,
+    "topics": [
+     "Smart Agriculture and AI",
+     "Remote Sensing in Agriculture",
+     "Advanced Neural Network Applications",
+     "Agricultural Engineering and Mechanization",
+     "Spectroscopy and Chemometric Analyses",
+     "Industrial Vision Systems and Defect Detection"
+    ],
+    "oa_fields": [
+     "Agricultural and Biological Sciences",
+     "Environmental Science",
+     "Computer Science",
+     "Engineering",
+     "Chemistry"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Field Crops Research",
+   "p": "Elsevier",
+   "issn": "0378-4290",
+   "eissn": "1872-6852",
+   "f": [
+    "agri"
+   ],
+   "kw": "agronomy, crop physiology, crop yield, cropping systems",
+   "idx": [
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S148071443",
+    "display_name": "Field Crops Research",
+    "issn_l": "0378-4290",
+    "issns": [
+     "0378-4290",
+     "1872-6852"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/field-crops-research",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3680,
+    "works_count": 8542,
+    "cited_by_count": 531792,
+    "h_index": 272,
+    "i10_index": 6357,
+    "two_yr_mean_citedness": 9.2,
+    "topics": [
+     "Crop Yield and Soil Fertility",
+     "Agricultural Science and Fertilization",
+     "Genetics and Plant Breeding",
+     "Rice Cultivation and Yield Improvement",
+     "Agronomic Practices and Intercropping Systems",
+     "Irrigation Practices and Water Management"
+    ],
+    "oa_fields": [
+     "Agricultural and Biological Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Artificial Societies and Social Simulation",
+   "p": "JASSS",
+   "issn": "1460-7425",
+   "eissn": "1460-7425",
+   "f": [
+    "social",
+    "cs-ai"
+   ],
+   "kw": "agent-based modelling, social simulation, computational social science",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "gold",
+   "note": "DOAJ lists an APC (USD 1,300 / GBP 800 / EUR 1,000) with waivers.",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S131312518",
+    "display_name": "Journal of Artificial Societies and Social Simulation",
+    "issn_l": "1460-7425",
+    "issns": [
+     "1460-7425"
+    ],
+    "publisher": "University of Surrey",
+    "homepage_url": "http://jasss.soc.surrey.ac.uk/",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": 1300,
+    "works_count": 1193,
+    "cited_by_count": 30995,
+    "h_index": 78,
+    "i10_index": 616,
+    "two_yr_mean_citedness": 4.69,
+    "topics": [
+     "Multi-Agent Systems and Negotiation",
+     "Simulation Techniques and Applications",
+     "Opinion Dynamics and Social Influence",
+     "Evolutionary Game Theory and Cooperation",
+     "Complex Systems and Time Series Analysis",
+     "Complex Network Analysis Techniques"
+    ],
+    "oa_fields": [
+     "Computer Science",
+     "Decision Sciences",
+     "Physics and Astronomy",
+     "Social Sciences",
+     "Economics, Econometrics and Finance"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Journal of Artificial Societies and Social Simulation",
+    "has_apc": true,
+    "apc_max": [
+     "1300 USD",
+     "800 GBP",
+     "1000 EUR"
+    ],
+    "has_waiver": true,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1460-7425"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Demographic Research",
+   "p": "Max Planck Institute for Demographic Research",
+   "issn": "1435-9871",
+   "eissn": "1435-9871",
+   "f": [
+    "social"
+   ],
+   "kw": "demography, population studies, fertility, mortality, migration",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S184793761",
+    "display_name": "Demographic Research",
+    "issn_l": "1435-9871",
+    "issns": [
+     "1435-9871",
+     "2363-7064"
+    ],
+    "publisher": "Max Planck Institute for Demographic Research",
+    "homepage_url": "http://www.demographic-research.org/",
+    "country": "DE",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 1974,
+    "cited_by_count": 90496,
+    "h_index": 135,
+    "i10_index": 1482,
+    "two_yr_mean_citedness": 3.91,
+    "topics": [
+     "Family Dynamics and Relationships",
+     "Insurance, Mortality, Demography, Risk Management",
+     "Gender, Labor, and Family Dynamics",
+     "Demographic Trends and Gender Preferences",
+     "Reproductive Health and Contraception",
+     "Marriage and Family Dynamics"
+    ],
+    "oa_fields": [
+     "Social Sciences",
+     "Medicine"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Demographic Research",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1435-9871"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Educational Technology & Society",
+   "p": "International Forum of Educational Technology & Society",
+   "issn": "1176-3647",
+   "eissn": "1436-4522",
+   "f": [
+    "social",
+    "cs-ai"
+   ],
+   "kw": "educational technology, e-learning, learning analytics, AI in education",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "diamond",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S187377680",
+    "display_name": "Educational Technology & Society",
+    "issn_l": "1176-3647",
+    "issns": [
+     "1176-3647",
+     "1436-4522"
+    ],
+    "publisher": "IEEE Computer Society",
+    "homepage_url": "http://www.ifets.info/main.php",
+    "country": "TW",
+    "type": "journal",
+    "is_oa": true,
+    "is_in_doaj": true,
+    "apc_usd": null,
+    "works_count": 1692,
+    "cited_by_count": 100132,
+    "h_index": 151,
+    "i10_index": 1132,
+    "two_yr_mean_citedness": 11.81,
+    "topics": [
+     "Online and Blended Learning",
+     "Innovative Teaching and Learning Methods",
+     "Educational Technology and E-Learning",
+     "Intelligent Tutoring Systems and Adaptive Learning",
+     "Educational Technology in Learning",
+     "Online Learning and Analytics"
+    ],
+    "oa_fields": [
+     "Social Sciences",
+     "Psychology",
+     "Computer Science"
+    ]
+   },
+   "doaj": {
+    "doaj_title": "Educational Technology & Society",
+    "has_apc": false,
+    "apc_max": [],
+    "has_waiver": false,
+    "license": [
+     "CC BY-NC-ND"
+    ],
+    "doaj_seal": null,
+    "doaj_url": "https://doaj.org/toc/1436-4522"
+   },
+   "verify_issues": []
+  },
+  {
+   "t": "Computers & Education",
+   "p": "Elsevier",
+   "issn": "0360-1315",
+   "eissn": "1873-782X",
+   "f": [
+    "social",
+    "cs-ai"
+   ],
+   "kw": "educational technology, online learning, learning analytics, AI in education",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S4210172634",
+    "display_name": "Computers & Education",
+    "issn_l": "0360-1315",
+    "issns": [
+     "0360-1315",
+     "1873-782X"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/computers-and-education",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 5190,
+    "works_count": 7188,
+    "cited_by_count": 736662,
+    "h_index": 393,
+    "i10_index": 4485,
+    "two_yr_mean_citedness": 22.65,
+    "topics": [
+     "Online and Blended Learning",
+     "Educational Technology and E-Learning",
+     "Innovative Teaching and Learning Methods",
+     "Intelligent Tutoring Systems and Adaptive Learning",
+     "Education and Technology Integration",
+     "Visual and Cognitive Learning Processes"
+    ],
+    "oa_fields": [
+     "Social Sciences",
+     "Computer Science",
+     "Psychology"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "British Journal of Educational Technology",
+   "p": "Wiley",
+   "issn": "0007-1013",
+   "eissn": "1467-8535",
+   "f": [
+    "social"
+   ],
+   "kw": "educational technology, digital learning, learning design",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S110346167",
+    "display_name": "British Journal of Educational Technology",
+    "issn_l": "0007-1013",
+    "issns": [
+     "0007-1013",
+     "1467-8535"
+    ],
+    "publisher": "Wiley",
+    "homepage_url": "http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-8535",
+    "country": "GB",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4250,
+    "works_count": 4829,
+    "cited_by_count": 255445,
+    "h_index": 227,
+    "i10_index": 2579,
+    "two_yr_mean_citedness": 25.89,
+    "topics": [
+     "Online and Blended Learning",
+     "Educational Technology in Learning",
+     "Educational Technology and E-Learning",
+     "Innovative Teaching and Learning Methods",
+     "Digital Education and Society",
+     "Education and Technology Integration"
+    ],
+    "oa_fields": [
+     "Social Sciences",
+     "Computer Science",
+     "Psychology"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Management Science",
+   "p": "INFORMS",
+   "issn": "0025-1909",
+   "eissn": "1526-5501",
+   "f": [
+    "business"
+   ],
+   "kw": "management science, operations, finance, decision analysis",
+   "idx": [
+    "SSCI",
+    "SCIE",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S33323087",
+    "display_name": "Management Science",
+    "issn_l": "0025-1909",
+    "issns": [
+     "0025-1909",
+     "1526-5501"
+    ],
+    "publisher": "Institute for Operations Research and the Management Sciences",
+    "homepage_url": "http://pubsonline.informs.org/journal/mnsc",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": null,
+    "works_count": 13492,
+    "cited_by_count": 1659397,
+    "h_index": 532,
+    "i10_index": 9417,
+    "two_yr_mean_citedness": 9.54,
+    "topics": [
+     "Supply Chain and Inventory Management",
+     "Consumer Market Behavior and Pricing",
+     "Decision-Making and Behavioral Economics",
+     "Management and Optimization Techniques",
+     "Optimization and Mathematical Programming",
+     "Financial Markets and Investment Strategies"
+    ],
+    "oa_fields": [
+     "Decision Sciences",
+     "Business, Management and Accounting",
+     "Economics, Econometrics and Finance"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Research Policy",
+   "p": "Elsevier",
+   "issn": "0048-7333",
+   "eissn": "1873-7625",
+   "f": [
+    "business",
+    "social"
+   ],
+   "kw": "innovation studies, science policy, technology management",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S9731383",
+    "display_name": "Research Policy",
+    "issn_l": "0048-7333",
+    "issns": [
+     "0048-7333",
+     "1873-7625"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/research-policy",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4280,
+    "works_count": 5315,
+    "cited_by_count": 965816,
+    "h_index": 468,
+    "i10_index": 3981,
+    "two_yr_mean_citedness": 13.41,
+    "topics": [
+     "Innovation and Knowledge Management",
+     "Firm Innovation and Growth",
+     "Research, Science, and Academia",
+     "Intellectual Property and Patents",
+     "Innovation Policy and R&D",
+     "scientometrics and bibliometrics research"
+    ],
+    "oa_fields": [
+     "Business, Management and Accounting",
+     "Economics, Econometrics and Finance",
+     "Social Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Technological Forecasting and Social Change",
+   "p": "Elsevier",
+   "issn": "0040-1625",
+   "eissn": "1873-5509",
+   "f": [
+    "business",
+    "social"
+   ],
+   "kw": "technology forecasting, innovation, digital transformation, foresight",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S39307421",
+    "display_name": "Technological Forecasting and Social Change",
+    "issn_l": "0040-1625",
+    "issns": [
+     "0040-1625",
+     "1873-5509"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/technological-forecasting-and-social-change",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3490,
+    "works_count": 10296,
+    "cited_by_count": 750938,
+    "h_index": 337,
+    "i10_index": 7302,
+    "two_yr_mean_citedness": 21.36,
+    "topics": [
+     "Innovation Diffusion and Forecasting",
+     "Innovation and Knowledge Management",
+     "Technology Assessment and Management",
+     "Intellectual Property and Patents",
+     "Scientific Research and Philosophical Inquiry",
+     "Forecasting Techniques and Applications"
+    ],
+    "oa_fields": [
+     "Decision Sciences",
+     "Business, Management and Accounting"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "Journal of Business Research",
+   "p": "Elsevier",
+   "issn": "0148-2963",
+   "eissn": "1873-7978",
+   "f": [
+    "business"
+   ],
+   "kw": "business research, marketing, management, consumer behaviour",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S93284759",
+    "display_name": "Journal of Business Research",
+    "issn_l": "0148-2963",
+    "issns": [
+     "0148-2963",
+     "1873-7978"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/journal-of-business-research",
+    "country": "US",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 4440,
+    "works_count": 13217,
+    "cited_by_count": 1458311,
+    "h_index": 491,
+    "i10_index": 9959,
+    "two_yr_mean_citedness": 18.55,
+    "topics": [
+     "Consumer Behavior in Brand Consumption and Identification",
+     "Innovation and Knowledge Management",
+     "Customer Service Quality and Loyalty",
+     "Consumer Market Behavior and Pricing",
+     "Digital Marketing and Social Media",
+     "Marketing and Advertising Strategies"
+    ],
+    "oa_fields": [
+     "Business, Management and Accounting"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  },
+  {
+   "t": "International Journal of Information Management",
+   "p": "Elsevier",
+   "issn": "0268-4012",
+   "eissn": "1873-4707",
+   "f": [
+    "business",
+    "cs-ai"
+   ],
+   "kw": "information systems, digital transformation, AI adoption, analytics",
+   "idx": [
+    "SSCI",
+    "Scopus"
+   ],
+   "q": "Q1",
+   "m": "hybrid",
+   "openalex": {
+    "openalex_id": "https://openalex.org/S189354248",
+    "display_name": "International Journal of Information Management",
+    "issn_l": "0268-4012",
+    "issns": [
+     "0268-4012",
+     "1873-4707"
+    ],
+    "publisher": "Elsevier BV",
+    "homepage_url": "https://www.journals.elsevier.com/international-journal-of-information-management",
+    "country": "NL",
+    "type": "journal",
+    "is_oa": false,
+    "is_in_doaj": false,
+    "apc_usd": 3990,
+    "works_count": 3573,
+    "cited_by_count": 387669,
+    "h_index": 300,
+    "i10_index": 2149,
+    "two_yr_mean_citedness": 49.46,
+    "topics": [
+     "Technology Adoption and User Behaviour",
+     "Information Technology Governance and Strategy",
+     "Information Systems Theories and Implementation",
+     "Digital Marketing and Social Media",
+     "Library Services and Librarianship",
+     "Knowledge Management and Sharing"
+    ],
+    "oa_fields": [
+     "Decision Sciences",
+     "Business, Management and Accounting",
+     "Social Sciences"
+    ]
+   },
+   "doaj": null,
+   "verify_issues": []
+  }
+ ]
+}

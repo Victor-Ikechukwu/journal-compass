@@ -1,0 +1,18 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Local environment
+.venv/
+__pycache__/
+*.pyc
+.claude/
+
+# Raw downloads (re-importable; large, third-party files)
+data/raw/
+
+# Optional subscription-only imports stay local (Clarivate/Elsevier licence terms)
+data/jcr.json
+data/scopus.json
+data/wos.json
