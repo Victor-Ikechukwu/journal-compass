@@ -28,6 +28,11 @@ or hijacked journals, and get advice from an AI publication advisor powered by C
   Citations / Doc. (2 years), Ref. / Doc., %Female and country flag. Click a column header to sort
   (click again to reverse). Switches: *No-APC route only*, *Only Open Access* (DOAJ-listed or verified),
   *Only Diamond Open Access*, *Only WoS*; plus "Display journals with at least N <metric>" and a source-type selector.
+- **Publication speed.** Median *review time* (submission → acceptance) and *acceptance → online publication*
+  per journal, from the article history dates publishers deposit in Crossref (Springer Nature, Wiley, IOP,
+  Taylor & Francis…) and PubMed (biomedical journals incl. Elsevier, MDPI, PLOS). Filter with the ⚡ Speed row
+  or the *Fast publishing* preset, sort "fastest first", and ask the advisor for fast journals. Publishers that
+  release no dates openly (most IEEE and ACS titles) show "–". Refresh with `scripts/compute_speed.py`.
 - **Match my paper.** Paste an abstract to get journals ranked by topical fit (BM25 over scope keywords
   and OpenAlex topics) combined with the Publish Score.
 - **Predatory check.** Give it a journal name, ISSN, URL or a pasted invitation e-mail. It checks the

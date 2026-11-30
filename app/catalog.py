@@ -77,7 +77,9 @@ METRIC_KEYS = ("sourceid", "rank", "sjr", "h_index", "docs_year", "docs_3y", "re
                "cites_per_doc", "refs_per_doc", "female_pct", "overton", "country", "region", "coverage",
                "open_access", "oa_diamond")
 SORTABLE = {"sjr", "h_index", "docs_year", "docs_3y", "refs", "cites_3y", "citable_3y", "cites_per_doc",
-            "refs_per_doc", "female_pct", "overton", "citescore", "jif", "snip"}
+            "refs_per_doc", "female_pct", "overton", "citescore", "jif", "snip",
+            "review_days", "pub_days", "total_days"}
+FAST_FIRST = {"review_days", "pub_days", "total_days"}  # smaller is better: default ascending
 OA_MODELS = {"diamond", "s2o", "scoap3", "gold"}
 WOS = {"SCIE", "SSCI", "AHCI", "ESCI"}
 
@@ -127,6 +129,7 @@ class Catalog:
         self._apply_sjr()
         self._apply_wos()
         self._apply_jcr_scopus()
+        self._apply_speed()
         self._finalise()
 
     def _index(self, journals):
@@ -223,6 +226,21 @@ class Catalog:
         if wd:
             self.sources["wos_wikidata"] = {"journals": from_wd, "fetched": wd.get("fetched")}
 
+    def _apply_speed(self):
+        """Median review / acceptance-to-publication days from data/speed.json (scripts/compute_speed.py)."""
+        p = DATA / "speed.json"
+        if not p.exists():
+            return
+        sp = json.loads(p.read_text(encoding="utf-8")).get("journals", {})
+        n = 0
+        for j in self.journals:
+            s = next((sp[k] for k in (j.get("issn"), j.get("eissn")) if k and k in sp), None)
+            if s:
+                j.update({k: s.get(k) for k in ("review_days", "pub_days", "total_days")})
+                j.update({"speed_n": s.get("n"), "speed_source": s.get("source"), "speed_as_of": s.get("as_of")})
+                n += 1
+        self.sources["speed"] = n
+
     def _apply_jcr_scopus(self):
         """Impact Factor + WoS edition from data/jcr.json; CiteScore/SNIP/discontinued from data/scopus.json."""
         jcr_p, sc_p = DATA / "jcr.json", DATA / "scopus.json"
@@ -312,7 +330,10 @@ class Catalog:
     def search(self, q: str = "", fields=None, quartiles=None, indexes=None, models=None,
                free_only: bool = False, sort: str = "score", limit: int = 50, offset: int = 0,
                oa_only: bool = False, diamond_only: bool = False, wos_only: bool = False, types=None,
-               min_metric: str | None = None, min_value: float = 0, order: str = "desc"):
+               min_metric: str | None = None, min_value: float = 0, order: str | None = None,
+               max_pub_days: int | None = None, max_review_days: int | None = None):
+        if order not in ("asc", "desc"):
+            order = "asc" if sort in FAST_FIRST or sort == "title" else "desc"
         fields, quartiles = set(fields or []), set(quartiles or [])
         indexes, models, types = set(indexes or []), set(models or []), set(types or [])
         if min_metric not in SORTABLE:
@@ -335,6 +356,10 @@ class Catalog:
             if types and j["type"] not in types:
                 continue
             if min_metric and min_value and (j.get(min_metric) or 0) < min_value:
+                continue
+            if max_pub_days is not None and (j.get("pub_days") is None or j["pub_days"] > max_pub_days):
+                continue
+            if max_review_days is not None and (j.get("review_days") is None or j["review_days"] > max_review_days):
                 continue
             rel = 0.0
             if q:
@@ -410,6 +435,7 @@ class Catalog:
         return {"total": len(self.journals), "free_route": sum(j["free_route"] for j in self.journals),
                 "q12": len(q12), "q12_free": sum(j["free_route"] for j in q12),
                 "diamond": sum(j["diamond"] for j in self.journals), "wos": sum(j["wos"] for j in self.journals),
+                "timed": sum(j.get("pub_days") is not None or j.get("review_days") is not None for j in self.journals),
                 "by_model": c_model, "by_field": c_field, "by_type": Counter(j["type"] for j in self.journals)}
 
 

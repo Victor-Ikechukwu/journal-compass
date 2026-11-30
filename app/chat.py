@@ -58,6 +58,10 @@ How to work:
   advice. No preamble. Exactly one journal per row: copy each title, ISSNs and URLs from the SAME data
   line, never combine two journals in a row. In Links put [WoS](url) and [Scopus](url) using the exact
   URLs given in that journal's line.
+- Speed: "median review N d" is submission-to-acceptance and "acceptance-to-online N d" is acceptance-to-
+  publication, medians over the journal's recent articles (Crossref/PubMed history dates). When the user
+  wants fast publication, add a "Review / Online (days)" column (e.g. "84 / 12") and rank by speed among
+  reputable options; say these are medians, individual papers vary, and "-" means no speed data.
 - CiteScore and JIF (Journal Impact Factor) appear only when the data contains them; otherwise write "-".
   Never estimate or recall these numbers from memory. "Scopus" alone in Index means WoS status is not
   confirmed in the data (it may still be in SCIE): say "check WoS link" rather than "not in WoS".
@@ -77,6 +81,10 @@ TOOLS = [
          "fields": _arr(list(FIELDS)), "quartiles": _arr(["Q1", "Q2", "Q3", "Q4"]),
          "indexes": _arr(["SCIE", "SSCI", "Scopus"]), "models": _arr(list(MODELS)),
          "free_only": {"type": "boolean", "description": "Only journals with a no-APC route."},
+         "max_pub_days": {"type": "integer", "description": "Max median days from acceptance to online publication."},
+         "max_review_days": {"type": "integer", "description": "Max median days from submission to acceptance."},
+         "sort": {"type": "string", "enum": ["score", "sjr", "h_index", "pub_days", "review_days", "total_days"],
+                  "description": "pub_days / review_days / total_days sort fastest first."},
          "limit": {"type": "integer", "minimum": 1, "maximum": 25}}}},
     {"name": "recommend_for_manuscript",
      "description": "Match a manuscript title/abstract/keywords to journals in the catalogue by topical fit "
@@ -116,7 +124,8 @@ def ai_enabled() -> bool:
 def _compact(j: dict) -> dict:
     keep = ("title", "publisher", "issn", "eissn", "quartile", "quartile_source", "indexes", "model",
             "model_label", "note", "score", "fit", "match_score", "matched_terms", "h_index", "field_labels",
-            "apc_usd", "homepage", "sjr", "citescore", "jif", "jif_q", "discontinued", "issn_unordered")
+            "apc_usd", "homepage", "sjr", "citescore", "jif", "jif_q", "discontinued", "issn_unordered",
+            "review_days", "pub_days", "total_days", "speed_n", "speed_source")
     out = {k: j.get(k) for k in keep if j.get(k) not in (None, [], "")}
     links = j.get("links") or {}
     out["links"] = {"wos": links.get("wos"), "scopus": links.get("scopus")}
@@ -128,6 +137,8 @@ async def run_tool(name: str, args: dict, cat: Catalog, http: httpx.AsyncClient)
         total, items = cat.search(q=args.get("query", ""), fields=args.get("fields"),
                                   quartiles=args.get("quartiles"), indexes=args.get("indexes"),
                                   models=args.get("models"), free_only=bool(args.get("free_only")),
+                                  sort=args.get("sort") or "score", max_pub_days=args.get("max_pub_days"),
+                                  max_review_days=args.get("max_review_days"),
                                   limit=int(args.get("limit") or 10))
         return {"total_matches": total, "journals": [_compact(j) for j in items]}
     if name == "recommend_for_manuscript":
@@ -309,6 +320,8 @@ def analyse(text: str, cat: Catalog) -> dict:
     if "hybrid" in low:
         models.append("hybrid")
     indexes = [x for x in ("SCIE", "SSCI") if x.lower() in low]
+    fast = bool(re.search(r"\b(fast|faster|fastest|quick|quickly|rapid|speedy|speed|short review|"
+                          r"turnaround|review time|publication time|publish soon|urgent)\b", low))
     # journals named explicitly: quoted titles or an ISSN
     named = []
     for q in re.findall(r'["“]([^"”]{4,120})["”]', text):
@@ -322,7 +335,7 @@ def analyse(text: str, cat: Catalog) -> dict:
                                r"trustworthy)\b|\?", " ", text).split())
     return {"check": check, "issn": issn.group(0) if issn else "", "url": url.group(0) if url else "",
             "name": name, "fields": fields[:2], "quartiles": quartiles, "models": models, "indexes": indexes,
-            "named": named, "long": len(text) > 250}
+            "named": named, "long": len(text) > 250, "fast": fast}
 
 
 def _line(j: dict) -> str:
@@ -338,6 +351,9 @@ def _line(j: dict) -> str:
             f"JIF {j['jif']}" if j.get("jif") is not None else None,
             f"score {j.get('match_score', j.get('score'))}",
             f"fit {j['fit']}%" if j.get("fit") is not None else None,
+            f"median review {j['review_days']} d" if j.get("review_days") is not None else None,
+            f"median acceptance-to-online {j['pub_days']} d" if j.get("pub_days") is not None else None,
+            f"(speed from {j.get('speed_n')} recent articles, {j.get('speed_source')})" if j.get("speed_source") else None,
             f"WoS {links.get('wos')}", f"Scopus {links.get('scopus')}",
             f"note: {j['note']}" if j.get("note") else None]
     return " | ".join(str(b) for b in bits if b)
@@ -371,6 +387,12 @@ async def build_context(text: str, cat: Catalog, http: httpx.AsyncClient) -> str
                                       free_only=True, limit=10)
             out.append(f"Top journals for the stated filters ({total} matches, ranked by Publish Score):\n"
                        + _numbered(items))
+        if a["fast"]:
+            total, items = cat.search(fields=a["fields"] or None, quartiles=a["quartiles"] or ["Q1", "Q2"],
+                                      models=a["models"] or None, indexes=a["indexes"] or None,
+                                      free_only=True, sort="total_days", limit=10)
+            out.append(f"Fastest journals for these filters by median submission-to-publication time "
+                       f"({total} matches; only journals with speed data):\n" + _numbered(items))
     if not out:
         return ""
     body = "\n\n".join(out)

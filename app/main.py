@@ -67,14 +67,16 @@ def meta():
 @app.get("/api/journals")
 def journals(q: str = "", fields: str | None = None, quartiles: str | None = None,
              indexes: str | None = None, models: str | None = None, free_only: bool = False,
-             sort: str = "score", order: str = "desc", limit: int = Query(30, le=200), offset: int = 0,
+             sort: str = "score", order: str | None = None, limit: int = Query(30, le=200), offset: int = 0,
              oa_only: bool = False, diamond_only: bool = False, wos_only: bool = False,
-             types: str | None = None, min_metric: str | None = None, min_value: float = 0):
+             types: str | None = None, min_metric: str | None = None, min_value: float = 0,
+             max_pub_days: int | None = None, max_review_days: int | None = None):
     total, items = state["cat"].search(q=q, fields=_list(fields), quartiles=_list(quartiles),
                                        indexes=_list(indexes), models=_list(models),
                                        free_only=free_only, sort=sort, order=order, limit=limit, offset=offset,
                                        oa_only=oa_only, diamond_only=diamond_only, wos_only=wos_only,
-                                       types=_list(types), min_metric=min_metric, min_value=min_value)
+                                       types=_list(types), min_metric=min_metric, min_value=min_value,
+                                       max_pub_days=max_pub_days, max_review_days=max_review_days)
     return {"total": total, "items": items}
 
 

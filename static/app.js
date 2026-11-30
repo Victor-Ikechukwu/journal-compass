@@ -11,6 +11,7 @@ let META = null;
 const DEFAULTS = () => ({
   q: "", fields: new Set(), quartiles: new Set(["Q1", "Q2"]), indexes: new Set(), models: new Set(),
   free: true, oa: false, diamond: false, wos: false, types: "journal", minMetric: "citable_3y", minValue: 0,
+  maxPub: "", maxReview: "",
   sort: "score", order: "desc", offset: 0,
 });
 const state = Object.assign(DEFAULTS(), { view: store.get("view", "cards") });
@@ -28,6 +29,8 @@ const COLS = () => {
     ["citescore", "CiteScore", (v) => fmtN(v, 1), true],
     ["jif", "Impact Factor (JIF)", (v) => fmtN(v, 1), true],
     ["model", "Publishing model", null, false],
+    ["review_days", "Review (days)", (v) => fmtN(v), true],
+    ["pub_days", "Accept → Online (days)", (v) => fmtN(v), true],
     ["links", "Links", null, false],
     ["h_index", "H index", (v) => fmtN(v), true],
     ["docs_year", `Total Docs. (${y})`, (v) => fmtN(v), true],
@@ -97,6 +100,10 @@ function badgeHTML(j) {
   if (j.citescore != null) out.push(`<span class="b" title="Scopus CiteScore ${esc(j.citescore_year || "")}">CiteScore ${fmtN(j.citescore, 1)}</span>`);
   if (j.jif != null) out.push(`<span class="b wos" title="Journal Impact Factor ${esc(j.jif_year || "")}">JIF ${fmtN(j.jif, 1)}${j.jif_q ? " " + esc(j.jif_q) : ""}</span>`);
   if (j.h_index) out.push(`<span class="b" title="H index">h ${j.h_index}</span>`);
+  if (j.review_days != null || j.pub_days != null) {
+    const bits = [j.review_days != null && `review ~${j.review_days} d`, j.pub_days != null && `online ~${j.pub_days} d after acceptance`].filter(Boolean);
+    out.push(`<span class="b speed" title="Median over ${esc(j.speed_n)} recent articles (${esc(j.speed_source)})">⏱ ${esc(bits.join(" · "))}</span>`);
+  }
   if (j.discontinued) out.push(`<span class="b paid" title="${esc(j.discontinued)}">Discontinued by Scopus</span>`);
   return out.join("");
 }
@@ -137,7 +144,8 @@ async function loadMeta() {
   const freeOA = (s.by_model.diamond || 0) + (s.by_model.s2o || 0) + (s.by_model.scoap3 || 0);
   $("#stats").innerHTML = [
     [s.total, "Scopus sources"], [s.q12, "Q1/Q2 journals"], [s.q12_free, "Q1/Q2 with a no-APC route"],
-    [s.diamond || freeOA, "diamond open access"], [Object.keys(META.fields).length, "fields"],
+    [s.diamond || freeOA, "diamond open access"], ...(s.timed ? [[s.timed, "with review-time data"]] : []),
+    [Object.keys(META.fields).length, "fields"],
   ].map(([n, l]) => `<div class="stat"><b>${fmtN(n)}</b><span>${l}</span></div>`).join("");
   const fc = $("#fieldChips");
   fc.innerHTML = `<button class="chip on" data-f="">All fields</button>` + Object.entries(META.fields)
@@ -171,8 +179,16 @@ for (const [id, key] of Object.entries(toggleMap)) $(`#${id}`).addEventListener(
 $("#types").addEventListener("change", (e) => { state.types = e.target.value; runSearch(true); });
 $("#applyMin").addEventListener("click", () => { state.minValue = Number($("#minValue").value) || 0; state.minMetric = $("#minMetric").value; runSearch(true); });
 $("#minValue").addEventListener("keydown", (e) => { if (e.key === "Enter") $("#applyMin").click(); });
+const ASC_FIRST = new Set(["title", "review_days", "pub_days", "total_days"]);
+$("#maxPub").addEventListener("change", (e) => { state.maxPub = e.target.value; runSearch(true); });
+$("#maxReview").addEventListener("change", (e) => { state.maxReview = e.target.value; runSearch(true); });
+$("#fastPreset").addEventListener("click", () => {
+  state.maxPub = "30"; $("#maxPub").value = "30";
+  state.maxReview = "120"; $("#maxReview").value = "120";
+  setSort("total_days");
+});
 function setSort(key, order) {
-  state.sort = key; state.order = order || (key === "title" ? "asc" : "desc");
+  state.sort = key; state.order = order || (ASC_FIRST.has(key) ? "asc" : "desc");
   const opt = [...$("#sort").options].find((o) => o.value === key);
   if (opt) $("#sort").value = key;
   runSearch(true);
@@ -196,6 +212,7 @@ $("#resetFilters").addEventListener("click", () => {
   Object.assign(state, DEFAULTS());
   if (state.view === "table") state.sort = "sjr";
   $("#q").value = ""; $("#sort").value = state.sort; $("#types").value = "journal"; $("#minValue").value = 0; $("#minMetric").value = "citable_3y";
+  $("#maxPub").value = ""; $("#maxReview").value = "";
   for (const [id, key] of Object.entries(toggleMap)) $(`#${id}`).checked = state[key];
   $$(".filters .seg button").forEach((b) => b.classList.toggle("on", b.parentElement.dataset.filter === "quartiles" && state.quartiles.has(b.dataset.v)));
   syncFieldChips(); runSearch(true);
@@ -212,7 +229,7 @@ function renderTableHead() {
 $("#jtable thead").addEventListener("click", (e) => {
   const th = e.target.closest("th[data-sort]"); if (!th) return;
   const k = th.dataset.sort;
-  setSort(k, state.sort === k ? (state.order === "asc" ? "desc" : "asc") : (k === "title" ? "asc" : "desc"));
+  setSort(k, state.sort === k ? (state.order === "asc" ? "desc" : "asc") : (ASC_FIRST.has(k) ? "asc" : "desc"));
 });
 function tableRow(j, n) {
   const cells = COLS().map(([k, , fmt]) => {
@@ -225,6 +242,10 @@ function tableRow(j, n) {
       return `<td class="title left"><a href="${esc(href)}" target="_blank" rel="noopener">${esc(j.title)} ↗</a><small>${esc(j.publisher || "")}${wosTxt}</small><small class="ids">${esc(ids)}</small></td>`;
     }
     if (k === "links") return `<td class="left linkcell"><a class="lk wos" href="${esc(j.links.wos)}" target="_blank" rel="noopener" title="Web of Science Master Journal List">WoS</a><a class="lk scopus" href="${esc(j.links.scopus)}" target="_blank" rel="noopener" title="Scopus source page">Scopus</a></td>`;
+    if ((k === "review_days" || k === "pub_days") && j[k] != null) {
+      const fast = (k === "pub_days" && j[k] <= 14) || (k === "review_days" && j[k] <= 60);
+      return `<td class="${fast ? "fast" : ""}" title="Median over ${esc(j.speed_n)} recent articles (${esc(j.speed_source)}, ${esc(j.speed_as_of)})">${fmtN(j[k])}</td>`;
+    }
     if (k === "jif" && j.jif != null) return `<td title="JIF ${esc(j.jif_year || "")} ${esc(j.jif_q || "")}">${fmtN(j.jif, 1)}${j.jif_q ? `<small class="jq">${esc(j.jif_q)}</small>` : ""}</td>`;
     if (k === "type") return `<td class="left">${esc(j.type || "journal")}</td>`;
     if (k === "sjr") return `<td class="sjr">${fmtN(j.sjr, 3)}${j.quartile ? `<span class="qb ${j.quartile}">${j.quartile}</span>` : ""}</td>`;
@@ -247,6 +268,8 @@ async function runSearch(reset) {
     oa_only: state.oa, diamond_only: state.diamond, wos_only: state.wos, limit: pageSize(), offset: state.offset });
   if (state.types) p.set("types", state.types);
   if (state.minValue > 0) { p.set("min_metric", state.minMetric); p.set("min_value", state.minValue); }
+  if (state.maxPub) p.set("max_pub_days", state.maxPub);
+  if (state.maxReview) p.set("max_review_days", state.maxReview);
   for (const k of ["fields", "quartiles", "indexes", "models"]) if (state[k].size) p.set(k, [...state[k]].join(","));
   const data = await (await fetch(`/api/journals?${p}`)).json();
   if (reset) res.innerHTML = "";
