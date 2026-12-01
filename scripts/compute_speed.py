@@ -37,7 +37,13 @@ def load() -> dict:
 def save(state: dict):
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(state, separators=(",", ":")), encoding="utf-8")
-    tmp.replace(OUT)
+    for attempt in range(20):  # Windows: the file may be briefly locked by a reader (server, git, antivirus)
+        try:
+            tmp.replace(OUT)
+            return
+        except PermissionError:
+            time.sleep(0.5 * (attempt + 1))
+    print("  warning: could not update speed.json (locked); will retry at next checkpoint", flush=True)
 
 
 async def main(scope_all: bool, refresh: bool):
